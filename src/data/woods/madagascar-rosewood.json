@@ -1,0 +1,93 @@
+{
+ "id": "madagascar-rosewood",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "palissandre de Madagascar",
+  "palissandre",
+  "bois de rose",
+  "Madagaskar-Palisander"
+ ],
+ "countries": [
+  "MG"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 780,
+  "max": 1100,
+  "typical": 935
+ },
+ "janka": 12080,
+ "durability": 2,
+ "stability": 4,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 3.7,
+  "tangential": 6.5
+ },
+ "uses": [
+  "furniture",
+  "musical-instruments",
+  "veneer",
+  "turning",
+  "carving",
+  "inlay",
+  "small-objects"
+ ],
+ "hex": [
+  "#7a4128",
+  "#3a1c18",
+  "#6e1f38"
+ ],
+ "related": [
+  "brazilian-rosewood",
+  "siamese-rosewood",
+  "indian-rosewood",
+  "gaboon-ebony"
+ ],
+ "price": {
+  "band": 4,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   34,
+   50
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "EN",
+  "iucnYear": 2022,
+  "risk": 4
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Madagascar rosewood",
+   "url": "https://www.wood-database.com/madagascar-rosewood/"
+  },
+  {
+   "title": "The Wood Database: Bois de rose",
+   "url": "https://www.wood-database.com/bois-de-rose/"
+  },
+  {
+   "title": "Richter & Dallwitz: Dalbergia madagascariensis",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/papdamad.htm"
+  },
+  {
+   "title": "Richter & Dallwitz: Dalbergia maritima",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/papdamar.htm"
+  },
+  {
+   "title": "African Arguments, October 2024",
+   "url": "https://africanarguments.org/2024/10/how-traffickers-got-away-with-the-biggest-madagascar-rosewood-heist-in-history/"
+  },
+  {
+   "title": "TRAFFIC: CoP19, Madagascar rosewood and ebonies",
+   "url": "https://www.traffic.org/vn/about-us/cites/cites-cop19/cites-cop19-madagascar-rosewood-and-ebonies/"
+  },
+  {
+   "title": "Rare Woods South Africa: price list, 21 April 2026",
+   "url": "https://www.rarewoods.co.za/wp-content/uploads/2026/04/Yellow-list-21-April-2026.pdf"
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.35,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 75,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 8.47,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 36.2,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 6.7,
+   "s": [
+    3
+   ]
+  },
+  "janka_n": {
+   "v": 1790,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.6,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.1,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.2,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.19,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.21,
+   "s": [
+    3
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   4,
+   4
+  ],
+  "termites": "S",
+  "borers": "D",
+  "treatHeart": 3,
+  "treatSap": null,
+  "useClass": 2,
+  "s": [
+   2,
+   4,
+   5,
+   9,
+   10,
+   11,
+   39
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D18",
+   "grade": "NF B 52-001-1",
+   "s": [
+    2
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "warp",
+   "checks"
+  ],
+  "schedule": "US T6-D2 (4/4–6/4), T3-D1 (8/4) · CIRAD 3 (60 °C / 76 % → 70 °C / 24 %)",
+  "s": [
+   2,
+   3,
+   5,
+   6,
+   11,
+   13,
+   15,
+   17,
+   21,
+   39,
+   40,
+   41,
+   50
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": 0.3,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   5,
+   8,
+   9,
+   11,
+   13,
+   21,
+   36,
+   37,
+   38
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "UE: la hoja grande para contrachapado tiene el derecho suspendido al 0 % (dic. 2026).",
+   "en": "EU: duty on large sheets for plywood is suspended at 0% (Dec 2026).",
+   "cs": "EU: u velkých listů na překližku je clo pozastaveno na 0 % (prosinec 2026)."
+  },
+  "s": [
+   60,
+   61,
+   62,
+   55
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Okoume",
+   "url": "https://www.wood-database.com/okoume/"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ATIBT, ITTO; Quae 2017), pages 684-686",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "USDA Forest Products Laboratory: Wood Handbook (2010 edition)",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (June 2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "PROTA: Aucoumea klaineana",
+   "url": "https://plantuse.plantnet.org/en/Aucoumea_klaineana_(PROTA)"
+  },
+  {
+   "title": "USDA FPL-GTR-57: Dry kiln schedules for commercial woods",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "Guidosse et al. 2022: Gabon's green gold, a review of thirty years of research on okoumé (University of Liège)",
+   "url": "https://popups.uliege.be/1780-4507/index.php?id=19458"
+  },
+  {
+   "title": "Richter and Dallwitz: Commercial timbers, Aucoumea klaineana",
+   "url": "https://www.delta-intkey.com/wood/en/www/buraukla.htm"
+  },
+  {
+   "title": "Joubert: Marine Ply, technical data sheet (August 2026)",
+   "url": "https://www.joubert-group.com/wp-content/uploads/2024/07/JOUBERT-Marine-Ply-Technical-data-sheet-EN.pdf"
+  },
+  {
+   "title": "Joubert: Declaration of performance, Marine Ply 18 mm",
+   "url": "https://www.joubert-group.com/wp-content/uploads/joubert-dop/en/MARINE-PLY-DoP-18mm-K1-EN.pdf"
+  },
+  {
+   "title": "Joubert: Frequently asked questions",
+   "url": "https://www.joubert-group.com/en/technical-info/frequently-asked-questions/"
+  },
+  {
+   "title": "Joubert: Types of plywood",
+   "url": "https://www.joubert-group.com/en/types-of-plywood/"
+  },
+  {
+   "title": "Articonnex: data sheet, okoumé marine plywood 18 mm (in French)",
+   "url": "https://articonnex.com/cdn/shop/files/Fiche_Technique_Contreplaque_Marine_18mm_-_13058.pdf"
+  },
+  {
+   "title": "BSI Knowledge: BS 1088:2018 Marine plywood, scope",
+   "url": "https://knowledge.bsigroup.com/products/marine-plywood-requirements-1/standard"
+  },
+  {
+   "title": "Summary of BS 1088:1966 by an Australian supplier",
+   "url": "https://gpems.com.au/Brochures%20in%20pdf/Board/BS%201088%20specification.pdf"
+  },
+  {
+   "title": "Globaldis: catalogue of raw plywood",
+   "url": "https://www.globaldis.pt/files/files/catalog/globaldis-en_contraplacados_cr%C3%BAs-3.pdf"
+  },
+  {
+   "title": "Globaldis: Okoumé data sheet (January 2018, in Portuguese)",
+   "url": "https://www.globaldis.pt/files/files/catalog/globaldis-ft-okoum%C3%A9.pdf"
+  },
+  {
+   "title": "BBS Timbers: Gaboon BS 1088 plywood, specification sheet",
+   "url": "https://bbstimbers.co.nz/assets/Spec-Sheet/Plywood-Okoume-v3.pdf"
+  },
+  {
+   "title": "Fyne Boat Kits: Okoume plywood sheets (December 2026)",
+   "url": "https://fyneboatkits.co.uk/supplies/wood/okoume-plywood-sheet"
+  },
+  {
+   "title": "Jacob Jürgensen, Hamburg: plywood range (in German)",
+   "url": "https://www.juergensen.de/sperrholz/"
+  },
+  {
+   "title": "ATIBT: Guide to the trade in tropical veneers (in French)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/ATIBT-GUIDE-TECHNIQUE-COMMERCIALISATION-PLACAGES-TROPICAUX-FR.pdf"
+  },
+  {
+   "title": "ATIBT: Grading rules of African sawn timber (April 1999)",
+   "url": "https://www.atibt.org/wp-content/uploads/2018/09/R%C3%A8gles-ATIBT-aviv%C3%A9s-afrique-FR-EN-.pdf"
+  },
+  {
+   "title": "ATIBT: Disillusionment with SATA rules (September 2019)",
+   "url": "https://www.atibt.org/en/news/8800/disillusionment-with-sata-rules"
+  },
+  {
+   "title": "Global Wood Trade Network: market report with a key to log grades (December 2026)",
+   "url": "https://globalwood.org/market/timber_prices_2026/aaw20261201f.htm"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:23, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:15, 1-15 August 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_August_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:13, 1-15 July 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_July_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:10, 16-31 May 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=202419&no=1"
+  },
+  {
+   "title": "Forest Trends: Timber Legality Risk Dashboard, Gabon (September 2024)",
+   "url": "https://forest-trends.org/wp-content/uploads/2022/01/Dashboard-Gabon_Sept-2024.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:4, 16-28 February 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8725&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:1, 1-15 January 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8679&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 29:23, 1-15 December 2025",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8662&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 29:20, 16-31 October 2025",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8604&no=1"
+  },
+  {
+   "title": "Panguaneta, Italy: Okoume-Twin panels",
+   "url": "https://www.panguaneta.com/products/ranges/classic-range/15-okoume-twin"
+  },
+  {
+   "title": "Legnonord: Okoume boards in stock (in Italian)",
+   "url": "https://legnonord.com/prodotti/tavolame/okoume/"
+  },
+  {
+   "title": "Commercial Forest Products, California: 8/4 okoume lumber",
+   "url": "https://commercialforestproducts.com/8-4-okoume-lumber/"
+  },
+  {
+   "title": "Veneer World: Gaboon",
+   "url": "https://veneer-world.com/en/Veneers/Gaboon"
+  },
+  {
+   "title": "Amsterdamsche Fijnhouthandel: Okoumé (in Dutch)",
+   "url": "https://www.fijnhout.nl/houtsoort/okoume/"
+  },
+  {
+   "title": "CODIFAB / FCBA: guide to the durability of wood in construction, table after EN 350:2016 (in French)",
+   "url": "https://www.codifab.fr/uploads/media/61af7e6b41d04/comprendre-et-maitriser-la-durabilite-du-bois-dans-la-construction-web-v2.pdf"
+  },
+  {
+   "title": "ATIBT Pamphlet 4: Wood moisture content and drying levels",
+   "url": "https://www.atibt.org/files/upload/technical-publications/Contrats-et-usages-Bois-tropicaux/PAMPHLET-4-WOOD-MOISTURE-CONTENT-AND-DRYING-LEVELS.pdf"
+  },
+  {
+   "title": "Teknos UK: Moisture content and machining tolerances (joinery)",
+   "url": "https://www.teknos.com/globalassets/teknos.uk/industry/industrial-wood/technical-manual/application-guidelines/moisture-content--machining-tolerances.pdf"
+  },
+  {
+   "title": "EU tariff (Northern Ireland tariff of HMRC): plywood with an outer ply of okoumé, code 4412 31 10 10",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/commodities/4412311010"
+  },
+  {
+   "title": "EU wildlife trade regulation, annexes of 2026 (Official Journal, in Spanish)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "European Commission: EU deforestation regulation, country classification list",
+   "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/countries-and-partnerships/country-classification-list_en"
+  },
+  {
+   "title": "European Commission: EU deforestation law applies from the end of 2026 (15 December 2026)",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+  },
+  {
+   "title": "Frischeis: plywood of other species, okoumé range (in German)",
+   "url": "https://www.frischeis.at/shop/platte/sperrholz-platte/sperrholz---weitere-holzarten~c14208290"
+  },
+  {
+   "title": "BBS Timbers: Gaboon, sawn",
+   "url": "https://bbstimbers.co.nz/gaboon"
+  },
+  {
+   "title": "Dekker Hout: Okoumé (in Dutch)",
+   "url": "https://www.dekkerhout.nl/houtsoorten/okoume"
+  },
+  {
+   "title": "Hausjournal: Okoumé-Holz (in German)",
+   "url": "https://www.hausjournal.net/okoume"
+  },
+  {
+   "title": "International Timber: Joubert okoume plywood",
+   "url": "https://internationaltimber.com/product/joubert-okoume-plywood/"
+  },
+  {
+   "title": "Joubert: Okoumé Sélection",
+   "url": "https://www.joubert-group.com/en/product/okoume-selection/"
+  },
+  {
+   "title": "Joubert: Okouplex",
+   "url": "https://www.joubert-group.com/en/product/okouplex/"
+  },
+  {
+   "title": "Fyne Boat Kits: Sapele plywood sheets (December 2026)",
+   "url": "https://fyneboatkits.co.uk/supplies/wood/sapele-plywood-sheet"
+  },
+  {
+   "title": "EU tariff (Northern Ireland tariff of HMRC): okoumé veneer sheets for plywood, code 4408 39 30 10",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/commodities/4408393010"
+  },
+  {
+   "title": "EU tariff (Northern Ireland tariff of HMRC): heading 4407, sawn wood",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  },
+  {
+   "title": "The Wood Database: African mahogany (Khaya)",
+   "url": "https://www.wood-database.com/african-mahogany/"
+  },
+  {
+   "title": "The Wood Database: Sapele",
+   "url": "https://www.wood-database.com/sapele/"
+  },
+  {
+   "title": "The Wood Database: Silver birch",
+   "url": "https://www.wood-database.com/silver-birch/"
+  },
+  {
+   "title": "ATIBT: wood species in Annex D, state of June 2026 (in French)",
+   "url": "https://www.atibt.org/files/upload/01/Apercu_Annexe_D_bois_juin_2026.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff (TARIC data) for heading 4408, HMRC Northern Ireland tariff, read 23 December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4408"
+  }
+ ]
+}

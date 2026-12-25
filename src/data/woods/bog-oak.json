@@ -1,0 +1,104 @@
+{
+ "id": "bog-oak",
+ "family": "Fagaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "morta",
+  "roble fósil",
+  "roble subfósil",
+  "Mooreiche",
+  "chêne des marais",
+  "abonos",
+  "abonos hrast",
+  "černý dub",
+  "quercia fossile",
+  "moeraseik",
+  "subfossil oak"
+ ],
+ "countries": [
+  "GB",
+  "IE",
+  "HR",
+  "RS",
+  "CZ",
+  "DE",
+  "PL",
+  "FR",
+  "UA",
+  "HU",
+  "RO",
+  "NL"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 610,
+  "max": 800,
+  "typical": 700
+ },
+ "janka": 2500,
+ "durability": null,
+ "stability": 2,
+ "workability": 2,
+ "shrinkage": {
+  "radial": 7.7,
+  "tangential": 12.4
+ },
+ "uses": [
+  "knife-handles",
+  "small-objects",
+  "furniture",
+  "veneer",
+  "turning",
+  "carving",
+  "inlay",
+  "musical-instruments"
+ ],
+ "hex": [
+  "#2f2722",
+  "#4a3b30",
+  "#1c1917"
+ ],
+ "related": [
+  "european-oak",
+  "gaboon-ebony",
+  "thuya-burl",
+  "white-oak"
+ ],
+ "price": {
+  "band": 4,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   35,
+   60
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2017,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Bog Oak",
+   "url": "https://www.wood-database.com/bog-oak/"
+  },
+  {
+   "title": "Applied Sciences 2024: subfossil oak compared with aged and recent oak",
+   "url": "https://mdpi.com/2076-3417/14/8/3294"
+  },
+  {
+   "title": "Serbian study on drying subfossil oak from the Morava",
+   "url": "https://doaj.org/article/b1dba9c320934d5a9d7636350e9bebb1"
+  },
+  {
+   "title": "Živa: oak tree rings in Czechia (Czech)",
+   "url": "https://ziva.avcr.cz/files/ziva/pdf/letokruhy-dubu-jako-rez-casem-iii-ceska-republika.pdf"
+  },
+  {
+   "title": "CzechCrunch: discovery of the Czech subfossil trunks (Czech)",
+   "url": "https://cc.cz/chteli-bioplynku-misto-ni-narazili-na-cernocerne-subfosilni-stromy-jejich-hodnota-je-milionova/"
+  }
+ ]
+}

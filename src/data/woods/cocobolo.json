@@ -1,0 +1,104 @@
+{
+ "id": "cocobolo",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "ñambar legítimo",
+  "Nicaragua rosewood"
+ ],
+ "countries": [
+  "MX",
+  "GT",
+  "SV",
+  "HN",
+  "NI",
+  "CR",
+  "PA",
+  "CO"
+ ],
+ "plantations": [
+  "CR",
+  "PA"
+ ],
+ "density": {
+  "min": 890,
+  "max": 1350,
+  "typical": 1095
+ },
+ "janka": 13170,
+ "durability": 1,
+ "stability": 4,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 3.7,
+  "tangential": 6.8
+ },
+ "uses": [
+  "knife-handles",
+  "turning",
+  "musical-instruments",
+  "small-objects",
+  "furniture",
+  "inlay",
+  "incense-perfume"
+ ],
+ "hex": [
+  "#a4451f",
+  "#4a1c14",
+  "#d07a2d"
+ ],
+ "related": [
+  "brazilian-rosewood",
+  "african-blackwood",
+  "padauk",
+  "kingwood"
+ ],
+ "price": {
+  "band": 4,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   50,
+   100
+  ],
+  "usdKg": [
+   4.3,
+   4.3
+  ]
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "CR",
+  "iucnYear": 2020,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Cocobolo",
+   "url": "https://www.wood-database.com/cocobolo/"
+  },
+  {
+   "title": "Richter & Dallwitz: Dalbergia retusa",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/papdaret.htm"
+  },
+  {
+   "title": "Mongabay Latam, May 2024",
+   "url": "https://es.mongabay.com/2024/05/cocobolo-arbol-comunidades-indigenas-intentan-rescatar-del-exterminio-panama/"
+  },
+  {
+   "title": "Velasquez Runk, Rosewood: global exploitation",
+   "url": "https://foresthistory.org/wp-content/uploads/2023/09/FHT_2022_Velasquez_Runk_Rosewood_Global_Exploitation.pdf"
+  },
+  {
+   "title": "InSight Crime: Panama timber trafficking",
+   "url": "https://insightcrime.org/news/panama-struggles-fight-timber-trafficking-in-forests-and-ports/"
+  },
+  {
+   "title": "Tecnociencia (2025) on eastern Panama cocobolo",
+   "url": "https://revistas.up.ac.pa/index.php/tecnociencia/article/view/7677"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  }
+ ]
+}

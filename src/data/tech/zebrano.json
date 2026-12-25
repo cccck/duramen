@@ -1,0 +1,229 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.67,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 122.8,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 16.37,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 63.5,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 8160,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 7.6,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 10.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 17.8,
+   "s": [
+    1
+   ]
+  },
+  "fsp_pct": {
+   "v": 30,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   3,
+   3
+  ],
+  "termites": "M",
+  "borers": "D",
+  "treatHeart": 3,
+  "treatSap": null,
+  "useClass": 2,
+  "s": [
+   2
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "warp",
+   "checks"
+  ],
+  "schedule": "CIRAD 5 (53 °C / 83 % → 62 °C / 26 %)",
+  "s": [
+   2,
+   3,
+   4,
+   9,
+   11,
+   14
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   25,
+   26,
+   27
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Zebrawood",
+   "url": "https://www.wood-database.com/zebrawood/"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ITTO, ATIBT, 2017), pages 25 and 930-932",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "PROTA: Microberlinia brazzavillensis",
+   "url": "https://plantuse.plantnet.org/en/Microberlinia_brazzavillensis_(PROTA)"
+  },
+  {
+   "title": "GHZ Cham (timber merchant): Zebrano data sheet",
+   "url": "https://www.ghz-cham.de/files/downloads/Zebrano.pdf"
+  },
+  {
+   "title": "Fritz Kohl (veneer mill): Zebrano",
+   "url": "https://fritz-kohl.de/furnier/zebrano/"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz, Hamburg): Zebrano",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/caemibra.htm"
+  },
+  {
+   "title": "ATIBT: Grading rules of African sawn timber (April 1999)",
+   "url": "https://www.atibt.org/wp-content/uploads/2018/09/Règles-ATIBT-avivés-afrique-FR-EN-.pdf"
+  },
+  {
+   "title": "ATIBT: Disillusionment with SATA rules",
+   "url": "https://www.atibt.org/en/news/8800/disillusionment-with-sata-rules"
+  },
+  {
+   "title": "Fijnhout Drenthe (dealer): Zebrano, sizes and prices, opened 23 December 2026",
+   "url": "https://fijnhoutdrenthe.nl/produkt/zebrano/"
+  },
+  {
+   "title": "Hearne Hardwoods (dealer): Zebrawood lumber, sizes and prices, opened 23 December 2026",
+   "url": "https://www.hearnehardwoods.com/zebrawood-lumber-2/"
+  },
+  {
+   "title": "Rare Woods USA (dealer): Zebrawood, opened 23 December 2026",
+   "url": "https://www.rarewoodsusa.com/species/zebrawood/"
+  },
+  {
+   "title": "M. Bohlke Corp.: Zebrano Vtec reconstituted veneer",
+   "url": "https://mbveneer.com/veneercatalogpage/zebrano-vtec-quarter-cut/"
+  },
+  {
+   "title": "Cameroon Fact Finder: list of species barred from export as logs (May 2026)",
+   "url": "https://cameroonfactfinder.com/cameroon-increases-the-number-of-species-prohibited-from-exportation-as-raw-logs/"
+  },
+  {
+   "title": "ATIBT: Compilation of technical sheets (moisture terms)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/Compilation-de-17-Fiches-techniques-du-bois.pdf"
+  },
+  {
+   "title": "Riwoods catalogue 2023 (wood for instrument makers)",
+   "url": "https://riwoods.com/img/cms/Cataloghi/ing-2023.pdf"
+  },
+  {
+   "title": "The Wood Database: English (European) oak",
+   "url": "https://www.wood-database.com/english-oak/"
+  },
+  {
+   "title": "The Wood Database: Finishing exotic and tropical hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, annexes to the wildlife trade rules",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Forest Trends: Gabon timber legality dashboard (September 2024)",
+   "url": "https://forest-trends.org/wp-content/uploads/2022/01/Dashboard-Gabon_Sept-2024.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "IUCN category of Microberlinia brazzavillensis (GBIF)",
+   "url": "https://api.gbif.org/v1/species/2941147/iucnRedListCategory"
+  },
+  {
+   "title": "IUCN category of Microberlinia bisulcata (GBIF)",
+   "url": "https://api.gbif.org/v1/species/2941148/iucnRedListCategory"
+  },
+  {
+   "title": "The Wood Database: Beli",
+   "url": "https://www.wood-database.com/beli/"
+  },
+  {
+   "title": "Kuiper Holland (veneer): Zebrano",
+   "url": "https://fineer.nl/product/zebrano/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff (TARIC data) for heading 4407, as published by HMRC for Northern Ireland, read 23 December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

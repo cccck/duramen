@@ -1,0 +1,51 @@
+{
+ "key": "524b6ecc56a76a5e",
+ "seconds": 116.8,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.044,
+   "seed": 11,
+   "pace": 13.6,
+   "gap": 0.62,
+   "text": "V polských Gliwicích stojí rozhlasová věž z modřínu, asi sto deset metrů dřeva a mosazných spojek, a říká se o ní, že je to nejvyšší dřevěná stavba světa. Poslední srpnový den roku devatenáct set třicet devět vedle ní nacisté sehráli falešný polský přepad a vzali si ho jako záminku k válce. Ten modřín je prý sibiřský. Dneska by s ním na celnici neprošli.",
+   "heard": "V polských Glivicích stojí rozhlasová věž z modřínu. Asi 110 metrů dřeva a mosazných spojek. A říká se o ní, že je to nejvyšší dřevěná stavba světa. Poslední srpnový den roku 1939 vedle ní nacisté zahráli falešný polský přepad a vzali si ho jako záminku k válce. Ten modřín je prý sybirský. Dneska by s ním na celnici neprošli."
+  },
+  {
+   "part": 1,
+   "score": 0.03,
+   "seed": 11,
+   "pace": 13.8,
+   "gap": 0.7,
+   "text": "Ruský modřín do Evropské unie od roku dva tisíce dvacet dva nesmí, a stejně tu je. Novináři ho u nás našli s čínskými papíry. Okem ho nepoznáte a mikroskopem také ne. Takže když vám někdo nabídne sibiřskou kvalitu za přátelskou cenu, zeptejte se, ve kterém lese ji pokáceli. Odkud přijel kamion, to vám poví každý.",
+   "heard": "Ruský modřín do Evropské unie od roku 2022 nesmí a stejně tu je. Novináři ho u nás našli s čínskými papíry. Okem ho nepoznáte a mikroskopem také ne. Takže když vám někdo nabídne syběřskou kvalitu za přátelskou cenu, zeptejte se, ve kterém lese jí pokáceli. Odkud přijel kamion? To vám poví každý."
+  },
+  {
+   "part": 2,
+   "score": 0.033,
+   "seed": 11,
+   "pace": 13.3,
+   "gap": 0.8,
+   "text": "S evropským jsou zase jiné starosti. Má plno drobných suků a německá třída jedna dovolí na každém metru jeden volný. Suk s černým okrajem je podle ní zdravý, dokud drží. Zákazník na to změní názor ve chvíli, kdy mu vypadne. Ukažte mu prkno z prostředku balíku dřív, než něco podepíše.",
+   "heard": "S evropským jsou zase jiné starosti. Má plno drobných suků a německá třída jedna dovolí na každém metru jeden volný. Suk s černým okrajem je podle ní zdravý, dokud drží. Zákazník na to změní názor ve chvíli, kdy mu vypadne. Ukažte mu plknost prostředku balíku dřív, než něco podepíše."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 23,
+   "pace": 13.6,
+   "gap": 0.96,
+   "text": "Modřín taky pracuje. Fasádní prkno široké čtrnáct a půl centimetru se za rok může změnit o půl centimetru. Když je přeložené, vruty jsou vidět a mezi prkny zbývá trocha vzduchu, nic se neděje. Zavřené v peru a drážce na skrytém klipu si najde cestu ven samo.",
+   "heard": "Modřín taky pracuje. Fasádní prkno široké 14 a půl centimetru se za rok může změnit o půl centimetru. Když je přeložené, vruty jsou vidět a mezi prkny zbývá trocha vzduchu, nic se neděje. Zavřené v peru a drážce na skrytém klipu si najde cestu ven samo."
+  },
+  {
+   "part": 4,
+   "score": 0.009,
+   "seed": 11,
+   "pace": 14.2,
+   "gap": 0.74,
+   "text": "A nakonec brečí. S prvním horkým létem vylezou kapky smoly a nátěr jde s nimi. Dá se objednat sušení, které skončí v teple a smolu zafixuje, jenže dřevo při tom přijde o trochu barvy. Hlavně ať se to majitel domu nedozví až v červenci. Napište mu to předem a nechte si to podepsat. Až pak zavolá, že mu pláče zeď, sáhnete po papíru, a ne po kapesníku.",
+   "heard": "A nakonec brečí. S prvním horkým létem vylezou kapky smoly a nátěr jde s nimi. Dá se objednat sušení, které skončí v teplé a smolu zafixuje, jenže dřevo přitom přijde o trochu barvy. Hlavně ať se to majitel domu nedozví až v červenci. Napište mu to předem a nechte si to podepsat, až pak zavolá, že mu pláče zeď, sáhnete po papíru a ne po kapesníku."
+  }
+ ]
+}

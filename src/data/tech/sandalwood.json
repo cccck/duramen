@@ -1,0 +1,142 @@
+{
+ "figures": {},
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "end-splits"
+  ],
+  "schedule": null,
+  "s": [
+   1,
+   3,
+   4
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": null,
+  "gluing": null,
+  "s": [
+   1,
+   2,
+   13,
+   15
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Santalum album está en la lista; el australiano S. spicatum, no. Astillas y polvo para perfume o incienso: 1211.90; aceite: 3301.29.",
+   "en": "Santalum album is on the list, Australian S. spicatum is not. Chips and powder for perfume or incense: 1211.90; oil: 3301.29.",
+   "cs": "Santalum album na seznamu je, australské S. spicatum ne. Štěpky a prášek na parfém nebo kadidlo: 1211.90, olej: 3301.29."
+  },
+  "s": [
+   18,
+   19,
+   20
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "IWST (India): Wood is Good, July-September 2021, special issue on sandalwood (properties, adulterants, oil standards, Karnataka price classes)",
+   "url": "https://iwst.icfre.gov.in/docs/Wood%20is%20Good,%20Grow%20More,%20Use%20More%20Magazine,%20Vol.%20II.%20Issue%20II.%20July-September%202021.pdf"
+  },
+  {
+   "title": "IWST: Sandalwood Information System, properties",
+   "url": "https://iwst.icfre.gov.in/database/SIS/properties.html"
+  },
+  {
+   "title": "ACIAR Proceedings 150 (2022): Sandalwood Regional Forum, with a grading system for planted sandalwood",
+   "url": "https://www.aciar.gov.au/sites/default/files/2022-01/ACIAR-PR150.pdf"
+  },
+  {
+   "title": "PROSEA: Santalum album",
+   "url": "https://plantuse.plantnet.org/en/Santalum_album_(PROSEA)"
+  },
+  {
+   "title": "Karnataka Soaps & Detergents in FAO, Art and Joy of Wood 2011: sandalwood for industry",
+   "url": "https://openknowledge.fao.org/server/api/core/bitstreams/09b22593-0299-431b-8f77-5fce3c712113/content/ap001e15.pdf"
+  },
+  {
+   "title": "CITESwoodID: Osyris quadripartita, East African sandalwood",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/sanosyqu.htm"
+  },
+  {
+   "title": "Star of Mysore, 24 March 2026: 138-tonne sandalwood auction",
+   "url": "https://starofmysore.com/138-tonne-sandalwood-auction-on-mar-25-growers-seek-tn-model-price-fixation/amp"
+  },
+  {
+   "title": "News Karnataka, 24 March 2026: growers seek halt to auction",
+   "url": "https://newskarnataka.com/mysuru/growers-seek-halt-to-sandalwood-auction-over-pricing-row/24032026/"
+  },
+  {
+   "title": "The South First, September 2023: Marayoor sandalwood auction",
+   "url": "https://thesouthfirst.com/keralam/marayoor-sandalwood-receives-record-money-in-online-auction/"
+  },
+  {
+   "title": "Business Standard, February 2012: sandalwood finds few takers at auctions",
+   "url": "https://www.business-standard.com/article/markets/sandalwood-finds-few-takers-at-auctions-112021400007_1.html"
+  },
+  {
+   "title": "Forest Products Commission, Western Australia: Sandalwood (page of February 2026)",
+   "url": "https://www.wa.gov.au/organisation/forest-products-commission/sandalwood"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383 (Santalum album in Annex D, Osyris lanceolata in Annex B)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "The Wood Database: Gluing Oily Tropical Hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "Onmanorama, June 2021: Marayoor, class prices and tax",
+   "url": "https://www.onmanorama.com/news/kerala/2021/06/16/marayoor-sandalwood-bounty-karnataka-australia.amp.html"
+  },
+  {
+   "title": "The Wood Database: Finishing Exotic and Tropical Hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "Farm Weekly, 2024: Quintis Indian sandalwood estate up for sale",
+   "url": "https://www.farmweekly.com.au/story/8581848/quintis-indian-sandalwood-empire-is-up-for-sale-already/"
+  },
+  {
+   "title": "Government of Western Australia, 4 December 2026: FPC to exit wild sandalwood industry",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/FPC-to-exit-wild-sandalwood-industry-to-support-Aboriginal-economic-opportunities-20261204"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

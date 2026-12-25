@@ -1,0 +1,120 @@
+{
+ "id": "douglas-fir",
+ "family": "Pinaceae",
+ "kind": "softwood",
+ "tradeNames": [
+  "Douglaska tisolistá",
+  "pino Oregón",
+  "pino de Oregón",
+  "Oregon pine",
+  "Oregon",
+  "Doug fir",
+  "Douglasie",
+  "sapin de Douglas",
+  "Douglas",
+  "abete di Douglas"
+ ],
+ "countries": [
+  "US",
+  "CA",
+  "MX"
+ ],
+ "plantations": [
+  "FR",
+  "DE",
+  "NZ",
+  "CL",
+  "AR",
+  "ES",
+  "GB",
+  "BE",
+  "CZ"
+ ],
+ "density": {
+  "min": 350,
+  "max": 770,
+  "typical": 510
+ },
+ "janka": 3160,
+ "durability": 3,
+ "stability": 4,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 4.8,
+  "tangential": 7.6
+ },
+ "uses": [
+  "construction",
+  "plywood",
+  "joinery",
+  "flooring",
+  "cladding",
+  "doors-windows",
+  "decking",
+  "veneer",
+  "heritage"
+ ],
+ "hex": [
+  "#c78a56",
+  "#a9623a",
+  "#e2b98a"
+ ],
+ "related": [
+  "european-larch",
+  "western-red-cedar",
+  "hinoki",
+  "norway-spruce"
+ ],
+ "price": {
+  "band": 1,
+  "tradeEurM3": [
+   908,
+   978
+  ],
+  "retailUsdBf": [
+   1.9,
+   10
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2013,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Douglas-Fir",
+   "url": "https://www.wood-database.com/douglas-fir/"
+  },
+  {
+   "title": "LWF Wissen 57: comparative table of softwoods (German)",
+   "url": "https://lwf.bayern.de/mam/cms04/waldschutz/dateien/lwf-wissen_57-12.pdf"
+  },
+  {
+   "title": "Queensland Government: Douglas fir",
+   "url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/forests-wood/properties-timbers/douglas-fir"
+  },
+  {
+   "title": "Dictionary of Canadian Biography: David Douglas",
+   "url": "https://www.biographi.ca/en/bio/douglas_david_6E.html"
+  },
+  {
+   "title": "TTJ: French Douglas fir",
+   "url": "https://ttjonline.com/?p=6433"
+  },
+  {
+   "title": "Fijnhout Drenthe: price list, 10 April 2026 (Dutch)",
+   "url": "https://fijnhoutdrenthe.nl/wp-content/uploads/2026/04/Prijslijst-10-april-2026-NL.pdf"
+  },
+  {
+   "title": "Fustes Esteba: Oregon pine, price per cubic metre, December 2026 (Spanish)",
+   "url": "https://www.esteba.com/es/pino-oregon"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  }
+ ]
+}

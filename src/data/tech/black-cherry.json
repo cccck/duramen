@@ -1,0 +1,286 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.47,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 84.8,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 10.3,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 49.0,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 11.7,
+   "s": [
+    2
+   ]
+  },
+  "janka_n": {
+   "v": 4230,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 29.5,
+   "s": [
+    3
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.1,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 11.5,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.13,
+   "s": [
+    2
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.25,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   3,
+   3
+  ],
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": 2,
+  "s": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "medium",
+  "risks": [
+   "warp",
+   "end-splits"
+  ],
+  "schedule": "US T8-B4 (4/4–6/4), T5-B3 (8/4), T5-B2 (10/4), T3-B2 (12/4), T3-A1 (16/4)",
+  "s": [
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "good",
+  "s": [
+   2,
+   3,
+   4,
+   7,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ]
+ },
+ "hs": {
+  "logs": "4403.99",
+  "sawn": "4407.94",
+  "veneer": "4408.90",
+  "note": {
+   "es": "Todos los Prunus comparten el 4407.94.",
+   "en": "All Prunus species share 4407.94.",
+   "cs": "Všechny druhy rodu Prunus mají kód 4407.94."
+  },
+  "s": [
+   31,
+   32,
+   33
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Black Cherry",
+   "url": "https://www.wood-database.com/black-cherry/"
+  },
+  {
+   "title": "USDA Forest Products Laboratory, Wood Handbook (2010), copy at the California Air Resources Board",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "GD Holz, Holz vom Fach: Kirschbaum (amerikanisch)",
+   "url": "https://www.holzvomfach.de/fachwissen-holz/holz-abc/kirschbaum-amerikanisch/",
+   "lang": "de"
+  },
+  {
+   "title": "Centrum Hout, houtinfo.nl: Kersen",
+   "url": "https://www.houtinfo.nl/node/235",
+   "lang": "nl"
+  },
+  {
+   "title": "WoodSolutions: American cherry",
+   "url": "https://www.woodsolutions.com.au/wood-species/hardwood/cherry-american"
+  },
+  {
+   "title": "USDA, Dry Kiln Schedules for Commercial Woods (FPL-GTR-57), copy at Northern Arizona University",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "Purdue University Arboretum, FNR Hardwood: Black Cherry",
+   "url": "https://www.arboretum.purdue.edu/explorer/features/fnr-bk-cherry/"
+  },
+  {
+   "title": "International Timber (UK): American Cherry",
+   "url": "https://internationaltimber.com/product/american-cherry/"
+  },
+  {
+   "title": "JOKA: Colour changes in wood floors",
+   "url": "https://www.joka.de/en_it/b2c/inspiration/good-to-know/colour-changes/"
+  },
+  {
+   "title": "NHLA, Rules for the Measurement and Inspection of Hardwood (2019), moisture guidance, copy at Hardwoods Inc.",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "Forest and Wood Products Australia, Manual for Decorative Wood Veneer Technology (Ozarska, 2013)",
+   "url": "https://fwpa.com.au/wp-content/uploads/2013/06/A_Manual_for_Decorative_Wood_Veneer_Technology.pdf"
+  },
+  {
+   "title": "Popular Woodworking (Bob Flexner): Can You Stain Cherry Without Blotching?",
+   "url": "https://www.popularwoodworking.com/finishing/cherry-without-blotching/"
+  },
+  {
+   "title": "USDA, Wood Handbook (Agriculture Handbook 72, 1955), US Government Publishing Office",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A-PURL-gpo18642/pdf/GOVPUB-A-PURL-gpo18642.pdf"
+  },
+  {
+   "title": "USDA Forest Products Laboratory, Research Paper FPL 150 on hardwood veneer, US Government Publishing Office",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo184455/pdf/GOVPUB-A13-PURL-gpo184455.pdf"
+  },
+  {
+   "title": "Danzer: Natural Veneer specification sheet (March 2026)",
+   "url": "https://www.danzer.com/hubfs/DAN_Spec%20Sheet_NATURAL%20VENEER.pdf?hsLang=en"
+  },
+  {
+   "title": "University of Hamburg, Richter and Dallwitz, Commercial timbers: Prunus avium, P. serotina",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/rospravi.htm"
+  },
+  {
+   "title": "NHLA, Rules for the Measurement and Inspection of Hardwood (2019), cherry rule, copy at Hardwoods Inc.",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "Bavarian State Institute of Forestry (LWF Wissen 65): Das Holz des Kirschbaums, table after DIN 68100",
+   "url": "https://lwf.bayern.de/mam/cms04/forsttechnik/dateien/w65-holz-des-kirschbaums-eigenschaften-und-verwendung.pdf"
+  },
+  {
+   "title": "Penn State Extension: Factors That Influence Timber Prices",
+   "url": "https://extension.psu.edu/factors-that-influence-timber-prices"
+  },
+  {
+   "title": "Penn State Extension: Pennsylvania Timber Market Report, Third Quarter 2026",
+   "url": "https://extension.psu.edu/pennsylvania-timber-market-report-third-quarter-2026"
+  },
+  {
+   "title": "NHLA Species Guide: Cherry",
+   "url": "https://www.nhla.com/species-guide/cherry"
+  },
+  {
+   "title": "AHEC, China and Southeast Asia market report, August 2026 (Appalachian Hardwood Manufacturers)",
+   "url": "https://appalachianhardwood.org/wp-content/uploads/2026/09/China-SEAsia-August-2026.pdf"
+  },
+  {
+   "title": "AHEC, China and Southeast Asia market report, April 2026 (Appalachian Hardwood Manufacturers)",
+   "url": "https://appalachianhardwood.org/wp-content/uploads/2026/04/China-SEAsia-April-2026.pdf"
+  },
+  {
+   "title": "Fordaq: US hardwood sawn exports, 23 October 2026",
+   "url": "https://www.fordaq.com/news/Market_Analysis_US_hardwood_sawn_128770.html"
+  },
+  {
+   "title": "Penn State Extension: Pennsylvania Timber Market Report, First Quarter 2026",
+   "url": "https://extension.psu.edu/pennsylvania-timber-market-report-first-quarter-2026"
+  },
+  {
+   "title": "Penn State Extension: Pennsylvania Timber Market Report, Second Quarter 2026",
+   "url": "https://extension.psu.edu/pennsylvania-timber-market-report-second-quarter-2026"
+  },
+  {
+   "title": "Illinois DNR, Wooden Dollars: National and Regional Markets (2026)",
+   "url": "https://dnr.illinois.gov/conservation/forestry/wooden-dollars/national-and-regional-markets.html"
+  },
+  {
+   "title": "Illinois DNR, Wooden Dollars: International Markets (2026)",
+   "url": "https://dnr.illinois.gov/conservation/forestry/wooden-dollars/international-markets.html"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2019/2072, consolidated 15 October 2026, Annexes VII and XI",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2072-20261015"
+  },
+  {
+   "title": "AITIM, Informe de mercado: maderas de frondosas (2015)",
+   "url": "https://bosquesnaturales.com/wp-content/uploads/2015/12/413-Informe-Mercado-AITIM.pdf",
+   "lang": "es"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

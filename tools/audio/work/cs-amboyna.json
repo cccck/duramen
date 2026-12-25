@@ -1,0 +1,60 @@
+{
+ "key": "4d4918096e9df220",
+ "seconds": 119.2,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.03,
+   "seed": 11,
+   "pace": 12.7,
+   "gap": 0.96,
+   "text": "Nejlevnější laboratoř na amboinu máte v kuchyňské skříňce. Je to sklenice. Nalijete vodu, přihodíte pár hoblin, minutku počkáte a posvítíte na ni ultrafialovou lampou. Když se rozzáří, jste na dobré cestě. Když zůstane mrtvá, leží před vámi bratranec z Barmy nebo z Afriky, a ten cestuje na úplně jiné papíry.",
+   "heard": "Nejlevnější laboratož na Amboinu máte v kuchyňské skřínce. Je to sklenice. Nalijete vodu, přihodíte pár hoblin. Minutku počkáte a posvítíte na ni ultrafialovou lampou. Když se rozáří, jste na dobré cestě. Když zůstane mrtvá, leží před vámi bratranec z Barmy nebo z Afriky a ten cestuje na úplně jiné papíry."
+  },
+  {
+   "part": 1,
+   "score": 0.048,
+   "seed": 11,
+   "pace": 14.3,
+   "gap": 0.76,
+   "text": "V sedmnáctém století lidé tu modrou vodu pili. Poháry z tohohle dřeva se vozily z Filipín oklikou přes Mexiko a věřilo se, že pomáhají. Robert Boyle do ní radši kápl kyselinu, modrá zhasla a on si to poctivě zapsal. Jak dopadli pacienti, to si nezapsal nikdo.",
+   "heard": "V 17. století lidé tu modrou vodu pily. Poháry z tohohle dřeva se vozily z Filipín oklikou přes Mexiko a věřilo se, že pomáhají. Robert Boyle do ní radši kápl kyselinu. Modrá zhasla a on si to poctivě zapsal. Jak dopadly pacienti, to si nezapsal nikdo."
+  },
+  {
+   "part": 2,
+   "score": 0.038,
+   "seed": 11,
+   "pace": 13.2,
+   "gap": 0.78,
+   "text": "A teď to, co vydělává. O amboině se ví, že je drahá, a v masivu to sedí. Hranolek na pero vyjde na víc než tři sta dolarů za kilo. Jenže dýha stojí zhruba tolik co ořechová kořenice, někdy i míň. Až bude tedy někdo chtít červenou palubní desku plnou oček a začne se omlouvat, že na ni nemá, vlídně přikyvujte a potom mu nabídněte dýhu.",
+   "heard": "A teď to, co vydělává. O Ambojně se ví, že je drahá a v masivu to sedí. Hranolek na pero vyjde na víc než 300 dolarů za kilo. Jenže dýha stojí zhruba tolik co ořechová kořenice, někdy i mín. Až bude tedy někdo chtít červenou palubní desku plnou oček a začne se omlouvat, že na ní nemá, vlídně přikivujte a potom mu nabídněte dýhu."
+  },
+  {
+   "part": 3,
+   "score": 0.07,
+   "seed": 23,
+   "pace": 13.6,
+   "gap": 0.86,
+   "text": "Jenom si všechno přeměřte. Zaplatíte celý obdélník i s rohy, které tam nejsou, a ořez vám sebere další centimetry. Listy kupujte o pět centimetrů větší, než je panel. A tlusté špalky nejdřív potěžkejte. Chodí mokré a zalité ve vosku, takže platíte i vodu.",
+   "heard": "Jenom si všechno přeměřte. Zaplatíte celý obdelník i s rohy, které tam nejsou, a ořez vám sebere další centimetry. Listy kupujte o 5 cm větší, než je panel. A tlusté špalky nejdřív potěškejte. Chodí mokré a zalité ve vosku, takže platíte i vodu."
+  },
+  {
+   "part": 4,
+   "score": 0.011,
+   "seed": 11,
+   "pace": 13.3,
+   "gap": 0.74,
+   "text": "Ještě se zeptejte, odkud je. Filipíny vyvezly v roce devatenáct set osmdesát pět tři tisíce tun a o tři roky později zavřely dveře každému obyčejnému prknu. Papua Nová Guinea ji vydá jen opracovanou. Kdyby vám odtamtud někdo volal, že má levnou kulatinu, popřejte mu hezký den.",
+   "heard": "Ještě se zeptejte, odkud je. Filipíny vyvezly v roce 1985 tři tisíce tun a o tři roky později zavřeli dveře každému obyčejnému prknu. Papua Nová Gvinea ji vydá jen opracovanou. Kdyby vám odtamtud někdo volal, že má levnou kulatinu, popřejte mu hezký den."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 13.9,
+   "gap": 0.82,
+   "text": "A až se bude brousit, stoupněte si k tomu. Voní trochu po růžích. Napsat to na fakturu se zatím nikomu nepovedlo.",
+   "heard": "A až se bude brousit, stoupněte si k tomu. Voní trochu po růžích. Napsat to na fakturu se zatím nikomu nepovedlo."
+  }
+ ]
+}

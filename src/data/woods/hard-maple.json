@@ -1,0 +1,102 @@
+{
+ "id": "hard-maple",
+ "family": "Sapindaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Arce canadiense",
+  "Arce de azúcar",
+  "Maple duro",
+  "Sugar maple",
+  "Rock maple",
+  "Birdseye maple"
+ ],
+ "countries": [
+  "US",
+  "CA"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 620,
+  "max": 750,
+  "typical": 705
+ },
+ "janka": 6450,
+ "durability": 5,
+ "stability": 3,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 4.8,
+  "tangential": 9.9
+ },
+ "uses": [
+  "flooring",
+  "sports",
+  "furniture",
+  "musical-instruments",
+  "veneer",
+  "turning",
+  "joinery",
+  "small-objects",
+  "knife-handles"
+ ],
+ "hex": [
+  "#efe0c4",
+  "#e2c9a0",
+  "#b98d63"
+ ],
+ "related": [
+  "european-beech",
+  "birch",
+  "black-cherry",
+  "black-walnut"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   5,
+   16
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2017,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: hard maple",
+   "url": "https://www.wood-database.com/hard-maple/"
+  },
+  {
+   "title": "Fastmarkets: US hardwood industry decline, 2026",
+   "url": "https://www.fastmarkets.com/insights/hardwood-industry-decline-deepens-as-sawmill-closures-rising-costs-and-weak-demand-pressure-producers/"
+  },
+  {
+   "title": "USDA Forest Service: birdseye maple",
+   "url": "https://research.fs.usda.gov/treesearch/10800"
+  },
+  {
+   "title": "Stokke: birdseye sugar maple (1994)",
+   "url": "https://works.bepress.com/douglas_stokke/13/"
+  },
+  {
+   "title": "NPR: broken bats",
+   "url": "https://www.npr.org/2013/08/03/208638967/how-the-major-leagues-addressed-its-broken-bat-problem"
+  },
+  {
+   "title": "Engineering Toolbox: density of wood species",
+   "url": "https://www.engineeringtoolbox.com/wood-density-d_40.html"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Rare Woods USA: Hard maple, prices",
+   "url": "https://www.rarewoodsusa.com/species/maple-hard/"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "merbau",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "kwila",
+  "ipil",
+  "ifit",
+  "vesi",
+  "hintsy",
+  "Moluccan ironwood",
+  "Borneo teak"
+ ],
+ "countries": [
+  "ID",
+  "PG",
+  "MY",
+  "PH",
+  "FJ",
+  "SB",
+  "AU",
+  "TH",
+  "VN",
+  "MG"
+ ],
+ "plantations": [],
+ "countriesMore": true,
+ "density": {
+  "min": 630,
+  "max": 1040,
+  "typical": 820
+ },
+ "janka": 8185,
+ "durability": 1,
+ "stability": 5,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 2.9,
+  "tangential": 4.8
+ },
+ "uses": [
+  "flooring",
+  "decking",
+  "doors-windows",
+  "joinery",
+  "construction",
+  "furniture",
+  "boatbuilding",
+  "carving"
+ ],
+ "hex": [
+  "#7a4326",
+  "#a8663a",
+  "#4f2a1a",
+  "#d8b23c"
+ ],
+ "related": [
+  "meranti",
+  "ipe",
+  "jatoba",
+  "teak"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": [
+   708,
+   1746
+  ],
+  "retailUsdBf": [
+   6.1,
+   8.5
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "NT",
+  "iucnYear": 2020,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "Tropix 2026: Merbau (CIRAD)",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Asia/MERBAU%202026_EN.PDF"
+  },
+  {
+   "title": "The Wood Database: Merbau",
+   "url": "https://www.wood-database.com/merbau/"
+  },
+  {
+   "title": "EIA: The Last Frontier",
+   "url": "https://eia-international.org/report/the-last-frontier/"
+  },
+  {
+   "title": "Wikipedia: Intsia bijuga",
+   "url": "https://en.wikipedia.org/wiki/Intsia_bijuga"
+  },
+  {
+   "title": "Wikipedia Indonesia: Merbau (density range)",
+   "url": "https://id.wikipedia.org/wiki/Merbau"
+  },
+  {
+   "title": "Fustes Esteba: merbau, price per cubic metre, December 2026 (Spanish)",
+   "url": "https://www.esteba.com/es/merbau"
+  },
+  {
+   "title": "Rare Woods South Africa: price list, 21 April 2026",
+   "url": "https://www.rarewoods.co.za/wp-content/uploads/2026/04/Yellow-list-21-April-2026.pdf"
+  }
+ ]
+}

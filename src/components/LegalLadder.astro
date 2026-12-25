@@ -1,0 +1,42 @@
+---
+/** Woods grouped by how hard they are to trade, hardest first. */
+import { t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { href } from '../lib/routes.ts';
+import { getWoods, getWoodText } from '../lib/data.ts';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const steps = ([4, 3, 2, 1] as const).map((risk) => ({ risk, woods: getWoods().filter((w) => w.legal.risk === risk) })).filter((s) => s.woods.length);
+---
+<div class="ladder">
+  <p>{t(lang, 'risk.all')}</p>
+  {steps.map(({ risk, woods }) => (
+    <section data-risk={risk}>
+      <h3>{t(lang, `risk.${risk}`)}</h3>
+      {risk === 1 ? (
+        <p>{woods.map((w, i) => <Fragment>{i > 0 && ', '}<a href={href(lang, 'wood', w.id, 'legal')}>{w.names[lang]}</a></Fragment>)}.</p>
+      ) : (
+        <dl>{woods.map((w) => (
+          <div>
+            <dt><a href={href(lang, 'wood', w.id, 'legal')}>{w.names[lang]}</a><span>{t(lang, `cites.${w.legal.cites ?? 'none'}` as UiKey)}</span></dt>
+            <dd><details><summary>{t(lang, 'wood.legal')}<span class="visually-hidden">: {w.names[lang]}</span></summary><p>{getWoodText(w.id, lang).legal}</p></details></dd>
+          </div>
+        ))}</dl>
+      )}
+    </section>
+  ))}
+</div>
+<style>
+  .ladder { font: 400 0.9375rem/1.5 var(--sans); display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  section { --mark: var(--common); }
+  section[data-risk='2'] { --mark: var(--origin); }
+  section[data-risk='3'], section[data-risk='4'] { --mark: var(--luxury); }
+  h3 { font: 700 1.125rem/1.2 var(--sans); width: fit-content; max-width: 100%; overflow-wrap: anywhere; padding: 0.5rem 0.9rem; border: 3px solid var(--mark); margin-bottom: 0.75rem; }
+  dl > div { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 0.25rem 1.5rem; padding: 0.75rem 0; border-top: 1px solid var(--line); }
+  dt { font-weight: 700; }
+  dt span { display: block; font-weight: 400; font-size: 0.8125rem; color: var(--ink-2); }
+  summary { cursor: pointer; width: fit-content; min-height: 1.5rem; }
+  details p { margin-top: 0.4rem; }
+  @media (max-width: 44rem) { dl > div { grid-template-columns: minmax(0, 1fr); } }
+  @media print { details::details-content { content-visibility: visible; block-size: auto; } }
+</style>

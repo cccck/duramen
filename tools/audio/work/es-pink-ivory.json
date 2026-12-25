@@ -1,0 +1,60 @@
+{
+ "key": "5be3416141586161",
+ "seconds": 120.4,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.9,
+   "gap": 0.86,
+   "text": "Tarde o temprano alguien le dirá que el pink ivory, el marfil rosa, es más raro que los diamantes. Usted pregúntele qué ancho tienen sus tablas. En Sudáfrica hay sitios donde el árbol es bastante corriente. Lo que ocurre es que no engorda, así que no espere ver una tabla de dos palmos de ancho.",
+   "heard": "Tarde o temprano alguien le dirá que el pink ivory, el marfil rosa, es más raro que los diamantes. Usted pregúntele qué ancho tienen sus tablas. En Sudáfrica hay sitios donde el árbol es bastante corriente. Lo que ocurre es que no engorda. Así que no espere ver una tabla de dos palmos de ancho."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.3,
+   "gap": 0.7,
+   "text": "Rosa sí que es, y hay piezas del color del chicle sin que nadie las haya pintado. El problema viene luego. La luz las va apagando hasta dejarlas pardas, todas, y nadie sabe decirle en cuánto tiempo. Cuéntelo usted antes de que lo descubra el cliente. Haga la foto junto a la ventana, póngale la fecha y escriba en la factura que el color cambia. El que lo sabe se encoge de hombros y la compra igual. El que no lo sabe llama por teléfono.",
+   "heard": "Rosa sí que es. Y hay piezas del color del chicle sin que nadie las haya pintado. El problema viene luego. La luz las va apagando hasta dejarlas pardas. Todas. Y nadie sabe decirle en cuánto tiempo. Cuéntelo usted antes de que lo descubra el cliente. Haga la foto junto a la ventana, póngale la fecha y escriba en la factura que el color cambia. El que lo sabe se encoge de hombros y la compra igual. El que no lo sabe llama por teléfono."
+  },
+  {
+   "part": 2,
+   "score": 0.008,
+   "seed": 11,
+   "pace": 15.9,
+   "gap": 1.02,
+   "text": "Con el precio pasa algo curioso, y es que lo sube la sierra. En Estados Unidos, una tabla buena anda por los ciento diez dólares el pie tablar. La misma madera en cuadradillos limpios, de los que se ponen en el torno, se vende a trescientos, y si tiene figura, a quinientos. Si prefiere aserrar usted, más de un tercio de la tabla tiene que salir perfecto solo para quedarse como estaba.",
+   "heard": "Con el precio pasa algo curioso, y es que lo sube la sierra. En Estados Unidos, una tabla buena anda por los 110 dólares el pie tablar. La misma madera en cuadradillos limpios, de los que se ponen en el torno, se vende a 300, y si tiene figura, a 500. Si prefiere acerrar usted, más de un tercio de la tabla tiene que salir perfecto solo para quedarse como estaba."
+  },
+  {
+   "part": 3,
+   "score": 0.03,
+   "seed": 11,
+   "pace": 13.2,
+   "gap": 0.6,
+   "text": "Si se la ofrecen barata, seguramente será arce con una mano de tinte. Sopéselo. Al lado del pink ivory, el arce parece hueco. Y si todavía duda, pase una lija por la esquina.",
+   "heard": "Si se la ofrecen barata, seguramente será arce con una mano de tinte. Sópeselo. Al lado del pink ivory, el arce parece hueco. Y si todavía duda, pase una lija por la esquina."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.1,
+   "gap": 0.6,
+   "text": "Antes de pagar, pida un número. Sudáfrica protege el árbol desde dos mil veintidós, y hace falta licencia para cortarlo, para transportarlo, para venderlo y para sacarlo del país. Sin ella hay multas, y puede haber cárcel. Dicen que hace tiempo el bastón de esta madera era solo para los jefes, y mire, ahora también hay que pedir permiso.",
+   "heard": "Antes de pagar, pida un número. Sudáfrica protege el árbol desde 2022 y hace falta licencia para cortarlo, para transportarlo, para venderlo y para sacarlo del país. Sin ella hay multas y puede haber cárcel. Dicen que hace tiempo el bastón de esta madera era solo para los jefes. Y mire, ahora también hay que pedir permiso."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.9,
+   "gap": 0.54,
+   "text": "En las calles de Venda, mientras tanto, el árbol se vende de otra manera. Da una fruta pequeña y dulce que se come en el momento, y a esa no le da tiempo a perder el color.",
+   "heard": "En las calles de Venda, mientras tanto, el árbol se vende de otra manera. Da una fruta pequeña y dulce que se come en el momento, y a esa no le da tiempo a perder el color."
+  }
+ ]
+}

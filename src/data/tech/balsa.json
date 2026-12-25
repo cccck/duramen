@@ -1,0 +1,309 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.12,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 19.6,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 3.71,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 11.6,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 2.1,
+   "s": [
+    3
+   ]
+  },
+  "janka_n": {
+   "v": 300,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 2.3,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.0,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 8.5,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.1,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.27,
+   "s": [
+    3
+   ]
+  },
+  "fsp_pct": {
+   "v": 34,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   5,
+   5
+  ],
+  "termites": "S",
+  "borers": "S",
+  "treatHeart": 1,
+  "treatSap": 1,
+  "useClass": 1,
+  "s": [
+   2,
+   5
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "stain",
+   "warp",
+   "checks",
+   "case-hardening"
+  ],
+  "schedule": "US T10-D4S (4/4–6/4), T8-D3S (8/4) · CIRAD 4 (55 °C / 82 % → 65 °C / 24 %)",
+  "s": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "machining": {
+  "blunting": "low",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   14,
+   15,
+   17,
+   18
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.22",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   39,
+   40,
+   41
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Balsa",
+   "url": "https://www.wood-database.com/balsa/"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ATIBT, ITTO; Quae 2017): Balsa",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "USDA Forest Products Laboratory: Wood Handbook (2010 edition)",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "USDA Forest Products Laboratory: Dry kiln schedules for commercial woods, FPL-GTR-57",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "ACIAR Technical Report 73 (Midgley et al. 2010): Balsa: biology, production and economics in Papua New Guinea",
+   "url": "https://www.aciar.gov.au/sites/default/files/legacy/node/12685/balsa_biology_production_and_economics_in_papua__40057.pdf"
+  },
+  {
+   "title": "Gurit: Balsaflex data sheet PDS-Balsaflex-12-0321",
+   "url": "https://gurit.com/wp-content/uploads/bsk-pdf-manager/2022/08/balsaflex.pdf"
+  },
+  {
+   "title": "Gurit: Structural core processing guide, December 2025",
+   "url": "https://www.gurit.com/wp-content/uploads/2025/12/Structural-Core-Processing-Guide-2025.pdf"
+  },
+  {
+   "title": "Gurit: Kerdyn PET foam data sheet PDS-Kerdyn-12-1023",
+   "url": "https://www.gurit.com/wp-content/uploads/bsk-pdf-manager/2023/10/PDS-Kerdyn-12-1023.pdf"
+  },
+  {
+   "title": "Easy Composites: End-grain balsa (data and price, December 2026)",
+   "url": "https://www.easycomposites.co.uk/end-grain-balsa"
+  },
+  {
+   "title": "Easy Composites: EasyCell75 closed-cell PVC foam (data and price, December 2026)",
+   "url": "https://www.easycomposites.co.uk/easycell75-closed-cell-pvc-foam"
+  },
+  {
+   "title": "CoreLite: BALSASUD core",
+   "url": "https://www.corelitecomposites.com/balsasud-core"
+  },
+  {
+   "title": "3A Composites Core Materials: BALTEK balsa",
+   "url": "https://www.3accorematerials.com/en/markets-and-products/baltek-balsa"
+  },
+  {
+   "title": "EPD International: EPD-IES-0009126, BALTEK SBC / SB balsa core",
+   "url": "https://environdec.com/library/epd9126"
+  },
+  {
+   "title": "Model Aviation (Academy of Model Aeronautics): Balsa density, grain and grade",
+   "url": "https://www.modelaviation.com/balsa"
+  },
+  {
+   "title": "Modulor, Berlin: Balsa board",
+   "url": "https://modulor.de/en/balsa-board.html"
+  },
+  {
+   "title": "Fijnhout Drenthe: Balsa (in Dutch)",
+   "url": "https://fijnhoutdrenthe.nl/produkt/balsa/"
+  },
+  {
+   "title": "Epoxyworks (Gougeon Brothers): Replacing damaged balsa core",
+   "url": "https://www.epoxyworks.com/replacing-damaged-balsa-core/"
+  },
+  {
+   "title": "Epoxyworks (Gougeon Brothers): More on cores",
+   "url": "https://www.epoxyworks.com/more-on-cores/"
+  },
+  {
+   "title": "Practical Sailor: Can glue injection fix rotten core?",
+   "url": "https://www.practical-sailor.com/boat-maintenance/can-glue-injection-fix-rotten-core/"
+  },
+  {
+   "title": "Environmental Investigation Agency, October 2024: report on balsa in wind turbines",
+   "url": "https://eia.org/wp-content/uploads/2024/10/EIA_US_Wind_Turbine_Timber_Report_1024_FINAL.pdf"
+  },
+  {
+   "title": "US International Trade Commission, 2022: From balsa wood to polymer foam in wind turbine blades",
+   "url": "https://www.usitc.gov/publications/332/executive_briefings/ebot_from_balsa_wood_to_polymer_foam_in_wind_turbine_blades.pdf"
+  },
+  {
+   "title": "El Universo, 31 August 2026: Ecuador's timber trade and Asia (in Spanish)",
+   "url": "https://eluniverso.com/noticias/economia/apertura-comercial-asia-madera-ecuador-2026-nota/"
+  },
+  {
+   "title": "KCH FM, 20 August 2026: Ecuador's national balsa strategy (in Spanish)",
+   "url": "https://kchcomunicacion.com/2026/08/20/ecuador-fortalece-la-cadena-de-balsa-para-proteger-su-acceso-a-mercados-internacionales-2/"
+  },
+  {
+   "title": "El Comercio, 22 December 2026: balsa agreement with Siemens Energy (in Spanish)",
+   "url": "https://www.elcomercio.com/lideres/acuerdo-balsa-ecuatoriana-actor-clave-transicion-energetica/"
+  },
+  {
+   "title": "Vistazo, 24 February 2026: Ecuador's forest exports hit a record in 2025 (in Spanish)",
+   "url": "https://www.vistazo.com/negocios/2026-02-24-ecuador-exportaciones-forestales-record-LO10697480"
+  },
+  {
+   "title": "Teleamazonas: Ecuador's exports, January to October 2026 (in Spanish)",
+   "url": "https://www.teleamazonas.com/actualidad/noticias/economia/exportaciones-ecuador-superan-34000-millones-enero-octubre-136003/"
+  },
+  {
+   "title": "Schweiter Technologies (3A Composites): Annual report 2025",
+   "url": "https://www.schweiter.ch/download/332/en_schweiter_annual_report_24_03_2026_v1_1774373282"
+  },
+  {
+   "title": "Schweiter Technologies (3A Composites): Half-year report 2026",
+   "url": "https://www.schweiter.ch/download/338/2026_h1_semi_annual_report_final_1784865377"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:23, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 September 2025",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8476&no=1"
+  },
+  {
+   "title": "UK Integrated Online Tariff: heading 4407, sawn wood",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "European Commission: EU deforestation regulation, country classification list",
+   "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/countries-and-partnerships/country-classification-list_en"
+  },
+  {
+   "title": "European Commission: EU deforestation law applies from the end of 2026 (15 December 2026)",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, EU wildlife trade annexes",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "ACIAR final report FST/2009/016 (2016): Improving the Papua New Guinea balsa value chain",
+   "url": "https://www.aciar.gov.au/sites/default/files/2021-12/fst-2009-016_final_report_0.pdf"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Ochroma pyramidale",
+   "url": "https://www.delta-intkey.com/wood/en/www/bomoclag.htm"
+  },
+  {
+   "title": "The Wood Database: Paulownia",
+   "url": "https://www.wood-database.com/paulownia/"
+  },
+  {
+   "title": "The Wood Database: Okoume",
+   "url": "https://www.wood-database.com/okoume/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

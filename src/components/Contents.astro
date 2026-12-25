@@ -1,0 +1,35 @@
+---
+/** Contents of a long page: a rail that stays in view on wide screens, a list that folds away on narrow ones. */
+import { t, type Lang } from '../lib/i18n.ts';
+
+interface Props { lang: Lang; items: { id: string; text: string }[] }
+const { lang, items } = Astro.props;
+---
+<nav class="rail" aria-label={t(lang, 'wood.contents')}>
+  <details open>
+    <summary>{t(lang, 'wood.contents')}</summary>
+    <ol>{items.map((i) => <li><a href={`#${i.id}`}>{i.text}</a></li>)}</ol>
+  </details>
+  <script is:inline>{ const narrow = matchMedia('(max-width: 72rem)'), list = document.currentScript.previousElementSibling; const set = () => { list.open = !narrow.matches; }; set(); narrow.addEventListener('change', set); }</script>
+</nav>
+<style>
+  .rail { position: sticky; top: 5.5rem; align-self: start; font-size: 0.875rem; line-height: 1.35; }
+  summary { display: flex; justify-content: space-between; align-items: center; padding-bottom: 0.6rem; border-bottom: 2px solid var(--ink); font-weight: 700; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ''; width: 0.55rem; height: 0.55rem; margin-right: 0.4rem; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  details[open] summary::after { transform: rotate(225deg); }
+  ol { list-style: none; padding: 0; }
+  a { display: block; padding: 0.5rem 0; text-decoration: none; border-bottom: 1px solid var(--line); }
+  a:hover { text-decoration: underline; }
+  /* The 5px keep the focus ring clear of the scrolling box. */
+  @media (min-width: 72.01rem) { .rail { max-height: calc(100vh - 6.5rem); margin: -5px; padding: 5px; overflow-y: auto; } }
+  @media (min-width: 72.01rem) and (max-height: 50rem) { .rail { font-size: 0.8125rem; line-height: 1.25; } a { padding: 0.27rem 0; } }
+  @media (max-width: 72rem) {
+    .rail { position: static; width: 100%; font-size: 0.9375rem; }
+    summary { min-height: 3rem; padding: 0.5rem 0; }
+    ol { columns: 2; column-gap: 2rem; }
+    li { break-inside: avoid; }
+    a { padding: 0.7rem 0; }
+  }
+  @media (max-width: 34rem) { ol { columns: 1; } }
+</style>

@@ -1,0 +1,60 @@
+{
+ "key": "7814bf12f67fe2a7",
+ "seconds": 125.2,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.9,
+   "gap": 0.84,
+   "text": "Cuando un cliente le pida wengué, pregúntele si quiere la madera o el color. No se lo tomará a mal. En los noventa, según cuentan, un decorador de París lo puso tan de moda que la palabra echó a volar sola, y ahora hay cocinas enteras de color wengué que son de roble con tinte. Si lo que busca es el tono, véndale el roble y todos contentos.",
+   "heard": "Cuando un cliente le pida wengué, pregúntele si quiere la madera o el color. No se lo tomará a mal. En los 90, según cuentan, un decorador de París lo puso tan de moda que la palabra echó a volar sola. Y ahora hay cocinas enteras de color wengué que son de roble con tinte. Si lo que busca es el tono, véndale el roble y todos contentos."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.9,
+   "gap": 0.82,
+   "text": "Si quiere la madera, dígale usted dos cosas antes de que las descubra él. La primera es que se mueve. Circula una lista estadounidense que le da una merma de menos del seis por ciento, y con ese número se vende como estable. El número encaja con el panga panga, que es su hermana. El wengué de verdad pasa del ocho.",
+   "heard": "Si quiere la madera, dígale usted dos cosas antes de que las descubra él. La primera es que se mueve. Circula una lista estadounidense que le da una merma de menos del 6% y con ese número se vende como estable. El número encaja con el panga panga, que es su hermana. El wengué de verdad pasa del 8."
+  },
+  {
+   "part": 2,
+   "score": 0.036,
+   "seed": 11,
+   "pace": 15.2,
+   "gap": 1.28,
+   "text": "Una tabla de doce centímetros puede encoger dos milímetros cuando se enciende la calefacción, y por dos milímetros ya le llaman por teléfono. La segunda es que el sol lo aclara, al revés que a casi todas las maderas oscuras. El día que aparten la alfombra, seguirá dibujada en el suelo. Póngalo por escrito y se ahorra el perito.",
+   "heard": "Una tabla de 12 centímetros puede encoger 2 milímetros cuando se enciende la calefacción y por 2 milímetros ya le llaman por teléfono. La segunda es que el sol lo aclara, al revés que a casi todas las maderas oscuras. El día que aparten la alfombra seguirá dibujada en el suelo. Póngalo por escrito y se ahorra el perito."
+  },
+  {
+   "part": 3,
+   "score": 0.03,
+   "seed": 11,
+   "pace": 15.3,
+   "gap": 1.18,
+   "text": "Precio de referencia no busque, porque no lo publica nadie. Cada lote se habla. En un almacén holandés, el metro cúbico andaba en diciembre de dos mil veintiséis por los tres mil ochocientos euros, bastante más que el padouk de la estantería de al lado. Lo que sí tiene fecha es el final de la troza. Camerún ya no la deja salir, y toda África central quiere cerrar en enero de dos mil veintiocho.",
+   "heard": "Precio de referencia no busque, porque no lo publica nadie. Cada lote se habla. En un almacén holandés, el metro cúbico andaba en diciembre de 2026 por los 3.800 euros, bastante más que el paduc de la estantería de al lado. Lo que sí tiene fecha es el final de la troza. Camerún ya no la deja salir y toda África Central quiere cerrar en enero de 2028."
+  },
+  {
+   "part": 4,
+   "score": 0.021,
+   "seed": 11,
+   "pace": 15.2,
+   "gap": 1.16,
+   "text": "Los papeles, léalos con mala idea. No necesita permiso CITES, y por eso mismo la gente se relaja. En Alemania han confiscado troncos que venían con documentos falsos. Y hubo un contrato, en un pueblo del Congo, que pagaba al jefe quince dólares por tronco, más cerveza, tabaco y una manta. Con quince dólares, hoy no le cortan a usted ni una tabla para el queso.",
+   "heard": "Los papeles, léalos con mala idea. No necesita permisos cites y por eso mismo la gente se relaja. En Alemania han confiscado troncos que venían con documentos falsos y hubo un contrato en un pueblo del Congo que pagaba al jefe 15 dólares por tronco, más cerveza, tabaco y una manta. Con 15 dólares hoy no le cortan a usted ni una tabla para el queso."
+  },
+  {
+   "part": 5,
+   "score": 0.026,
+   "seed": 11,
+   "pace": 13.1,
+   "gap": 0.8,
+   "text": "Al cortarlo, mascarilla, y guantes siempre. Una astilla de wengué se infecta antes de que usted encuentre las pinzas.",
+   "heard": "Al cortarlo, mascarilla y guantes siempre. Una astilla de wengue se infecta antes de que usted encuentre las pinzas."
+  }
+ ]
+}

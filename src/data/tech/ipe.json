@@ -1,0 +1,311 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.91,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 177.5,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 21.3,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 90.7,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 15.4,
+   "s": [
+    4
+   ]
+  },
+  "janka_n": {
+   "v": 15520,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 5.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.1,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.4,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.25,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.41,
+   "s": [
+    3
+   ]
+  },
+  "fsp_pct": {
+   "v": 20,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   1
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": null,
+  "useClass": 4,
+  "s": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D50",
+   "grade": "NF B 52-001-1",
+   "s": [
+    2
+   ]
+  },
+  {
+   "class": "D65",
+   "grade": "NF B 52-001-1 HS ST I",
+   "s": [
+    35
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "end-splits",
+   "warp",
+   "case-hardening"
+  ],
+  "schedule": "US T3-C1 · CIRAD 9 (41 °C / 82 % → 60 °C / 34 %) · UK E",
+  "s": [
+   2,
+   3,
+   4,
+   7,
+   8,
+   11,
+   12
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": "unsuitable",
+  "gluing": "difficult",
+  "s": [
+   1,
+   2,
+   4,
+   5,
+   8,
+   11,
+   12,
+   13,
+   14,
+   15,
+   31
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Tarima ranurada: 4409.22, libre de derechos en la UE (dic. 2026).",
+   "en": "Grooved decking: 4409.22, free of duty in the EU (Dec 2026).",
+   "cs": "Drážkovaná terasová prkna: 4409.22, v EU bez cla (prosinec 2026)."
+  },
+  "s": [
+   32,
+   33,
+   34
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Ipe",
+   "url": "https://www.wood-database.com/ipe/"
+  },
+  {
+   "title": "Tropical Timber Atlas (ATIBT, CIRAD, ITTO; Quae 2017): Ipê",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "GD Holz, Merkblattreihe Holzarten, sheet 113: Ipé, Lapacho (October 2024)",
+   "url": "https://www.gdholz.net/services/files/holzarten-merkblaetter/113_Ipe_Lapacho.pdf"
+  },
+  {
+   "title": "ITTO Lesser Used Species: Ipê (Tabebuia serratifolia)",
+   "url": "https://www.tropicaltimber.info/specie/ipe-tabebuia-serratifolia/"
+  },
+  {
+   "title": "Houtdatabase (Houtvademecum): Ipé",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/31"
+  },
+  {
+   "title": "IPT São Paulo, Informações sobre madeiras: Ipê",
+   "url": "https://madeiras.ipt.br/ipe/",
+   "lang": "pt"
+  },
+  {
+   "title": "FNB, LCB, ATIBT, ARBUST, FCBA: guide to timber decking after NF DTU 51.4 and NF B 54-040 (2020)",
+   "url": "https://www.fnbois.com/wp-content/uploads/2020/06/Guide_Terrasse-FNB-LCB-ATB-ARBUST-FCBA_avec_liens_BD.pdf"
+  },
+  {
+   "title": "J. Gibson McIlvain: Bulk ipe decking, sourcing consistent quality and grading (2026)",
+   "url": "https://blog.mcilvain.com/bulk-ipe-decking-sourcing-consistent-quality-grading.html"
+  },
+  {
+   "title": "J. Gibson McIlvain: Ipe wood, the complete guide (2026)",
+   "url": "https://blog.mcilvain.com/ipe-decking-complete-guide.html"
+  },
+  {
+   "title": "Brazilian Wood Depot: What is Grade A ipe decking? (2026)",
+   "url": "https://www.bwdepot.com/grade-a-vs-grade-b-ipe-decking/"
+  },
+  {
+   "title": "Journal of Light Construction: Installing ipe decking (2006)",
+   "url": "https://www.jlconline.com/how-to/installing-ipe-decking_o/"
+  },
+  {
+   "title": "DEG: Kompetenz in Terrassen (German decking catalogue)",
+   "url": "https://ares4.admin-intelligence.de/api/files/149/downloads/DEG%20Kompetenz%20in%20Terrassen%20Einzelseiten%20.pdf"
+  },
+  {
+   "title": "ZEG Holz: data sheet Ipé (September 2015)",
+   "url": "https://zeg-holz.de/media/c4/3d/18/1754983317/3ZBHIPE2114227530_Datenblatt_IPE_1c.pdf"
+  },
+  {
+   "title": "NWFA A200 Wood Species, 4th edition (2023)",
+   "url": "https://cdn.shopify.com/s/files/1/2953/2504/files/Wood_Species_6e91d10f-841c-4d6e-ac76-66a6dddc1816.pdf"
+  },
+  {
+   "title": "Pimentel et al. 2021: Shear strength of the glue line in tropical Amazon woods, Scientia Forestalis 49(132)",
+   "url": "https://www.repositorio.unb.br/bitstream/10482/43596/1/ARTIGO_ResistenciaCisalhamentoLinha.pdf"
+  },
+  {
+   "title": "IBAMA: non-detriment finding for Handroanthus, Roseodendron and Tabebuia (14 December 2026)",
+   "url": "https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/cites-e-comercio-exterior/arquivos/publicacoes/2026-12-14_parecer_handroanthus_ingles_red.pdf"
+  },
+  {
+   "title": "US Fish and Wildlife Service: letter on CITES CoP19 timber listings (January 2023)",
+   "url": "https://www.fws.gov/sites/default/files/documents/CoP19%20timber%20outcomes%20importer%20ltr%20FIN.pdf"
+  },
+  {
+   "title": "Brazilian Wood Depot: 1x6 or 5/4x6 hardwood decking",
+   "url": "https://www.bwdepot.com/1x6-vs-5-4x6-ipe-decking/"
+  },
+  {
+   "title": "CERNE: Simulated in-service use of wood floors (ipe, cumaru, sucupira, amêndola)",
+   "url": "https://www.scielo.br/j/cerne/a/HcctGzvzy6VWzXYVRSmfkpj/?lang=en"
+  },
+  {
+   "title": "Brazilian Wood Depot: How Brazilian hardwoods perform in real exterior conditions",
+   "url": "https://www.bwdepot.com/brazilian-hardwood-performance-by-exterior-conditions/"
+  },
+  {
+   "title": "Brazilian Wood Depot: Cupping, ventilation and drainage",
+   "url": "https://www.bwdepot.com/ipe-and-hardwoods-drainage-and-cupping/"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 November 2025",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_Nov2025.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 February 2025",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_Feb2025.pdf"
+  },
+  {
+   "title": "Forest Trends: Demand for luxury decks in Europe and North America (March 2022)",
+   "url": "https://www.forest-trends.org/wp-content/uploads/2022/03/Demand-for-Luxury-Decks-in-Europe-and-NA-is-Pushing-Ipe-to-the-Brink-of-Extinction.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 April 2025",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_Apr_2025.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 February 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_February_2026.pdf"
+  },
+  {
+   "title": "New York State Parks: Tropical hardwood purchase and use, NR-POL-020 (February 2020)",
+   "url": "https://parks.ny.gov/sites/default/files/TropicalHardwoodPolicy.pdf"
+  },
+  {
+   "title": "Brazilian Wood Depot: Cumaru Red vs. Gold (2026)",
+   "url": "https://www.bwdepot.com/cumaru-gold-vs-red/"
+  },
+  {
+   "title": "Brazilian Wood Depot: What does 'mixed length' mean?",
+   "url": "https://www.bwdepot.com/mixed-length-hardwood-decking/"
+  },
+  {
+   "title": "J. Gibson McIlvain: The best tropical hardwood for a curved deck (2026)",
+   "url": "https://blog.mcilvain.com/best-tropical-hardwood-curved-deck-steam-bent-kerfed.html"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff (TARIC data) for heading 4407, as published by HMRC for Northern Ireland, read 23 December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  },
+  {
+   "title": "CEN TC124 WG2 TG1: Approved Grading Report, visual grading (6 May 2024), supplement to EN 1912",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2024/05/AGR-VISUAL-2024-05-06.pdf"
+  }
+ ]
+}

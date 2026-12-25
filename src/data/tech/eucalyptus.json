@@ -1,0 +1,391 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.68,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 134.7,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 18.76,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 76.9,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 16.2,
+   "s": [
+    6
+   ]
+  },
+  "janka_n": {
+   "v": 10550,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 50,
+   "s": [
+    5
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 6.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 12.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 19.7,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.3,
+   "s": [
+    5
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.5,
+   "s": [
+    5
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   3,
+   5
+  ],
+  "termites": "S",
+  "borers": "D",
+  "treatHeart": 3,
+  "treatSap": 1,
+  "useClass": 2,
+  "s": [
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   51
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D40",
+   "grade": "UNE 56546 MEF (E. globulus)",
+   "s": [
+    5
+   ]
+  },
+  {
+   "class": "C35",
+   "grade": "UNE 56546 MEF (E. nitens)",
+   "s": [
+    21
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "end-splits",
+   "warp",
+   "collapse",
+   "honeycomb",
+   "case-hardening"
+  ],
+  "schedule": "E. globulus: US T3-C2 (25–40 mm) · E. grandis: CIRAD 7 (45 °C / 83 % → 65 °C / 29 %)",
+  "s": [
+   3,
+   4,
+   7,
+   12,
+   13,
+   14,
+   18,
+   19
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "care",
+  "s": [
+   1,
+   3,
+   4,
+   5,
+   7,
+   9,
+   15,
+   22,
+   23,
+   24,
+   25
+  ]
+ },
+ "hs": {
+  "logs": "4403.98",
+  "sawn": "4407.99",
+  "veneer": "4408.90",
+  "note": {
+   "es": "No cuenta como madera tropical aunque haya crecido en el trópico. Solo la troza tiene subpartida propia.",
+   "en": "Not a tropical wood for customs, even when grown in the tropics. Only logs have a subheading of their own.",
+   "cs": "Pro celnici není tropickým dřevem, ani když rostl v tropech. Vlastní podpoložku má jen kulatina."
+  },
+  "s": [
+   52,
+   53,
+   54
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Blue Gum (Eucalyptus globulus)",
+   "url": "https://www.wood-database.com/blue-gum/"
+  },
+  {
+   "title": "The Wood Database: Rose Gum (Eucalyptus grandis)",
+   "url": "https://www.wood-database.com/rose-gum/"
+  },
+  {
+   "title": "The Wood Database: Lyptus",
+   "url": "https://www.wood-database.com/lyptus/"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ATIBT, ITTO; Quae 2017): Eucalyptus grandis",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "CIS Madeira, Xunta de Galicia: Applications of eucalyptus wood (Spanish and English)",
+   "url": "https://cismadeira.xunta.gal/sites/default/files/2023-05/l.aplicacioneseucalipto.pdf"
+  },
+  {
+   "title": "Crespo et al. 2020, Materials 13(4), 906: mechanical properties of clear Galician Eucalyptus globulus",
+   "url": "https://www.mdpi.com/1996-1944/13/4/906"
+  },
+  {
+   "title": "Leggate et al. 2026, Construction and Building Materials 537: review of Eucalyptus globulus processing (Queensland Government repository)",
+   "url": "https://era.dpi.qld.gov.au/id/eprint/15846/1/1-s2.0-S095006182602115X-main.pdf"
+  },
+  {
+   "title": "CODIFAB / FCBA: guide to the durability of wood in construction, table after EN 350:2016 (in French)",
+   "url": "https://www.codifab.fr/uploads/media/61af7e6b41d04/comprendre-et-maitriser-la-durabilite-du-bois-dans-la-construction-web-v2.pdf"
+  },
+  {
+   "title": "Teknos wood data sheet: Eucalyptus (plantation), E. grandis and E. saligna",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_eucalyptus_03_en.pdf"
+  },
+  {
+   "title": "Knapic et al. 2018: ground-contact test of six-year-old Portuguese Eucalyptus globulus",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6539385.pdf"
+  },
+  {
+   "title": "Forest and Wood Products Australia: Tasmanian blue gum plantations",
+   "url": "https://fwpa.com.au/report/tasmanian-blue-gum/"
+  },
+  {
+   "title": "USDA Forest Products Laboratory: Dry kiln schedules for commercial woods, FPL-GTR-57",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "Rozas et al. 2005, Maderas. Ciencia y tecnologia 7(2): kiln drying of Chilean Eucalyptus globulus and E. nitens (in Spanish)",
+   "url": "https://www.redalyc.org/pdf/485/48570205.pdf"
+  },
+  {
+   "title": "Urufor: Red Grandis FAS / F1F grade sheet",
+   "url": "https://media.bluestonepim.com/484b5a82-7077-46ea-8bbf-1318da814016/871459be-c831-4c83-b4ff-3177547a926c/RDqwnMWJ2sDt24xIb5E0qewfm/BXbIa3AwqQZ80Eqo1wti17UnG.pdf"
+  },
+  {
+   "title": "Urufor: Red Grandis brochure (Rugby Architectural Building Products)",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1622665787/Rugby/Seller%20Connect/Brocbures/Red_Grandis_Brochure-Rugby.pdf"
+  },
+  {
+   "title": "James Latham: Red Grandis",
+   "url": "https://www.lathamtimber.co.uk/products/hardwoods/red-grandis-"
+  },
+  {
+   "title": "EPD library: laminated timber blank profile (meaning of C1/DKD and C2/KKK)",
+   "url": "https://environdec.com/library/epd33667"
+  },
+  {
+   "title": "iTeh Standards: SIST EN 13226:2025, solid parquet (summary page)",
+   "url": "https://standards.iteh.ai/catalog/standards/sist/e81be43b-4efc-4cb4-8f33-78af7d8be0a4/sist-en-13226-2025"
+  },
+  {
+   "title": "Teknos UK: Moisture content and machining tolerances (joinery)",
+   "url": "https://www.teknos.com/globalassets/teknos.uk/industry/industrial-wood/technical-manual/application-guidelines/moisture-content--machining-tolerances.pdf"
+  },
+  {
+   "title": "ETSAMadera, Technical University of Madrid: finger-jointed and glued laminated Eucalyptus globulus (abstract)",
+   "url": "https://blogs.upm.es/ETSAMadera/?p=3039"
+  },
+  {
+   "title": "Edinburgh Napier University: visual grading assignments (AGR-VISUAL, May 2024)",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2024/05/AGR-VISUAL-2024-05-06.pdf"
+  },
+  {
+   "title": "Garnica: Elegance Globulus plywood",
+   "url": "https://www.garnica.one/en-uk/plywood-panels/range/elegance/elegance-globulus.html"
+  },
+  {
+   "title": "Veneer World: Eucalyptus fumed veneer",
+   "url": "https://veneer-world.com/en/Veneers/Eucalyptusfumed"
+  },
+  {
+   "title": "Dekker Hout: Eucalyptus Grandis (in Dutch)",
+   "url": "https://www.dekkerhout.nl/houtsoorten/eucalyptus-grandis"
+  },
+  {
+   "title": "Porta: timber species information sheet (Uruguayan Eucalyptus grandis)",
+   "url": "https://borg.bynder.com/asset/fbfa7481-1504-48d2-ad25-c47d9ab2fb72/Timber-Species-Information-Sheet.pdf"
+  },
+  {
+   "title": "TTJ, 2010: Timbmet brings Red Grandis to the UK and Ireland",
+   "url": "https://ttjonline.com/?p=15364"
+  },
+  {
+   "title": "French Timber: Oak",
+   "url": "https://www.frenchtimber.com/en/french-species/oak/"
+  },
+  {
+   "title": "The Wood Database: Sapele",
+   "url": "https://www.wood-database.com/sapele/"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:23, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "Uruguay, Ministry of Livestock, Agriculture and Fisheries: Forestry statistics bulletin 2026 (in Spanish)",
+   "url": "https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/sites/ministerio-ganaderia-agricultura-pesca/files/2026-04/Boletin%20Estadistico%20DGF%202026.pdf"
+  },
+  {
+   "title": "Uruguay, Ministry of Livestock, Agriculture and Fisheries: Planted forest area, report 2026 (in Spanish)",
+   "url": "https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/sites/ministerio-ganaderia-agricultura-pesca/files/2026-05/Superficie%20Plantado%20Informe%202026.pdf"
+  },
+  {
+   "title": "Xunta de Galicia: The timber chain in Galicia 2025 (in Galician)",
+   "url": "https://xera.xunta.gal/sites/default/files/publicacions/CadenaMadera2025_19052026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 16-28 February 2026 (EU plywood imports 2025)",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8725&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 16-31 August 2025 (eucalyptus plywood from Paraguay)",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8466&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:10, 16-31 May 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=202419&no=1"
+  },
+  {
+   "title": "Ambient: strand-woven eucalyptus flooring",
+   "url": "https://ambientbp.com/eucalyptus-flooring"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Eucalyptus globulus",
+   "url": "https://www.delta-intkey.com/wood/en/www/myreuglo.htm"
+  },
+  {
+   "title": "UK Integrated Online Tariff: heading 4407, sawn wood",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, EU wildlife trade annexes",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "European Commission: EU deforestation regulation, country classification list",
+   "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/countries-and-partnerships/country-classification-list_en"
+  },
+  {
+   "title": "Wikipedia: Lyptus (closure of the sawmill)",
+   "url": "https://en.wikipedia.org/wiki/Lyptus"
+  },
+  {
+   "title": "Arqmat: technical sheet, solid eucalyptus flooring (in Spanish)",
+   "url": "https://cdn.shopify.com/s/files/1/0475/8264/2331/files/FT_EUCALIPTO_ARQMAT.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 June 2025",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8359&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, second half of January 2026 (GTI report, Brazil)",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8682&no=1"
+  },
+  {
+   "title": "The Wood Database: Jatoba",
+   "url": "https://www.wood-database.com/jatoba/"
+  },
+  {
+   "title": "The Wood Database: Dark Red Meranti",
+   "url": "https://www.wood-database.com/dark-red-meranti/"
+  },
+  {
+   "title": "European Commission: EU deforestation law applies from the end of 2026 (15 December 2026)",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+  },
+  {
+   "title": "TheWoodYard: current pricing list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "NHLA rulebook 2019, as handed out by the US distributor HDI (now ADENTRA)",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "LWF Wissen 75: oak wood, properties and uses (movement of oak, in German)",
+   "url": "https://lfl.bayern.de/mam/cms04/forsttechnik-holz/dateien/w75_das_holz_der_eiche-eigenschaften_und_verwendung_bf_gesch.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (June 2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

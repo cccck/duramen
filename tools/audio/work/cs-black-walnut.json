@@ -1,0 +1,60 @@
+{
+ "key": "33ac671ce6456306",
+ "seconds": 119.7,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.027,
+   "seed": 11,
+   "pace": 14.8,
+   "gap": 0.84,
+   "text": "Truhlář, který celý život dělal z dubu, si poprvé objednal americký ořech. Zaplatil nejlepší jakost a teď vám volá, že půlka prkna je bílá. Má smůlu, balík je v pořádku. Americká pravidla pouštějí u ořechu do nejvyšší třídy užší a kratší prkna než u dubu, a když je v papírech slovo pařené, na světlý okraj se nikdo nedívá. Pára ho přibarvila a tím to pro třídiče skončilo. Příště stačí připsat do objednávky nepařené a kolik procent jádra má být na líci a na rubu.",
+   "heard": "Truláš, který celý život dělal zdubu, si poprvé objednal americký ořech. Zaplatil nejlepší jakost a teď vám volá, že půlka prkna je bílá. Má smůlu, balík je v pořádku. Americká pravidla pouštějí u ořechu do nejvyšší třídy uší a kratší prkna než u dubu. A když je v papírech slovo pařené, na světlý okraj se nikdo nedívá. Pára ho přibarvila a tím to pro třídiče skončilo. Příště stačí připsat do objednávky nepažené a kolik procent jádra má být na líci a na rubu."
+  },
+  {
+   "part": 1,
+   "score": 0.032,
+   "seed": 11,
+   "pace": 14.4,
+   "gap": 0.68,
+   "text": "Zeptejte se taky, kdo to řezal. Koncem roku dva tisíce dvacet pět jelo do Číny víc prken z amerického ořechu z Vietnamu než z Ameriky. Strom byl americký, to zase ano.",
+   "heard": "Zeptejte se taky, kdo to řezal. Koncem roku 2025 jelo do Číny víc prken z amerického ořechu z Větnamu než z Ameriky. Strom byl americký, to zase ano."
+  },
+  {
+   "part": 2,
+   "score": 0.017,
+   "seed": 11,
+   "pace": 14.3,
+   "gap": 0.78,
+   "text": "Americké ministerstvo zemědělství v roce devatenáct set dvacet jedna vyhlásilo i nejlepšího lesníka. Nebyl to člověk. Nejvíc práce na ořechových hájích prý odvedly veverky. Na zimu si zahrabou zásobu, pár kousků už nenajdou a za několik desítek let je z toho výřez na pilu. Američtí vojáci měli z takových stromů pažby v první světové válce. Veverky to dělaly zadarmo.",
+   "heard": "Americké ministerstvo zemědělství v roce 1921 vyhlásilo i nejlepšího lesníka. Nebyl to člověk. Nejvíc práce na ořechových hájích priodvedly veverky. Na zimu si zahrabou zásobu, pár kousků už nenajdou a za několik desítek let je z toho výřez na pilu. Američtí vojáci měli z takových stromů pažby v první světové válce. Veverky to dělali zadarmo."
+  },
+  {
+   "part": 3,
+   "score": 0.05,
+   "seed": 11,
+   "pace": 13.5,
+   "gap": 0.86,
+   "text": "Ten strom roste i u nás, v lužních lesích na jižní Moravě, podle lesníků od začátku devatenáctého století. Když vám takovou kulatinu někdo nabídne a přiloží k ní americké tabulky pevnosti, zpozorněte. Ty se měřily na stromech z druhé strany oceánu.",
+   "heard": "Ten strom roste Junás v lužných lesích na Jižní Moravě, podle lesníků od začátku 19. století. Když vám takovou kulatinu někdo nabídne a přiloží k ní americké tabulky pevnosti, spozorněte. Ty se měřily na stromech ze druhé strany oceánu."
+  },
+  {
+   "part": 4,
+   "score": 0.047,
+   "seed": 11,
+   "pace": 12.0,
+   "gap": 0.78,
+   "text": "Zákazníkovi, který si kupuje stůl, řekněte něco o světle. Většina světlých dřev časem ztmavne, ořech naopak vybledne. Kde stála celé léto váza, tam zůstane tmavé kolo. V březnu se to říká líp než v září.",
+   "heard": "Zákazníkovi, který si kupuje stůl, řekněte něco o světle. Většina světlých dřev časem stmavné, ořeh naopak vybledne. Kde stála celé léto váza, tam zůstane tmavé kolo. V březnu se to říká líp než v září."
+  },
+  {
+   "part": 5,
+   "score": 0.019,
+   "seed": 11,
+   "pace": 13.8,
+   "gap": 0.7,
+   "text": "A jestli má doma koně, hobliny mu s sebou nedávejte. Může stačit, aby jich v podestýlce byla desetina, a zvíře do dvou dnů kulhá. Kolik je ještě bezpečné, neví nikdo.",
+   "heard": "A jestli má doma koně, hobliny mu s sebou nedávejte. Může stačit, aby jich po destýlce byla desetina a zvíře do dvou dnů kulhá. Kolik je ještě bezpečné, neví nikdo."
+  }
+ ]
+}

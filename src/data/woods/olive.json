@@ -1,0 +1,114 @@
+{
+ "id": "olive",
+ "family": "Oleaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Madera de olivo",
+  "Olivewood",
+  "Ulivo",
+  "Olivier",
+  "Oliva"
+ ],
+ "countries": [
+  "ES",
+  "IT",
+  "GR",
+  "TN",
+  "MA",
+  "TR",
+  "PT",
+  "SY",
+  "PS",
+  "HR",
+  "FR",
+  "DZ"
+ ],
+ "plantations": [
+  "AR",
+  "AU",
+  "CL",
+  "US"
+ ],
+ "density": {
+  "min": 850,
+  "max": 920,
+  "typical": 880
+ },
+ "janka": 12060,
+ "durability": 4,
+ "stability": 2,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 4.5,
+  "tangential": 5.6
+ },
+ "uses": [
+  "small-objects",
+  "turning",
+  "carving",
+  "knife-handles",
+  "inlay",
+  "veneer",
+  "furniture",
+  "flooring"
+ ],
+ "hex": [
+  "#c9a063",
+  "#a67843",
+  "#5a3d25"
+ ],
+ "related": [
+  "european-walnut",
+  "thuya-burl",
+  "ziricote",
+  "african-blackwood"
+ ],
+ "price": {
+  "band": 3,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   8.3,
+   60
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: olive",
+   "url": "https://www.wood-database.com/olive/"
+  },
+  {
+   "title": "Drvna industrija 2010: properties of olive wood",
+   "url": "https://hrcak.srce.hr/en/58590"
+  },
+  {
+   "title": "Journal of Wood Science 2024: olive wood cultivars",
+   "url": "https://jwoodscience.springeropen.com/articles/10.1186/s10086-024-02153-1"
+  },
+  {
+   "title": "Il Sole 24 Ore: the battle against Xylella",
+   "url": "https://en.ilsole24ore.com/art/the-battle-against-xylella-continues-but-land-affected-by-the-pathogen-can-recover-AJhicSI"
+  },
+  {
+   "title": "Olive Oil Times: Salento entrepreneurs",
+   "url": "https://www.oliveoiltimes.com/production/revitalizing-salento-entrepreneurs-fight-xylella-with-new-ideas/138186"
+  },
+  {
+   "title": "Düzce University Journal: olive wood from Kahramanmaraş",
+   "url": "https://dergipark.org.tr/en/pub/duzceod/article/288893"
+  },
+  {
+   "title": "Wood Store: price list of exotic timber, valid from 1 November 2024 (Czech)",
+   "url": "https://www.palubky-rezivo.eu/exoticke-rezivo/"
+  },
+  {
+   "title": "Wood Store: dried European olive boards in stock, December 2026 (Czech)",
+   "url": "https://www.wood-shop.cz/kategorie-produktu/exoticke-fosny-a-prkna/oliva/"
+  }
+ ]
+}

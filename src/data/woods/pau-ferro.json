@@ -1,0 +1,95 @@
+{
+ "id": "pau-ferro",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Santos rosewood",
+  "Santos palisander",
+  "Bolivian rosewood",
+  "Palissandre de Santos"
+ ],
+ "countries": [
+  "BO",
+  "BR"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 850,
+  "max": 950,
+  "typical": 865
+ },
+ "janka": 8710,
+ "durability": 2,
+ "stability": 4,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 2.8,
+  "tangential": 6.7
+ },
+ "uses": [
+  "veneer",
+  "furniture",
+  "musical-instruments",
+  "interior-panelling",
+  "flooring",
+  "turning",
+  "small-objects",
+  "knife-handles"
+ ],
+ "hex": [
+  "#6b4030",
+  "#8f5b40",
+  "#3a241d"
+ ],
+ "related": [
+  "brazilian-rosewood",
+  "indian-rosewood",
+  "ziricote",
+  "cocobolo"
+ ],
+ "price": {
+  "band": 3,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   22,
+   64
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2012,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Pau Ferro",
+   "url": "https://www.wood-database.com/pau-ferro/"
+  },
+  {
+   "title": "Delta-Intkey: Machaerium scleroxylon",
+   "url": "https://www.delta-intkey.com/wood/en/www/papmascl.htm"
+  },
+  {
+   "title": "InSight Crime: illegal timber in the Bolivian Amazon",
+   "url": "https://insightcrime.org/investigations/protected-areas-illegal-timber-strongholds-bolivian-amazon/"
+  },
+  {
+   "title": "Wikipedia: Machaerium scleroxylon",
+   "url": "https://en.wikipedia.org/wiki/Machaerium_scleroxylon"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Timberline: timber catalogue, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Rare Woods USA: Morado, prices",
+   "url": "https://www.rarewoodsusa.com/species/morado/"
+  }
+ ]
+}

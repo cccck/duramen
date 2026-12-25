@@ -1,0 +1,60 @@
+{
+ "key": "6ff8a4dd8cf51683",
+ "seconds": 113.9,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.009,
+   "seed": 11,
+   "pace": 15.3,
+   "gap": 0.74,
+   "text": "George Harrison tuvo una guitarra eléctrica hecha casi entera de palisandro de la India. Pesaba más de cuatro kilos y medio, y en mil novecientos sesenta y ocho cruzó hasta Inglaterra sentada en una plaza de pasajero. Hoy podría repetir el viaje sin permiso CITES, porque a los instrumentos terminados se les perdona. El asiento habría que pagarlo igual.",
+   "heard": "George Harrison tuvo una guitarra eléctrica hecha casi entera de palizandro de la India. Pesaba más de cuatro kilos y medio. Y en 1968 cruzó hasta Inglaterra sentada en una plaza de pasajero. Hoy podría repetir el viaje sin permiso CITES, porque a los instrumentos terminados se les perdona. El asiento habría que pagarlo igual."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.7,
+   "gap": 0.82,
+   "text": "Y aquí empiezan los líos, con los famosos diez kilos. Todo el mundo los conoce y medio mundo los entiende al revés. Valen para lo que ya está acabado. Una caja de puentes en bruto pide todos los papeles aunque la levante usted con una mano, y es la que se queda en la aduana.",
+   "heard": "Y aquí empiezan los líos, con los famosos 10 kilos. Todo el mundo los conoce y medio mundo los entiende al revés. Valen para lo que ya está acabado. Una caja de puentes en bruto pide todos los papeles aunque la levante usted con una mano. Y es la que se queda en la aduana."
+  },
+  {
+   "part": 2,
+   "score": 0.008,
+   "seed": 11,
+   "pace": 15.3,
+   "gap": 0.62,
+   "text": "Otra cosa que conviene tener clara es de dónde viene. Si en la lista pone sonokeling, es la misma especie, de plantación, criada en Java. Un comercio británico la vende alrededor de una quinta parte más barata, y con razón, porque cuando la ensayaron salió un tercio más blanda. En el fondo de un armario no se entera nadie. Si va debajo de los dedos de un guitarrista, avise antes.",
+   "heard": "Otra cosa que conviene tener clara es de dónde viene. Si en la lista pones Sonokeling, es la misma especie, de plantación, criada en Java. Un comercio británico la vende alrededor de una quinta parte más barata, y con razón, porque cuando la ensayaron, salió un tercio más blanda. En el fondo de un armario no se entera nadie. Si va debajo de los dedos de un guitarrista, avise antes."
+  },
+  {
+   "part": 3,
+   "score": 0.013,
+   "seed": 23,
+   "pace": 14.5,
+   "gap": 0.8,
+   "text": "Los guitarreros le hablarán de triple A. Eso cuenta cómo se aserró, y nada más. El color va por estrellas, y un triple A sin ninguna puede llegarle pálido, con agujeros de bicho y con tiza dentro. Usted pregunte siempre cuántas estrellas.",
+   "heard": "Los guitarreros le hablarán de triple A. Eso cuenta cómo se acerró y nada más. El color va por estrellas y un triple A sin ninguna puede llegarle pálido, con agujeros de bicho y con tiza dentro. Usted pregunte siempre cuántas estrellas."
+  },
+  {
+   "part": 4,
+   "score": 0.024,
+   "seed": 11,
+   "pace": 15.3,
+   "gap": 0.54,
+   "text": "Después está el primo, el sheesham, que se vende con el mismo nombre. Es dorado, cuesta bastante menos y no ha sido morado ni un solo día de su vida. Si el pedido lleva el nombre en latín, esa discusión no existe.",
+   "heard": "Después está el primo, el shisham, que se vende con el mismo nombre. Es dorado, cuesta bastante menos y no ha sido morado ni un solo día de su vida. Si el pedido lleva el nombre en latín, esa discusión no existe."
+  },
+  {
+   "part": 5,
+   "score": 0.027,
+   "seed": 11,
+   "pace": 16.7,
+   "gap": 0.9,
+   "text": "Y un aviso para la nota de entrega. Lo que vaya a tocar la piel, que vaya sellado. A una estudiante de violín le salió un sarpullido en la barbilla que no había forma de quitar. Los médicos terminaron mirando el violín, y era la mentonera.",
+   "heard": "y un aviso para la nota de entrega. Lo que vaya a tocar la piel, que vaya sellado. A un estudiante de violín le salió un zarpullido en la barbilla que no había forma de quitar. Los médicos terminaron mirando el violín. Y era la mentonera."
+  }
+ ]
+}

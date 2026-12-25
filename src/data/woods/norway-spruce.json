@@ -1,0 +1,145 @@
+{
+ "id": "norway-spruce",
+ "family": "Pinaceae",
+ "kind": "softwood",
+ "tradeNames": [
+  "European whitewood",
+  "whitewood",
+  "white deal",
+  "pícea",
+  "pícea de Noruega",
+  "falso abeto",
+  "épicéa",
+  "Fichte",
+  "Rottanne",
+  "smrk",
+  "świerk",
+  "gran",
+  "kuusi",
+  "abete rosso"
+ ],
+ "countries": [
+  "SE",
+  "FI",
+  "NO",
+  "DE",
+  "AT",
+  "CZ",
+  "PL",
+  "IT",
+  "RO",
+  "LV",
+  "UA",
+  "RU"
+ ],
+ "plantations": [
+  "GB",
+  "IE",
+  "BE",
+  "DK"
+ ],
+ "density": {
+  "min": 330,
+  "max": 680,
+  "typical": 450
+ },
+ "janka": 1680,
+ "durability": 4,
+ "stability": 3,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 3.9,
+  "tangential": 8.2
+ },
+ "uses": [
+  "construction",
+  "musical-instruments",
+  "joinery",
+  "packaging",
+  "pulp",
+  "interior-panelling",
+  "plywood",
+  "cladding",
+  "doors-windows",
+  "heritage"
+ ],
+ "hex": [
+  "#ecd9b0",
+  "#f3e6c8",
+  "#d9b981"
+ ],
+ "related": [
+  "hard-maple",
+  "pernambuco",
+  "gaboon-ebony",
+  "scots-pine"
+ ],
+ "price": {
+  "band": 1,
+  "tradeEurM3": [
+   315,
+   430
+  ],
+  "retailUsdBf": [
+   1.4,
+   1.7
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2017,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Norway Spruce",
+   "url": "https://www.wood-database.com/norway-spruce/"
+  },
+  {
+   "title": "LWF Wissen 80: Wood of the spruce (German)",
+   "url": "https://lfl.bayern.de/mam/cms04/forsttechnik-holz/dateien/w80_richter_holz_der_fichte.pdf"
+  },
+  {
+   "title": "LWF Wissen 57: comparative table of softwoods (German)",
+   "url": "https://lwf.bayern.de/mam/cms04/waldschutz/dateien/lwf-wissen_57-12.pdf"
+  },
+  {
+   "title": "The Wood Database: Separating Spruce and Other Lookalikes",
+   "url": "https://www.wood-database.com/separating-spruce-and-other-lookalikes/"
+  },
+  {
+   "title": "Dispute over the age of Old Tjikko (2015)",
+   "url": "https://informahealthcare.com/doi/abs/10.1080/20423489.2015.1123967"
+  },
+  {
+   "title": "The Strad: storm Vaia and the violin forests",
+   "url": "https://www.thestrad.com/news/stradivaris-forests-destroyed-in-storms/8324.article"
+  },
+  {
+   "title": "White House fact sheet on timber tariffs, September 2025",
+   "url": "https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-timber-lumber-and-their-derivative-products/"
+  },
+  {
+   "title": "EPFL: moon phases and wood properties",
+   "url": "https://infoscience.epfl.ch/entities/publication/7ed70e2d-7933-4887-ad95-501168885302"
+  },
+  {
+   "title": "Fustes Esteba: Nordic spruce, price per cubic metre, December 2026 (Spanish)",
+   "url": "https://www.esteba.com/es/abeto"
+  },
+  {
+   "title": "Pila Cigna: dried spruce boards, prices, December 2026 (Czech)",
+   "url": "https://suche-rezivo.cz/smrk/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  }
+ ]
+}

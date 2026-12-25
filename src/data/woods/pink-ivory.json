@@ -1,0 +1,95 @@
+{
+ "id": "pink-ivory",
+ "family": "Rhamnaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Růžová slonovina",
+  "pink ivorywood",
+  "red ivory",
+  "rooihout",
+  "red ivory wood",
+  "purple ivory",
+  "ivoire rose",
+  "Rosa Elfenbein",
+  "Marfil rosa"
+ ],
+ "countries": [
+  "ZA",
+  "ZW",
+  "MZ",
+  "BW",
+  "SZ"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 990,
+  "max": 1100,
+  "typical": 1035
+ },
+ "janka": 14370,
+ "durability": 2,
+ "stability": 3,
+ "workability": 2,
+ "shrinkage": {
+  "radial": 4.8,
+  "tangential": 7.2
+ },
+ "uses": [
+  "knife-handles",
+  "turning",
+  "carving",
+  "inlay",
+  "small-objects",
+  "furniture",
+  "musical-instruments",
+  "medicinal"
+ ],
+ "hex": [
+  "#d0676a",
+  "#a8433f",
+  "#e09a90"
+ ],
+ "related": [
+  "african-blackwood",
+  "purpleheart",
+  "snakewood",
+  "kingwood"
+ ],
+ "price": {
+  "band": 4,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   20,
+   110
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2020,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Pink ivory",
+   "url": "https://www.wood-database.com/pink-ivory/"
+  },
+  {
+   "title": "SANBI: Trees of the Year 2026, Phyllogeiton zeyheri",
+   "url": "https://www.sanbi.org/wp-content/uploads/2026/08/2026-Trees-of-the-year-Phyllogeiton-zeyheri-1.pdf"
+  },
+  {
+   "title": "Tree SA: Phyllogeiton zeyheri",
+   "url": "https://treesa.org/phyllogeiton-zeyheri/"
+  },
+  {
+   "title": "Wikipedia: Pink ivory",
+   "url": "https://en.wikipedia.org/wiki/Pink_ivory"
+  },
+  {
+   "title": "Rare Woods South Africa: price list, 21 April 2026",
+   "url": "https://www.rarewoods.co.za/wp-content/uploads/2026/04/Yellow-list-21-April-2026.pdf"
+  }
+ ]
+}

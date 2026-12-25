@@ -1,0 +1,194 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.53,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 87.0,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 10.37,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 48.7,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 12.3,
+   "s": [
+    2
+   ]
+  },
+  "janka_n": {
+   "v": 5180,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 5.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.2,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.4,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": "S",
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": 1,
+  "s": [
+   1,
+   2
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": null,
+  "risks": [
+   "checks"
+  ],
+  "schedule": "US T6-D4 (4/4–6/4), T3-D3 (8/4) · UK F",
+  "s": [
+   2,
+   3,
+   4
+  ]
+ },
+ "machining": {
+  "blunting": "low",
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   5,
+   6,
+   7
+  ]
+ },
+ "hs": {
+  "logs": "4403.99 / 4403.49",
+  "sawn": "4407.99 / 4407.29",
+  "veneer": "4408.90 / 4408.39",
+  "note": {
+   "es": "Acacia koa no figura en la lista de maderas tropicales del SA: caben dos códigos. Pida una información arancelaria vinculante.",
+   "en": "Acacia koa is not on the HS list of tropical woods, so two codes are possible. Ask for a binding ruling.",
+   "cs": "Acacia koa není na seznamu tropických dřevin HS, v úvahu připadají dva kódy. Vyžádejte si závaznou informaci o sazebním zařazení."
+  },
+  "s": [
+   17,
+   18,
+   19
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Koa",
+   "url": "https://www.wood-database.com/koa/"
+  },
+  {
+   "title": "Skolmen, Some Woods of Hawaii: properties and uses of 16 commercial species (USDA Forest Service), copy at the University of Hawaii",
+   "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/RM-7.pdf"
+  },
+  {
+   "title": "USDA, Dry Kiln Schedules for Commercial Woods (FPL-GTR-57), copy at Northern Arizona University",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "USDA Forest Products Laboratory, Wood Handbook (2010), tables 13-1 and 13-2, copy at the California Air Resources Board",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "StewMac: Koa back and side set, unsanded, dreadnought",
+   "url": "https://www.stewmac.com/tonewoods/woodstax---shop-tonewood-by-the-piece/koa-back--side-set---084"
+  },
+  {
+   "title": "Siglo Tonewoods",
+   "url": "https://siglotonewoods.com/"
+  },
+  {
+   "title": "Taylor Guitars, Wood and Steel 2022: Seeding Koa's Future",
+   "url": "https://woodandsteel.taylorguitars.com/issue/2022-issue-2/feature-story/seeding-koas-future/"
+  },
+  {
+   "title": "Hawaii Hardwood Market Study, December 2004 (Hawaii Division of Forestry and Wildlife)",
+   "url": "https://dlnr.hawaii.gov/dofaw/files/2014/02/Hawaii-Hardwood-Market-Study.pdf"
+  },
+  {
+   "title": "The Wood Database: White oak (comparison figure)",
+   "url": "https://www.wood-database.com/white-oak/"
+  },
+  {
+   "title": "Hawaii Business, 14 October 2019: koa",
+   "url": "https://www.hawaiibusiness.com/koa/"
+  },
+  {
+   "title": "Hearne Hardwoods price list (read in December 2026)",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Friday, Lowell and others 2016: Value of young growth koa and consumer preferences (University of Hawaii)",
+   "url": "https://www3.ctahr.hawaii.edu/gsp/doc/Forestry/koa%20symposium%202016/2016Koa_Friday_YoungKoaValuePreferences.pdf"
+  },
+  {
+   "title": "Rare Woods USA: Koa",
+   "url": "https://www.rarewoodsusa.com/species/koa/"
+  },
+  {
+   "title": "Honolulu Star-Bulletin, 10 January 2004: 2 firms fined for illegal Big Isle logging",
+   "url": "https://archives.starbulletin.com/2004/01/10/news/story14.html"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2019/2072, consolidated 15 October 2026, Annex VII point 102",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2072-20261015"
+  },
+  {
+   "title": "StewMac: High-flame koa top, back and side set",
+   "url": "https://www.stewmac.com/tonewoods/woodstax---shop-tonewood-by-the-piece/acoustic-back-and-sides/high-flame-koa-top--back--side-set---001"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

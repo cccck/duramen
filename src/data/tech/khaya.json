@@ -1,0 +1,263 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.46,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 80.9,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 9.72,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 45.3,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 3800,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 14,
+   "s": [
+    2
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.4,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 5.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 9.3,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.12,
+   "s": [
+    2
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.22,
+   "s": [
+    2
+   ]
+  },
+  "fsp_pct": {
+   "v": 28,
+   "s": [
+    3
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   3,
+   3
+  ],
+  "termites": "S",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 2,
+  "useClass": 2,
+  "s": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "warp"
+  ],
+  "schedule": "CIRAD 3 (60 °C / 76 % → 70 °C / 24 %)",
+  "s": [
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "machining": {
+  "blunting": "low",
+  "silicaPct": null,
+  "bending": "poor",
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   11,
+   12,
+   13
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "El 4407.21 es solo para Swietenia: la khaya declarada como «caoba» lleva un código equivocado.",
+   "en": "4407.21 is for Swietenia only: khaya declared as “mahogany” carries the wrong code.",
+   "cs": "4407.21 platí jen pro rod Swietenia: khaya přihlášená jako „mahagon“ má špatný kód."
+  },
+  "s": [
+   26,
+   27,
+   28
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: African mahogany (Khaya)",
+   "url": "https://www.wood-database.com/african-mahogany/"
+  },
+  {
+   "title": "Teknos wood data sheet: Khaya, African mahogany",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_khaya-african-mahogany_03_en.pdf"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ATIBT, ITTO; Quae 2017)",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (June 2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "Houtvademecum / houtdatabase.nl: Khaya (in Dutch)",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/247"
+  },
+  {
+   "title": "PROTA: Khaya ivorensis",
+   "url": "https://plantuse.plantnet.org/en/Khaya_ivorensis_(PROTA)"
+  },
+  {
+   "title": "PROTA: Khaya anthotheca",
+   "url": "https://plantuse.plantnet.org/en/Khaya_anthotheca_(PROTA)"
+  },
+  {
+   "title": "Teknos UK: Moisture content and machining tolerances (joinery)",
+   "url": "https://www.teknos.com/globalassets/teknos.uk/industry/industrial-wood/technical-manual/application-guidelines/moisture-content--machining-tolerances.pdf"
+  },
+  {
+   "title": "ATIBT Pamphlet 4: Wood moisture content and drying levels (November 2023)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/Contrats-et-usages-Bois-tropicaux/PAMPHLET-4-WOOD-MOISTURE-CONTENT-AND-DRYING-LEVELS.pdf"
+  },
+  {
+   "title": "J. Gibson McIlvain: Sapele",
+   "url": "https://www.mcilvain.com/sapele/"
+  },
+  {
+   "title": "ATIBT technical sheet 12: Gluing tropical timber",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/12-GLUING-TROPICAL-TIMBER.pdf"
+  },
+  {
+   "title": "VeneerWorld (JAF): available veneers",
+   "url": "https://veneer-world.com/en/Veneers"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:23, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "ATIBT: Grading rules of African sawn timber (April 1999, French and English)",
+   "url": "https://www.atibt.org/wp-content/uploads/2018/09/R%C3%A8gles-ATIBT-aviv%C3%A9s-afrique-FR-EN-.pdf"
+  },
+  {
+   "title": "NHLA rulebook 2019, as handed out by the US distributor HDI (now ADENTRA)",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "The Wood Database: Honduran mahogany",
+   "url": "https://www.wood-database.com/honduran-mahogany/"
+  },
+  {
+   "title": "J. Gibson McIlvain: African mahogany",
+   "url": "https://www.mcilvain.com/african-mahogany/"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 29:23, 1-15 December 2025",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8662&no=1"
+  },
+  {
+   "title": "The Wood Database: Sapele",
+   "url": "https://www.wood-database.com/sapele/"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, EU wildlife trade annexes",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Species+: Khaya ivorensis, listings and quotas",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/67496/legal"
+  },
+  {
+   "title": "Species+: Khaya anthotheca, listings and quotas",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/67056/legal"
+  },
+  {
+   "title": "ADENTRA Imports: stock list, May 2026",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1706719823/ADENTRA_Imports/Documents/Stock_Lists/ADENTRA_Imports_Current_Stock_List.pdf"
+  },
+  {
+   "title": "Ayarkwa, Owusu, Appiah: Steam bending qualities of eight timber species of Ghana (Ghana Journal of Forestry 27, 2011)",
+   "url": "https://www.fornis.net/sites/default/files/documents/bending_property.pdf"
+  },
+  {
+   "title": "UK Integrated Online Tariff: heading 4407, sawn wood",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.55,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 87.7,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 12.02,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 48.8,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 10.0,
+   "s": [
+    9
+   ]
+  },
+  "janka_n": {
+   "v": 3570,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.9,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.5,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.17,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.32,
+   "s": [
+    3
+   ]
+  },
+  "fsp_pct": {
+   "v": 26,
+   "s": [
+    8
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   2,
+   4
+  ],
+  "termites": "M",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 2,
+  "useClass": 2,
+  "s": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11,
+   12,
+   14,
+   15
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "C20",
+   "grade": "NEN 5468 A/B",
+   "s": [
+    3,
+    4
+   ]
+  },
+  {
+   "class": "F7–F14",
+   "grade": "AS 2082",
+   "s": [
+    12
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "medium",
+  "risks": [
+   "warp",
+   "checks",
+   "resin"
+  ],
+  "schedule": "US T6-D4 (25–38 mm), T3-D3 (50 mm) · CIRAD 4 (55 °C / 82 % → 65 °C / 24 %) · UK F",
+  "s": [
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   13,
+   17
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": "poor",
+  "gluing": "good",
+  "s": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   11,
+   12,
+   16,
+   17,
+   20,
+   24,
+   38,
+   39,
+   40,
+   42,
+   49,
+   50
+  ]
+ },
+ "hs": {
+  "logs": "4403.41 / 4403.49",
+  "sawn": "4407.25 / 4407.26",
+  "veneer": "4408.31 / 4408.39",
+  "note": {
+   "es": "Primer código: meranti rojo oscuro, rojo claro y bakau. Segundo: blanco y amarillo. El balau va en 4407.29.",
+   "en": "First code: dark red, light red and bakau meranti. Second: white and yellow. Balau is 4407.29.",
+   "cs": "První kód: tmavě červené, světle červené a bakau meranti. Druhý: bílé a žluté. Balau patří do 4407.29."
+  },
+  "s": [
+   52,
+   53,
+   54
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Dark red meranti",
+   "url": "https://www.wood-database.com/dark-red-meranti/"
+  },
+  {
+   "title": "The Wood Database: Light red meranti",
+   "url": "https://www.wood-database.com/light-red-meranti/"
+  },
+  {
+   "title": "Houtvademecum (Dutch timber handbook): Meranti, Rode",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/256"
+  },
+  {
+   "title": "Centrum Hout / Het Houtblad: Bomen over rode meranti (May 2004)",
+   "url": "https://www.houtdatabase.nl/bomen_over/2004-3_Bomen_over_rode_meranti.pdf",
+   "lang": "nl"
+  },
+  {
+   "title": "GD Holz (German timber trade federation): species sheet 005, Rotes Meranti (July 2015)",
+   "url": "https://www.gdholz.net/services/files/holzarten-merkblaetter/005_Rotes%20Meranti.pdf"
+  },
+  {
+   "title": "Teknos with the Thünen Institute: Dark red meranti, sheet 03 (German)",
+   "url": "https://www.teknos.com/globalassets/teknos.de/holzinformationsblatter/dark-red-meranti_03_de.pdf"
+  },
+  {
+   "title": "Teknos with the Thünen Institute: Dark red meranti, sheet 02 (German)",
+   "url": "https://www.teknos.com/globalassets/teknos.de/holzinformationsblatter/dark-red-meranti_02_de.pdf"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ITTO, ATIBT, 2017), pages 585-600: the merantis",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "USDA Forest Products Laboratory: Wood Handbook (2010)",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "USDA FPL-GTR-57: Dry kiln schedules for commercial woods",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "Boogaerdt Hout: Meranti data sheet (June 2023)",
+   "url": "https://www.boogaerdthout.nl/wp-content/uploads/2023/06/Meranti.pdf"
+  },
+  {
+   "title": "Queensland Government: Meranti",
+   "url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/forests-wood/properties-timbers/meranti"
+  },
+  {
+   "title": "Malaysian Timber Council: Malaysian Grading Rules",
+   "url": "https://mtc.com.my/resources-MalaysianGradingRules"
+  },
+  {
+   "title": "Glaswelt: VFF extends its species recommendations for window makers (26 May 2026)",
+   "url": "https://www.glaswelt.de/fenster/vff-erweitert-holzarten-empfehlungen-fuer-fensterbauer"
+  },
+  {
+   "title": "VFF leaflet HO.06-1: hardwoods for windows and doors, minimum density (extract)",
+   "url": "https://ralfenster.de/wp-content/uploads/2024/10/HO06-1_1808_inhalt.pdf"
+  },
+  {
+   "title": "Scown, Cookson, McCarthy and Chew (FWPRDC, Australia, 2004): Accelerated testing of window joinery, survey of 462 windows",
+   "url": "https://fwpa.com.au/wp-content/uploads/2004/08/PN98.702.pdf"
+  },
+  {
+   "title": "International Timber (UK): Meranti",
+   "url": "https://internationaltimber.com/product/meranti/"
+  },
+  {
+   "title": "James Latham (UK): Meranti, Selects and Better",
+   "url": "https://www.lathamtimber.co.uk/products/hardwoods/far-eastern/meranti"
+  },
+  {
+   "title": "Houthandel van Dam (NL): laminated meranti window and frame sections",
+   "url": "https://www.houthandelvandam.nl/webshop/houtsoorten/meranti/meranti-raam-en-kozijnhout/"
+  },
+  {
+   "title": "Carl Götz (DE): window scantlings, programme 2024",
+   "url": "https://www.carlgoetz.de/media/pdf/cc/8d/0f/NEU_2024_Lieferprogramm-Fensterkanteln.pdf"
+  },
+  {
+   "title": "Fijnhout Drenthe (NL): price list of 10 April 2026",
+   "url": "https://fijnhoutdrenthe.nl/wp-content/uploads/2026/04/Prijslijst-10-april-2026-NL.pdf"
+  },
+  {
+   "title": "AC Timber (BE): Dark red meranti nemesu, technical sheet",
+   "url": "https://actimbertrading.com/uploads/files/Technische-Fiches/Technische-fiches-ACTT/TF_ACTT_Dark-Red-Meranti-Nemesu_NL.pdf"
+  },
+  {
+   "title": "Vandecasteele (BE): Dark red meranti",
+   "url": "https://vandecasteele.be/en/dark-red-meranti"
+  },
+  {
+   "title": "Dekker Hout (NL): Meranti cladding, information sheet",
+   "url": "https://www.dekkerhout.nl/media/download/houtinformatie-meranti-dekker-hout.pdf"
+  },
+  {
+   "title": "World Bank: Commodity prices, Pink Sheet of December 2026, with the definitions",
+   "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf"
+  },
+  {
+   "title": "FRED / IMF: Hard sawnwood, dark red meranti, monthly prices",
+   "url": "https://fred.stlouisfed.org/data/PSAWMALUSDM"
+  },
+  {
+   "title": "ITTO Market Report, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "ITTO Market Report, 1-15 August 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_August_2026.pdf"
+  },
+  {
+   "title": "ITTO Market Report, 1-15 July 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_July_2026.pdf"
+  },
+  {
+   "title": "ITTO Market Report, 16-28 February 2026: EU imports in 2025",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8725&no=1"
+  },
+  {
+   "title": "ITTO Market Report, 16-31 May 2026: EU imports in the first quarter",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=202419&no=1"
+  },
+  {
+   "title": "RV Industry Association: anti-dumping and countervailing duty orders on lauan plywood from Indonesia (November 2026)",
+   "url": "https://www.rvia.org/news-insights/commerce-publishes-ad/cvd-orders-covering-lauan-plywood-indonesia"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383: Annex D of the wildlife trade rules",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "European Commission: the deforestation law applies from 30 December 2026 (15 December 2026)",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+  },
+  {
+   "title": "Commission Implementing Regulation (EU) 2025/1093: country risk list of the deforestation regulation",
+   "url": "https://www.boe.es/doue/2025/1093/L00001-00003.pdf"
+  },
+  {
+   "title": "Wood Central: an Indonesian FLEGT licence and the EUDR",
+   "url": "https://woodcentral.com.au/indonesia-flegt-licence-eudr/"
+  },
+  {
+   "title": "UK Trade Tariff: heading 4407, sawn wood",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "WoodenBoat (John C. Harris): Marine plywood, a consumer's guide",
+   "url": "https://skills.woodenboat.com/article/marine-plywood-a-consumers-guide/"
+  },
+  {
+   "title": "Plytech (NZ): Meranti BS 1088 marine plywood",
+   "url": "https://www.eboss.co.nz/assets/literature/377/29302/Meranti-BS1088-A4-v2.pdf"
+  },
+  {
+   "title": "WoodWeb knowledge base: yellowing of white paint on meranti doors",
+   "url": "https://woodweb.com/knowledge_base/Yellowing_Problem_in_White.html"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): dark red meranti, anatomy",
+   "url": "https://www.delta-intkey.com/wood/en/www/dipsh-da.htm"
+  },
+  {
+   "title": "ITTO lesser used species: Shorea parvifolia (light red meranti)",
+   "url": "https://www.tropicaltimber.info/specie/light-red-meranti-shorea-parvifolia/"
+  },
+  {
+   "title": "ITTO lesser used species: Shorea albida (alan)",
+   "url": "https://www.tropicaltimber.info/specie/dark-red-meranti-alan-shorea-albida/"
+  },
+  {
+   "title": "Houtvademecum: Sapeli",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/283"
+  },
+  {
+   "title": "The Wood Database: Sapele",
+   "url": "https://www.wood-database.com/sapele/"
+  },
+  {
+   "title": "The Wood Database: Rose gum (Eucalyptus grandis)",
+   "url": "https://www.wood-database.com/rose-gum/"
+  },
+  {
+   "title": "The Wood Database: Iroko",
+   "url": "https://www.wood-database.com/iroko/"
+  },
+  {
+   "title": "ATIBT: overview of the timbers in EU Annex D (June 2026)",
+   "url": "https://www.atibt.org/files/upload/01/Apercu_Annexe_D_bois_juin_2026.pdf"
+  },
+  {
+   "title": "ITTO lesser used species: Shorea bracteolata (white meranti)",
+   "url": "https://www.tropicaltimber.info/specie/white-meranti-shorea-bracteolata/"
+  },
+  {
+   "title": "ITTO lesser used species: Shorea faguetiana (yellow meranti)",
+   "url": "https://www.tropicaltimber.info/specie/yellow-meranti-shorea-faguetiana/"
+  },
+  {
+   "title": "Forest Trends: Indonesia, timber legality risk dashboard (export bans)",
+   "url": "https://www.forest-trends.org/wp-content/uploads/2022/01/Indonesia-Timber-Legality-Risk-Dashboard-IDAT-Risk.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

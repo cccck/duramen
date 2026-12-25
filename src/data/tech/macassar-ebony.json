@@ -1,0 +1,257 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.89,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 157.2,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 17.35,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 80.2,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 14140,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.4,
+   "s": [
+    2
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.7,
+   "s": [
+    2
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.21,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.34,
+   "s": [
+    3
+   ]
+  },
+  "fsp_pct": {
+   "v": 29,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   1
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": null,
+  "useClass": 4,
+  "s": [
+   2
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "end-splits"
+  ],
+  "schedule": "CIRAD 7 (45 °C / 83 % → 65 °C / 29 %)",
+  "s": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   30,
+   31,
+   32
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Macassar ebony",
+   "url": "https://www.wood-database.com/macassar-ebony/"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ITTO, ATIBT, 2017), pages 25, 51-52 and 132-134",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "GHZ Cham (timber merchant): Makassar data sheet",
+   "url": "https://www.ghz-cham.de/files/downloads/Makassar.pdf"
+  },
+  {
+   "title": "Fritz Kohl (veneer mill): Makassar",
+   "url": "https://fritz-kohl.de/furnier/makassar/"
+  },
+  {
+   "title": "Rare Woods USA (dealer): Macassar ebony, pieces and prices, opened 23 December 2026",
+   "url": "https://www.rarewoodsusa.com/species/ebony-macassar/"
+  },
+  {
+   "title": "Bell Forest Products (dealer): Macassar ebony, opened 23 December 2026",
+   "url": "https://www.bellforestproducts.com/macassar-ebony/"
+  },
+  {
+   "title": "Exotic Woods USA (dealer): Macassar ebony, opened 23 December 2026",
+   "url": "https://www.exoticwoodsusa.com/order_macassar_ebony.htm"
+  },
+  {
+   "title": "Riwoods catalogue 2023 (wood for instrument makers)",
+   "url": "https://riwoods.com/img/cms/Cataloghi/ing-2023.pdf"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz, Hamburg): striped ebonies",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/ebedi-st.htm"
+  },
+  {
+   "title": "The Wood Database: Gluing oily tropical hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Finishing exotic and tropical hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Zebrawood",
+   "url": "https://www.wood-database.com/zebrawood/"
+  },
+  {
+   "title": "The Wood Database: Gaboon ebony",
+   "url": "https://www.wood-database.com/gaboon-ebony/"
+  },
+  {
+   "title": "The Wood Database: English oak",
+   "url": "https://www.wood-database.com/english-oak/"
+  },
+  {
+   "title": "Hearne Hardwoods (dealer): lumber price list, opened 23 December 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, annexes to the wildlife trade rules",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Rare Woods USA (dealer): Amara ebony, opened 23 December 2026",
+   "url": "https://www.rarewoodsusa.com/species/ebony-amara/"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 August 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_August_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 July 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_July_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 January 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8679&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 June 2025",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8359&no=1"
+  },
+  {
+   "title": "Mongabay Indonesia: Kayu eboni, 8 November 2021",
+   "url": "https://mongabay.co.id/2021/11/08/kayu-eboni-flora-endemik-sulawesi-bernilai-tinggi/"
+  },
+  {
+   "title": "Putri and others 2021: Selected properties of Macassar ebony from plantation (abstract, FAO AGRIS)",
+   "url": "https://agris.fao.org/search/zh/records/647480e5bf943c8c798885c8"
+  },
+  {
+   "title": "M. Bohlke (veneer dealer): Light Ebony Vtec, reconstituted veneer",
+   "url": "https://mbveneer.com/veneercatalogpage/light-ebony-vtec-quarter-cut/"
+  },
+  {
+   "title": "Espen (dealer): Macassar ebony",
+   "url": "https://espen.de/en/produkte/macassar-ebony/"
+  },
+  {
+   "title": "Espen: wood for turnery, sizes",
+   "url": "https://espen.de/en/wood-for-turnery/"
+  },
+  {
+   "title": "The Wood Database: Ziricote",
+   "url": "https://www.wood-database.com/ziricote/"
+  },
+  {
+   "title": "UK Integrated Online Tariff: headings 4407 and 4408, opened 23 December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

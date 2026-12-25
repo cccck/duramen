@@ -1,0 +1,60 @@
+{
+ "key": "191da8860afd08a6",
+ "seconds": 117.8,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.011,
+   "seed": 11,
+   "pace": 14.4,
+   "gap": 0.9,
+   "text": "Este diciembre, un comercio de Estados Unidos tenía a la venta once tablas de ziricote, y de diez reconocía que estaban agrietadas, incluida la única que se había ganado una A. Pequeña, la grieta, pero grieta. No le eche la culpa al vendedor. Es una madera que se seca deprisa y se abre por el camino.",
+   "heard": "Este diciembre, un comercio de Estados Unidos tenía a la venta 11 tablas de ciricote y de 10 reconocía que estaban agrietadas, incluida la única que se había ganado una A. Pequeña, la grieta, pero grieta. No le eche la culpa al vendedor. Es una madera que se seca deprisa y se abre por el camino."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.3,
+   "gap": 0.78,
+   "text": "Así que póngalo usted por escrito. Tabla tal, grieta de tantos centímetros, y la firma del cliente al lado. Si es un particular y vive en la Unión Europea, eso de que la madera es un producto natural no le va a servir a usted de nada. Y mándele la foto con la cara mojada, que lo que él paga son las líneas negras, esa telaraña, y no hay dos tablas que la tengan igual.",
+   "heard": "Así que, póngalo usted por escrito. Tabla tal, grieta de tantos centímetros y la firma del cliente al lado. Si es un particular y vive en la Unión Europea, eso de que la madera es un producto natural no le va a servir a usted de nada. Y mándele la foto con la cara mojada, que lo que él paga son las líneas negras, esa telaraña y no hay dos tablas que la tengan igual."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.8,
+   "gap": 0.82,
+   "text": "Cuando le llegue una muy rajada, no la rebaje todavía. Saque la sierra. En tabla, ese comercio pide setenta y cinco dólares por pie tablar. En tacos para cuchillo, la misma madera sale a doscientos cincuenta. La grieta que le estropea un cajón puede pasar entre dos mangos, y no se vuelve a saber de ella.",
+   "heard": "Cuando le llegue una muy rajada, no la rebaje todavía. Saque la sierra. En tabla, ese comercio pide 75 dólares por pie tablar. En tacos, para cuchillo, la misma madera sale a 250. La grieta que le estropea un cajón puede pasar entre dos mangos y no se vuelve a saber de ella."
+  },
+  {
+   "part": 3,
+   "score": 0.007,
+   "seed": 11,
+   "pace": 16.1,
+   "gap": 0.76,
+   "text": "Los guitarreros pagan por un juego más o menos el doble que por uno de palisandro de la India, y no se quejan, porque no hay que pedir permiso CITES. Claro que, sin permiso, tampoco hay número que comprobar. Si viene de México, pida el papel con el que salió del monte y el de cada patio por el que ha pasado. Todos llevan el código del sitio donde se cortó el árbol. Si los códigos no coinciden, lo demás que le cuenten es literatura.",
+   "heard": "Los guitarreros pagan por un juego más o menos el doble que por uno de palizandro de la India. Y no se quejan, porque no hay que pedir permiso cites. Claro que, sin permiso, tampoco hay número que comprobar. Si viene de México, pida el papel con el que salió del monte y el de cada patio por el que ha pasado. Todos llevan el código del sitio donde se cortó el árbol. Si los códigos no coinciden, lo demás que le cuenten es literatura."
+  },
+  {
+   "part": 4,
+   "score": 0.032,
+   "seed": 11,
+   "pace": 16.6,
+   "gap": 0.4,
+   "text": "Al que deja el palisandro porque le salen ronchas, esto no se lo venda. Le pueden salir las mismas.",
+   "heard": "Al que deja el palizandro porque le salen ronchas, esto no se lo venda, le pueden salir las mismas."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.5,
+   "gap": 0.48,
+   "text": "Y si un barnizador le propone teñirlo, háblele de Lincoln, la marca de automóviles. Según una revista del ramo, hace algo más de diez años lo puso en un todoterreno de lujo y lo dejó sin teñir. Con lo que cuesta ese negro, como para taparlo.",
+   "heard": "Y si un barnizador le propone teñirlo, háblele de Lincoln, la marca de automóviles. Según una revista del ramo, hace algo más de 10 años lo puso en un todoterreno de lujo y lo dejó sin teñir, con lo que cuesta ese negro como para taparlo."
+  }
+ ]
+}

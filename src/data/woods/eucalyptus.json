@@ -1,0 +1,127 @@
+{
+ "id": "eucalyptus",
+ "family": "Myrtaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Eucalipto blanco",
+  "Eucalipto rojo",
+  "Blue gum",
+  "Rose gum",
+  "Red Grandis",
+  "Blahovičník"
+ ],
+ "countries": [
+  "AU"
+ ],
+ "plantations": [
+  "BR",
+  "UY",
+  "ES",
+  "PT",
+  "CL",
+  "ZA",
+  "AR",
+  "CN",
+  "IN",
+  "ET"
+ ],
+ "density": {
+  "min": 600,
+  "max": 900,
+  "typical": 820
+ },
+ "janka": 10550,
+ "durability": 4,
+ "stability": 2,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 6.8,
+  "tangential": 12.8
+ },
+ "uses": [
+  "pulp",
+  "furniture",
+  "flooring",
+  "doors-windows",
+  "plywood",
+  "veneer",
+  "construction",
+  "tool-handles"
+ ],
+ "hex": [
+  "#d8bf98",
+  "#c08a6a",
+  "#a3614a"
+ ],
+ "related": [
+  "rubberwood",
+  "teak",
+  "iroko",
+  "european-beech"
+ ],
+ "price": {
+  "band": 1,
+  "tradeEurM3": [
+   307,
+   851
+  ],
+  "retailUsdBf": [
+   3.5,
+   9
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2019,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: blue gum",
+   "url": "https://www.wood-database.com/blue-gum/"
+  },
+  {
+   "title": "The Wood Database: rose gum",
+   "url": "https://www.wood-database.com/rose-gum/"
+  },
+  {
+   "title": "MITECO: Eucalipto blanco, ficha",
+   "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/internacional-especies-madera/16_eucalipto-blanco_tcm30-544081.pdf",
+   "lang": "es"
+  },
+  {
+   "title": "Universidad de Huelva: durability of Eucalyptus globulus",
+   "url": "https://ariasmontano.uhu.es/entities/publication/a4db2f1a-9749-413e-b881-aab86f381574"
+  },
+  {
+   "title": "Ecoticias: Galicia eucalyptus moratorium",
+   "url": "https://www.ecoticias.com/medio-ambiente/xunta-relaja-moratoria-eucalipto-greenpeace-inventario"
+  },
+  {
+   "title": "Portugal Resident: Navigator on eucalyptus",
+   "url": "https://www.portugalresident.com/we-need-more-eucalyptus-to-be-sustainable-navigator-ceo/"
+  },
+  {
+   "title": "ARQMAT: technical sheet, eucalyptus board",
+   "url": "https://cdn.shopify.com/s/files/1/0475/8264/2331/files/FT_EUCALIPTO_ARQMAT.pdf"
+  },
+  {
+   "title": "Rare Woods South Africa: price list, 21 April 2026",
+   "url": "https://www.rarewoods.co.za/wp-content/uploads/2026/04/Yellow-list-21-April-2026.pdf"
+  },
+  {
+   "title": "Wood Store: price list of exotic timber, valid from 1 November 2024 (Czech)",
+   "url": "https://www.palubky-rezivo.eu/exoticke-rezivo/"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  }
+ ]
+}

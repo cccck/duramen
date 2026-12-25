@@ -1,0 +1,128 @@
+{
+ "id": "scots-pine",
+ "family": "Pinaceae",
+ "kind": "softwood",
+ "tradeNames": [
+  "European redwood",
+  "redwood",
+  "red deal",
+  "Nordic pine",
+  "pino de Valsaín",
+  "pino rojo del norte",
+  "pin sylvestre",
+  "Kiefer",
+  "Föhre",
+  "borovice",
+  "sosna",
+  "furu",
+  "mänty"
+ ],
+ "countries": [
+  "SE",
+  "FI",
+  "NO",
+  "EE",
+  "LV",
+  "LT",
+  "PL",
+  "DE",
+  "RU",
+  "BY",
+  "UA",
+  "ES"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 330,
+  "max": 890,
+  "typical": 520
+ },
+ "janka": 2420,
+ "durability": 4,
+ "stability": 3,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 5.2,
+  "tangential": 8.3
+ },
+ "uses": [
+  "construction",
+  "joinery",
+  "furniture",
+  "flooring",
+  "doors-windows",
+  "interior-panelling",
+  "packaging",
+  "pulp",
+  "decking",
+  "heritage"
+ ],
+ "hex": [
+  "#c98f5c",
+  "#e6c899",
+  "#b0713f"
+ ],
+ "related": [
+  "norway-spruce",
+  "european-larch",
+  "douglas-fir",
+  "birch"
+ ],
+ "price": {
+  "band": 1,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   1.5,
+   2.7
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2013,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Scots Pine",
+   "url": "https://www.wood-database.com/scots-pine/"
+  },
+  {
+   "title": "LWF Wissen 57: properties and use of pine wood (German)",
+   "url": "https://lwf.bayern.de/mam/cms04/waldschutz/dateien/lwf-wissen_57-12.pdf"
+  },
+  {
+   "title": "Swedish Wood: Wood grades (Grading of Sawn Timber 2020, EN 1611-1)",
+   "url": "https://www.swedishwood.com/wood-facts/about-wood/wood-grades"
+  },
+  {
+   "title": "Guinness World Records: largest wooden architectural structure",
+   "url": "https://www.guinnessworldrecords.com/world-records/774550-largest-wooden-architectural-structure"
+  },
+  {
+   "title": "Metsä Fibre: Nordic wood in Egypt",
+   "url": "https://www.metsagroup.com/metsafibre/news-and-publications/news-and-releases/stories/2024/nordic-wood-in-egypt/"
+  },
+  {
+   "title": "Fustes Esteba: Nordic pine sixths, price per cubic metre, December 2026 (Spanish)",
+   "url": "https://www.esteba.com/es/flandes-vi"
+  },
+  {
+   "title": "Fustes Esteba: Nordic pine A+B, price per cubic metre, December 2026 (Spanish)",
+   "url": "https://www.esteba.com/es/flandes-especial"
+  },
+  {
+   "title": "Pila Cigna: dried pine boards, prices, December 2026 (Czech)",
+   "url": "https://suche-rezivo.cz/borovice/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Fastmarkets: Finnish sawmilling outlook, November 2026",
+   "url": "https://www.fastmarkets.com/insights/finnish-sawmilling-outlook-shows-tentative-improvement-nov-2026/"
+  }
+ ]
+}

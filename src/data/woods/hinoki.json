@@ -1,0 +1,101 @@
+{
+ "id": "hinoki",
+ "family": "Cupressaceae",
+ "kind": "softwood",
+ "tradeNames": [
+  "Hinoki cypress",
+  "Japanese cypress",
+  "ciprés japonés",
+  "ciprés hinoki",
+  "Kiso hinoki",
+  "Yoshino hinoki",
+  "cypřišek tupolistý",
+  "Hinoki-Scheinzypresse",
+  "cyprès du Japon",
+  "檜"
+ ],
+ "countries": [
+  "JP"
+ ],
+ "plantations": [
+  "JP",
+  "KR"
+ ],
+ "density": {
+  "min": 340,
+  "max": 540,
+  "typical": 440
+ },
+ "janka": null,
+ "durability": 2,
+ "stability": 4,
+ "workability": 5,
+ "shrinkage": {
+  "radial": 3.1,
+  "tangential": 6.4
+ },
+ "uses": [
+  "construction",
+  "heritage",
+  "joinery",
+  "interior-panelling",
+  "furniture",
+  "small-objects",
+  "carving",
+  "sports",
+  "incense-perfume",
+  "flooring"
+ ],
+ "hex": [
+  "#e3c08f",
+  "#efd9b4",
+  "#cf9f6c"
+ ],
+ "related": [
+  "western-red-cedar",
+  "douglas-fir",
+  "agarwood",
+  "norway-spruce"
+ ],
+ "price": {
+  "band": 3,
+  "tradeEurM3": [
+   465,
+   569
+  ],
+  "retailUsdBf": null,
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "NT",
+  "iucnYear": 2013,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "Journal of Wood Science 2022: strength of hinoki lumber",
+   "url": "https://link.springer.com/content/pdf/10.1186/s10086-022-02030-9.pdf"
+  },
+  {
+   "title": "Forests 2026: design values for hinoki dimension lumber",
+   "url": "https://www.mdpi.com/1999-4907/17/5/596"
+  },
+  {
+   "title": "Wikipedia: Chamaecyparis obtusa",
+   "url": "https://en.wikipedia.org/wiki/Chamaecyparis_obtusa"
+  },
+  {
+   "title": "Nakamoto Forestry: Sugi and hinoki (dealer data on shrinkage and hardness)",
+   "url": "https://nakamotoforestry.com/knowledge/sugi-hinoki-japan-principal-lumber-species/"
+  },
+  {
+   "title": "Japan Times: export push for hinoki and sugi",
+   "url": "https://japantimes.co.jp/2024/07/31/special-supplements/japan-wood-export-push-focuses-hinoki-sugi"
+  },
+  {
+   "title": "Lesprom, 5 March 2026: Japan lumber prices in February",
+   "url": "https://www.lesprom.com/en/news/Japan_lumber_prices_rise_up_to_3_4_in_February_122540/"
+  }
+ ]
+}

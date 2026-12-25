@@ -1,0 +1,227 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.88,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 176.1,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 20.2,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 74.0,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 22.5,
+   "s": [
+    4
+   ]
+  },
+  "janka_n": {
+   "v": 12540,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 8.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 14.2,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": null,
+  "risks": [
+   "checks",
+   "end-splits"
+  ],
+  "schedule": null,
+  "s": [
+   1,
+   3,
+   7
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   1,
+   3,
+   4,
+   5,
+   17
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Figura en la lista con su nombre antiguo, Caesalpinia echinata. Arco terminado: 9209.",
+   "en": "Listed under its old name, Caesalpinia echinata. Finished bows: 9209.",
+   "cs": "Na seznamu je pod starým jménem Caesalpinia echinata. Hotový smyčec: 9209."
+  },
+  "s": [
+   24,
+   25,
+   26,
+   27
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Brazilwood (pernambuco)",
+   "url": "https://www.wood-database.com/brazilwood/"
+  },
+  {
+   "title": "CITESwoodID: Paubrasilia echinata",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/caecaech.htm"
+  },
+  {
+   "title": "Acoustic and performance-based ipe wood selection for violin bows (Maderas. Ciencia y tecnologia, 2025), with the 2008 criteria for pernambuco",
+   "url": "https://revistas.ubiobio.cl/index.php/MCT/article/download/7329/5164"
+  },
+  {
+   "title": "Longui and others: Woods with properties similar to Caesalpinia echinata (Cerne, 2014)",
+   "url": "https://www.scielo.br/pdf/cerne/v20n3/a05v20n3.pdf"
+  },
+  {
+   "title": "Longui, Lombardi & Alves: Six potential woods for bows, machining and availability (Revista do Instituto Florestal, 2011)",
+   "url": "https://rif.emnuvens.com.br/revista/article/download/295/275"
+  },
+  {
+   "title": "Pau-brasil and string instrument bows telecouple nature, art, and heritage (Ecology and Society, 2022)",
+   "url": "https://www.ecologyandsociety.org/vol27/iss1/art32/ES-2021-13047.pdf"
+  },
+  {
+   "title": "Enforcement actions against illegal trade of Paubrasilia echinata (master's thesis, Universidad Internacional de Andalucia, 2025)",
+   "url": "https://dspace.unia.es/bitstreams/dc4484f3-030a-4292-ad8c-0cf6dacbe9f6/download"
+  },
+  {
+   "title": "Physical, vibro-mechanical and optical properties of pernambuco (Holzforschung, 2024), abstract",
+   "url": "https://doi.org/10.1515/hf-2023-0112"
+  },
+  {
+   "title": "US Fish and Wildlife Service: Letter to importers and exporters of pernambuco (13 February 2026)",
+   "url": "https://www.fws.gov/sites/default/files/documents/2026-02/cop20-pernambuco-annotation-importer-ltr-2-13-26_0.pdf"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383: annexes of the EU wildlife trade regulation (CITES lists)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Austrian Economic Chamber: CITES rules for pernambuco in EU law (September 2026)",
+   "url": "https://www.wko.at/gewerbe-handwerk/kunsthandwerke/fernambukholz"
+  },
+  {
+   "title": "NLWKN (Lower Saxony): Handel mit Holz, rules for trading protected woods",
+   "url": "https://nlwkn.niedersachsen.de/download/25663"
+  },
+  {
+   "title": "OCCRP: Operation Do-Re-Mi, the Brazilian bow makers under investigation",
+   "url": "https://www.occrp.org/en/investigation/operation-do-re-mi-the-brazilian-bow-makers-under-investigation-for-dealing-in-endangered-wood"
+  },
+  {
+   "title": "Mongabay: Brazil wanted more protections for its endangered national tree (February 2026)",
+   "url": "https://news.mongabay.com/2026/02/brazil-wanted-more-protections-for-its-endangered-national-tree-then-france-called/"
+  },
+  {
+   "title": "Rare Woods USA: Price list, June 2021",
+   "url": "https://www.rarewoodsusa.com/wp-content/uploads/2021/06/wood_06_02_2021.pdf"
+  },
+  {
+   "title": "Alves, Longui & Amano: Pernambuco wood used in the manufacture of bows (IAWA Journal, 2008), abstract",
+   "url": "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/6932189"
+  },
+  {
+   "title": "Levi Mazloum: Substitution in the dyewood and bow-making timber trade (preprint, 2026)",
+   "url": "https://zenodo.org/records/22690272/files/Levi_Mazloum_preprint_Pernambuco_and_Brazilwood_v1_16b.pdf"
+  },
+  {
+   "title": "David Van Edwards: Bows, sizes and weights",
+   "url": "https://vanedwards.co.uk/bow.htm"
+  },
+  {
+   "title": "Basic density of three Atlantic Forest species (Revista do Instituto Florestal, 2026)",
+   "url": "https://rif.emnuvens.com.br/revista/article/download/974/873"
+  },
+  {
+   "title": "Rare Woods USA: Ipe, prices",
+   "url": "https://www.rarewoodsusa.com/species/ipe/"
+  },
+  {
+   "title": "Hearne Hardwoods: Price list (snakewood)",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "NAMM: New requirements for pernambuco trade now in effect",
+   "url": "https://www.namm.org/policy/business-compliance/cites-conference-parties-cop20-update-new-requirements-pernambuco-trade"
+  },
+  {
+   "title": "UK Integrated Online Tariff, headings 4403 and 4407 (December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "UK tariff, chapter 44 with its legal notes",
+   "url": "https://www.trade-tariff.service.gov.uk/chapters/44"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "agarwood",
+ "family": "Thymelaeaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "oud",
+  "aloeswood",
+  "eaglewood",
+  "gaharu",
+  "jinkō",
+  "kyara",
+  "trầm hương",
+  "kỳ nam",
+  "calambac",
+  "palo de agar",
+  "palo de áloe",
+  "Adlerholz",
+  "aloe"
+ ],
+ "countries": [
+  "VN",
+  "KH",
+  "TH",
+  "LA",
+  "MY",
+  "ID",
+  "IN",
+  "BD",
+  "CN",
+  "MM"
+ ],
+ "plantations": [
+  "IN",
+  "CN",
+  "VN",
+  "TH",
+  "MY",
+  "ID",
+  "LA",
+  "KH",
+  "BD"
+ ],
+ "countriesMore": true,
+ "density": {
+  "min": 290,
+  "max": 1000,
+  "typical": null
+ },
+ "janka": null,
+ "durability": null,
+ "stability": null,
+ "workability": null,
+ "shrinkage": null,
+ "uses": [
+  "incense-perfume",
+  "medicinal",
+  "carving",
+  "small-objects",
+  "heritage"
+ ],
+ "hex": [
+  "#3b2a1e",
+  "#e4d3ac",
+  "#7a5a3a",
+  "#14100d"
+ ],
+ "related": [
+  "sandalwood",
+  "huanghuali",
+  "hinoki",
+  "zitan"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": null,
+  "usdKg": [
+   20,
+   100000
+  ]
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "CR",
+  "iucnYear": 2018,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "Molecules 2022 review of agarwood",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9181942"
+  },
+  {
+   "title": "CITESwoodID: Aquilaria and Gyrinops",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/thyaqu.htm"
+  },
+  {
+   "title": "Wikipedia (German): Adlerholz, density data",
+   "url": "https://de.wikipedia.org/wiki/Adlerholz"
+  },
+  {
+   "title": "Wikipedia: Agarwood",
+   "url": "https://en.wikipedia.org/wiki/Agarwood"
+  },
+  {
+   "title": "Economic Botany 2018: agarwood history",
+   "url": "https://link.springer.com/article/10.1007/s12231-018-9408-4"
+  }
+ ]
+}

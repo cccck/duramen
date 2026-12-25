@@ -1,0 +1,32 @@
+---
+/** World map drawn at build time from public-domain Natural Earth shapes. */
+import { feature, mesh } from 'topojson-client';
+import world from 'world-atlas/countries-110m.json' with { type: 'json' };
+import { t, type Lang } from '../lib/i18n.ts';
+import type { Seller } from '../lib/data.ts';
+import { MAP_H, MAP_W, project, radius, shapePath, spread } from '../lib/map.ts';
+
+interface Props { lang: Lang; sellers: Seller[]; decorative?: boolean }
+const { lang, sellers, decorative = false } = Astro.props;
+const topology = world as any;
+const countries = feature(topology, topology.objects.countries) as any;
+const land = shapePath({ ...countries, features: countries.features.filter((f: any) => f.id !== '010') });
+const borders = shapePath(mesh(topology, topology.objects.countries, (a: any, b: any) => a !== b));
+const dots = spread(sellers.map((s) => { const [x, y] = project(s.lon, s.lat); return { ...s, x, y, r: radius(s.weight) }; }))
+  .sort((a, b) => b.r - a.r || a.id.localeCompare(b.id));
+---
+<svg class="world" viewBox={`0 0 ${MAP_W} ${MAP_H}`} data-world {...(decorative ? { 'aria-hidden': 'true' } : { role: 'img', 'aria-label': t(lang, 'map.aria') })}>
+  <g data-stage>
+    <path class="land" d={land} />
+    <path class="borders" d={borders} />
+    <g class="dots" aria-hidden="true">
+      {dots.map((d) => <circle cx={(d.x + d.dx).toFixed(1)} cy={(d.y + d.dy).toFixed(1)} r={d.r.toFixed(2)} data-group={d.group} data-id={decorative ? undefined : d.id} data-at={decorative ? undefined : [d.x, d.y, d.dx, d.dy, d.r].map((n) => n.toFixed(2)).join(' ')} />)}
+    </g>
+  </g>
+</svg>
+<style is:global>
+  .world { display: block; width: 100%; height: auto; }
+  .world .land { fill: #cbd6cd; }
+  .world .borders { fill: none; stroke: var(--sheet); stroke-width: 0.7; vector-effect: non-scaling-stroke; }
+  .world circle { fill: var(--group); fill-opacity: 0.78; stroke: var(--sheet); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+</style>

@@ -1,0 +1,795 @@
+[
+  {
+    "id": "decking",
+    "name": {
+      "es": "Tarima de exterior",
+      "en": "Decking",
+      "cs": "Terasy"
+    },
+    "decides": {
+      "es": "En tablas separadas del suelo y bien drenadas, la guía británica cuenta con 60 años para la clase de durabilidad 1, 30 para la 2 y 15 para la 3; Austria admite el alerce y el abeto Douglas (clase 3 a 4) hasta 15. Sin albura y con un 20 % de humedad como máximo al montarlas.",
+      "en": "British guidance expects 60 years from boards of durability class 1, 30 from class 2 and 15 from class 3, clear of the ground and well drained; Austria accepts larch and Douglas fir (class 3 to 4) for up to 15. No sapwood, and no more than 20% moisture when they go down.",
+      "cs": "U prken nad zemí, ze kterých voda odtéká, počítá britská příručka s 60 lety ve třídě trvanlivosti 1, s 30 ve třídě 2 a s 15 ve třídě 3; Rakousko připouští modřín a douglasku (třída 3 až 4) nejvýš na 15 let. Bez běle a s vlhkostí při pokládce nejvýš 20 %."
+    },
+    "fits": [
+      "ipe",
+      "cumaru",
+      "teak",
+      "padauk",
+      "iroko",
+      "merbau",
+      "european-larch",
+      "douglas-fir"
+    ],
+    "avoid": [
+      {
+        "id": "jatoba",
+        "why": {
+          "es": "clase 2 a 3, muy irregular; las tablas anchas no aguantan el sol pleno",
+          "en": "class 2 to 3 and very uneven; wide boards cannot take full sun",
+          "cs": "třída 2 až 3 a velké rozdíly mezi prkny; široká prkna nesnesou plné slunce"
+        }
+      },
+      {
+        "id": "sapele",
+        "why": {
+          "es": "clase 3: quince años en el mejor de los casos, según la escala británica",
+          "en": "class 3: fifteen years at the very best on the British scale",
+          "cs": "třída 3: podle britské stupnice v nejlepším případě patnáct let"
+        }
+      },
+      {
+        "id": "eucalyptus",
+        "why": {
+          "es": "el globulus es clase 5 y el grandis, 3 a 4; sin tratar, los dos piden techo",
+          "en": "blue gum is class 5 and grandis 3 to 4; untreated, both belong under a roof",
+          "cs": "globulus má třídu 5, grandis 3 až 4; bez ošetření patří obojí pod střechu"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cladding",
+    "name": {
+      "es": "Revestimiento de fachadas",
+      "en": "Cladding",
+      "cs": "Fasádní obklady"
+    },
+    "decides": {
+      "es": "Para los manuales británicos casi toda fachada se moja a menudo: 60 años en clase 1, 30 en clase 2, 15 en clase 3 y menos a partir de ahí. Las tablas se montan al 16 % de humedad, con 4 puntos de margen.",
+      "en": "British handbooks treat nearly every façade as often wet: 60 years for class 1, 30 for class 2, 15 for class 3 and less below that. Boards go up at 16% moisture, give or take 4 points.",
+      "cs": "Britské příručky berou skoro každou fasádu jako často mokrou: třídě 1 dávají 60 let, třídě 2 třicet, třídě 3 patnáct a horším méně. Prkna se montují při vlhkosti 16 %, plus minus 4 body."
+    },
+    "fits": [
+      "western-red-cedar",
+      "iroko",
+      "spanish-cedar",
+      "european-oak",
+      "european-larch",
+      "douglas-fir",
+      "ipe"
+    ],
+    "avoid": [
+      {
+        "id": "scots-pine",
+        "why": {
+          "es": "albura ancha y clara que se pudre; solo vale todo duramen, tratado o modificado",
+          "en": "wide, pale sapwood that rots; only all-heart, treated or modified boards will do",
+          "cs": "široká světlá běl uhnívá; jen čisté jádro, nebo ošetřené či modifikované dřevo"
+        }
+      },
+      {
+        "id": "norway-spruce",
+        "why": {
+          "es": "clase 4, y sin pintar se pone entre gris y negro, a manchas",
+          "en": "class 4, and left unpainted it turns grey to black in patches",
+          "cs": "třída 4 a bez nátěru zšedne až zčerná, navíc po skvrnách"
+        }
+      }
+    ]
+  },
+  {
+    "id": "windows",
+    "name": {
+      "es": "Ventanas y puertas exteriores",
+      "en": "Windows and exterior doors",
+      "cs": "Okna a venkovní dveře"
+    },
+    "decides": {
+      "es": "La lista de los fabricantes alemanes de ventanas (VFF) pide al menos 0,35 g/cm³ en coníferas, 0,45 en frondosas y quince años de uso probado. La carpintería exterior se entrega entre el 12 y el 19 % de humedad; el pino, solo tratado y pintado.",
+      "en": "The German window makers’ list (VFF) asks for at least 0.35 g/cm³ in softwood, 0.45 in hardwood and fifteen years of proven use. Timber for exterior joinery is delivered at 12 to 19% moisture; pine only treated and painted.",
+      "cs": "Seznam německého svazu výrobců oken (VFF) žádá u jehličnanů aspoň 0,35 g/cm³, u listnáčů 0,45 a patnáct let osvědčeného používání. Dřevo na venkovní výrobky se dodává s vlhkostí 12 až 19 %; borovice jen ošetřená a natřená."
+    },
+    "fits": [
+      "iroko",
+      "meranti",
+      "mahogany",
+      "sapele",
+      "european-oak",
+      "spanish-cedar",
+      "european-larch",
+      "scots-pine"
+    ],
+    "avoid": [
+      {
+        "id": "okoume",
+        "why": {
+          "es": "macizo es clase 4 y no llega a la densidad mínima; solo en tablero marino sellado",
+          "en": "solid, it is class 4 and just misses the density limit; only as sealed marine plywood",
+          "cs": "masiv má třídu 4 a požadované hustoty těsně nedosáhne; jen jako utěsněná lodní překližka"
+        }
+      },
+      {
+        "id": "european-beech",
+        "why": {
+          "es": "clase 5, la más baja; su sitio son las habitaciones secas",
+          "en": "class 5, the lowest there is; it belongs in dry rooms",
+          "cs": "třída 5, nejhorší ze všech; patří do suchých místností"
+        }
+      },
+      {
+        "id": "eucalyptus",
+        "why": {
+          "es": "sin especie en el papel puede ser globulus: clase 5 y mucho movimiento",
+          "en": "with no species on paper it may be blue gum: class 5, and it moves a lot",
+          "cs": "bez druhu na papíře to může být globulus: třída 5 a hodně pracuje"
+        }
+      }
+    ]
+  },
+  {
+    "id": "garden",
+    "name": {
+      "es": "Muebles de jardín",
+      "en": "Garden furniture",
+      "cs": "Zahradní nábytek"
+    },
+    "decides": {
+      "es": "No hemos encontrado un umbral publicado. Patas, listones y uniones retienen agua, así que cuente con la clase de uso 3.2 a 4 y no acepte albura.",
+      "en": "We found no published threshold. Feet, slats and joints hold water, so plan for use class 3.2 to 4 and accept no sapwood.",
+      "cs": "Zveřejněný limit jsme nenašli. Nohy, latě a spoje drží vodu, proto počítejte s třídou použití 3.2 až 4 a běl neberte."
+    },
+    "fits": [
+      "teak",
+      "iroko",
+      "afrormosia",
+      "european-oak",
+      "european-larch",
+      "douglas-fir"
+    ],
+    "avoid": [
+      {
+        "id": "european-beech",
+        "why": {
+          "es": "clase 5: para el salón, no para el césped",
+          "en": "class 5: for the living room, not for the lawn",
+          "cs": "třída 5: do obývacího pokoje, na trávník ne"
+        }
+      },
+      {
+        "id": "rubberwood",
+        "why": {
+          "es": "clase 5 en toda la pieza, porque no tiene duramen que resista",
+          "en": "class 5 right through, because there is no heartwood to hold out",
+          "cs": "třída 5 v celém průřezu, protože nemá jádro, které by vzdorovalo"
+        }
+      },
+      {
+        "id": "eucalyptus",
+        "why": {
+          "es": "«eucalipto» a secas no dice la especie, y el de plantación sin tratar pide techo",
+          "en": "the bare word names no species, and untreated plantation wood belongs under a roof",
+          "cs": "samotné slovo eukalyptus neříká druh a neošetřené plantážní dřevo patří pod střechu"
+        }
+      }
+    ]
+  },
+  {
+    "id": "yacht-decks",
+    "name": {
+      "es": "Cubiertas de yate",
+      "en": "Yacht decks",
+      "cs": "Paluby jachet"
+    },
+    "decides": {
+      "es": "Corte radial, un movimiento de alrededor del 0,2 % por punto de humedad y madera al 12 % o menos al colocarla. Las juntas miden 4 mm como mínimo.",
+      "en": "Upright growth rings, about 0.2% movement per point of moisture, and wood at 12% or less when it is laid. The seams are at least 4 mm wide.",
+      "cs": "Stojaté letokruhy, pohyb kolem 0,2 % na bod vlhkosti a při pokládce vlhkost nejvýš 12 %. Spáry mají aspoň 4 mm."
+    },
+    "fits": [
+      "teak",
+      "afrormosia",
+      "douglas-fir"
+    ],
+    "avoid": [
+      {
+        "id": "iroko",
+        "why": {
+          "es": "en listones finos se tuerce y rasga la junta; los barcos de trabajo lo llevan en tablón grueso",
+          "en": "thin staves twist and tear the seam; workboats carry it in thick planks",
+          "cs": "tenké lamely se kroutí a trhají spáru; pracovní lodě ho mají v tlustých fošnách"
+        }
+      },
+      {
+        "id": "ipe",
+        "why": {
+          "es": "de cara tangencial se mueve un 0,41 % por punto y la teca, un 0,29; las juntas lo pagan",
+          "en": "moves 0.41% per point across the face, teak 0.29, and the seams pay for it",
+          "cs": "na šířku se pohne o 0,41 % na bod, teak o 0,29; odnesou to spáry"
+        }
+      }
+    ]
+  },
+  {
+    "id": "boats",
+    "name": {
+      "es": "Construcción de barcos",
+      "en": "Boatbuilding",
+      "cs": "Stavba lodí"
+    },
+    "decides": {
+      "es": "Para el forro macizo no hemos encontrado un umbral publicado. El contrachapado marino sigue la norma BS 1088, y aun así lo que lo protege es el recubrimiento, no el sello.",
+      "en": "For solid planking we found no published threshold. Marine plywood goes by BS 1088, and even there it is the coating that keeps the water out, not the stamp.",
+      "cs": "Pro masivní obšívku jsme žádný zveřejněný limit nenašli. Lodní překližka se řídí normou BS 1088, jenže i ji chrání nátěr, ne razítko."
+    },
+    "fits": [
+      "mahogany",
+      "teak",
+      "iroko",
+      "sapele",
+      "white-oak",
+      "european-larch",
+      "western-red-cedar",
+      "okoume"
+    ],
+    "avoid": [
+      {
+        "id": "khaya",
+        "why": {
+          "es": "no sirve para cuadernas curvadas al vapor; laminadas, sí",
+          "en": "no good for steam-bent frames; laminated ones are fine",
+          "cs": "na žebra ohýbaná v páře se nehodí, na lepená ano"
+        }
+      }
+    ]
+  },
+  {
+    "id": "posts",
+    "name": {
+      "es": "Postes y traviesas (durmientes) en tierra",
+      "en": "Posts and sleepers in the ground",
+      "cs": "Sloupky a pražce v zemi"
+    },
+    "decides": {
+      "es": "Las reglas alemanas piden clase de durabilidad 1 para lo que soporta carga dentro del suelo. La guía británica da a los postes 30 años en clase 1 y 15 en clase 2; el pino necesita un certificado de tratamiento para clase de uso 4.",
+      "en": "German rules want durability class 1 for anything that carries a load in soil. British guidance gives posts 30 years in class 1 and 15 in class 2; pine needs a certificate of treatment for use class 4.",
+      "cs": "Německá pravidla chtějí pro nosné díly v zemi třídu trvanlivosti 1. Britská příručka dává sloupkům 30 let ve třídě 1 a 15 ve třídě 2; borovice potřebuje doklad o ošetření pro třídu použití 4."
+    },
+    "fits": [
+      "ipe",
+      "cumaru",
+      "padauk",
+      "afrormosia",
+      "scots-pine"
+    ],
+    "avoid": [
+      {
+        "id": "european-oak",
+        "why": {
+          "es": "en tierra, los ensayos de campo le dan solo unos pocos años",
+          "en": "in soil, field trials give it only a few years",
+          "cs": "v zemi mu polní zkoušky dávají jen pár let"
+        }
+      },
+      {
+        "id": "european-larch",
+        "why": {
+          "es": "clase 3 a 4: menos de diez años en el suelo, según la tabla francesa",
+          "en": "class 3 to 4: under ten years in soil, says the French table",
+          "cs": "třída 3 až 4: podle francouzské tabulky v zemi ani ne deset let"
+        }
+      },
+      {
+        "id": "western-red-cedar",
+        "why": {
+          "es": "clase 2 al aire, pero menos de diez años en el suelo según la misma tabla",
+          "en": "class 2 in the air, yet under ten years in soil by the same table",
+          "cs": "na vzduchu třída 2, v zemi podle stejné tabulky ani ne deset let"
+        }
+      }
+    ]
+  },
+  {
+    "id": "structure",
+    "name": {
+      "es": "Madera estructural",
+      "en": "Structural timber",
+      "cs": "Nosné konstrukce"
+    },
+    "decides": {
+      "es": "Deciden la clase resistente y el marcado CE según la EN 14081, no la especie. En Alemania, una terraza o un balcón a partir de unos 60 cm de altura pide como mínimo C24 o D30.",
+      "en": "The strength class and the CE mark to EN 14081 decide, not the species. In Germany a deck or balcony from about 60 cm up needs at least C24 or D30.",
+      "cs": "Rozhoduje pevnostní třída a označení CE podle EN 14081, ne druh dřeva. V Německu musí mít terasa nebo balkon od výšky asi 60 cm aspoň C24 nebo D30."
+    },
+    "fits": [
+      "norway-spruce",
+      "scots-pine",
+      "douglas-fir",
+      "european-larch",
+      "european-oak",
+      "eucalyptus"
+    ],
+    "avoid": [
+      {
+        "id": "western-red-cedar",
+        "why": {
+          "es": "suele clasificarse por aspecto; sin clase resistente, ningún ingeniero puede calcularlo",
+          "en": "usually graded for looks; without a strength class no engineer can calculate with it",
+          "cs": "většinou se třídí podle vzhledu a bez pevnostní třídy ho statik nespočítá"
+        }
+      },
+      {
+        "id": "hinoki",
+        "why": {
+          "es": "no le hemos encontrado clase resistente europea, y sin ella no hay marcado CE",
+          "en": "we found no European strength class for it, and without one there is no CE mark",
+          "cs": "evropskou pevnostní třídu jsme pro něj nenašli a bez ní není značka CE"
+        }
+      }
+    ]
+  },
+  {
+    "id": "floors",
+    "name": {
+      "es": "Suelos",
+      "en": "Floors",
+      "cs": "Podlahy"
+    },
+    "decides": {
+      "es": "En la norma francesa, el roble sirve para un uso público moderado desde 3,2 mm de capa de uso; el cerezo, el nogal y la teca necesitan 7 mm. El pino no sale de casa, por gruesa que sea la tabla.",
+      "en": "In the French standard oak is good for light public use once the wear layer reaches 3.2 mm; cherry, walnut and teak need 7 mm. Pine stays at home, however thick the board.",
+      "cs": "Podle francouzské normy stačí dubu pro lehký veřejný provoz nášlapná vrstva 3,2 mm; třešeň, ořech a teak potřebují 7 mm. Borovice zůstává doma, i kdyby prkno bylo sebetlustší."
+    },
+    "fits": [
+      "european-oak",
+      "white-oak",
+      "european-ash",
+      "hard-maple",
+      "jatoba",
+      "merbau",
+      "iroko",
+      "ipe"
+    ],
+    "avoid": [
+      {
+        "id": "scots-pine",
+        "why": {
+          "es": "clase de dureza A en la norma francesa: solo viviendas",
+          "en": "hardness class A in the French standard: homes only",
+          "cs": "podle francouzské normy tvrdostní třída A: jen do bytů"
+        }
+      },
+      {
+        "id": "black-cherry",
+        "why": {
+          "es": "demasiado blando para tiendas, oficinas y casas donde se llevan tacones",
+          "en": "too soft for shops, offices and houses where people wear heels",
+          "cs": "moc měkká do obchodů, kanceláří a domů, kde se chodí na podpatcích"
+        }
+      },
+      {
+        "id": "black-walnut",
+        "why": {
+          "es": "en una tienda, solo con 7 mm de capa de uso; además la luz lo aclara",
+          "en": "in a shop only with 7 mm of wear layer; and light bleaches it",
+          "cs": "do obchodu jen se 7 mm nášlapné vrstvy; na světle navíc bledne"
+        }
+      }
+    ]
+  },
+  {
+    "id": "heated-floors",
+    "name": {
+      "es": "Suelos sobre calefacción",
+      "en": "Floors over heating",
+      "cs": "Podlahy nad topením"
+    },
+    "decides": {
+      "es": "Una resistencia térmica de 0,15 m²K/W como máximo, la superficie a no más de 26 a 29 °C, según el fabricante, y la madera entre el 5 y el 9 %. En macizo, tablillas de unos 70 mm; lo más ancho, mejor multicapa.",
+      "en": "Thermal resistance of no more than 0.15 m²K/W, a surface no warmer than 26 to 29 °C, depending on the maker, and wood at 5 to 9% moisture. Solid strips stay around 70 mm wide; anything wider is better engineered.",
+      "cs": "Tepelný odpor krytiny nejvýš 0,15 m²K/W, povrch podle výrobce nejvýš 26 až 29 °C a dřevo s vlhkostí 5 až 9 %. Masiv jen v úzkých vlysech kolem 70 mm; co je širší, raději vícevrstvé."
+    },
+    "fits": [
+      "european-oak",
+      "teak",
+      "iroko",
+      "black-walnut",
+      "european-walnut",
+      "black-cherry"
+    ],
+    "avoid": [
+      {
+        "id": "european-beech",
+        "why": {
+          "es": "la Holzforschung austriaca la excluye en macizo; solo con permiso escrito del fabricante",
+          "en": "Holzforschung Austria rules it out in solid form; only with the maker’s written approval",
+          "cs": "ústav Holzforschung Austria ho v masivu vylučuje; jen s písemným souhlasem výrobce"
+        }
+      },
+      {
+        "id": "hard-maple",
+        "why": {
+          "es": "el instituto español AITIM lo desaconseja sobre calefacción",
+          "en": "the Spanish institute AITIM advises against it over heating",
+          "cs": "španělský institut AITIM ho nad topením nedoporučuje"
+        }
+      },
+      {
+        "id": "wenge",
+        "why": {
+          "es": "en macizo y tabla ancha se mueve demasiado",
+          "en": "in wide solid boards it moves too much",
+          "cs": "v širokých masivních prknech příliš pracuje"
+        }
+      }
+    ]
+  },
+  {
+    "id": "stairs",
+    "name": {
+      "es": "Escaleras",
+      "en": "Stairs",
+      "cs": "Schody"
+    },
+    "decides": {
+      "es": "No hemos encontrado un umbral publicado. Los peldaños suelen tener de 40 a 70 mm; mire la dureza, pida el roble sin albura y no ponga haya en una escalera húmeda.",
+      "en": "We found no published threshold. Treads are usually 40 to 70 mm thick; look at hardness, keep sapwood out of the oak and beech out of damp stairwells.",
+      "cs": "Zveřejněný limit jsme nenašli. Stupně mívají 40 až 70 mm; dívejte se na tvrdost, dub berte bez běle a buk nedávejte na vlhké schodiště."
+    },
+    "fits": [
+      "european-oak",
+      "european-ash",
+      "hard-maple",
+      "european-beech",
+      "jatoba",
+      "black-walnut",
+      "rubberwood"
+    ],
+    "avoid": [
+      {
+        "id": "scots-pine",
+        "why": {
+          "es": "dureza de clase A en la norma francesa: poco para una escalera pública",
+          "en": "hardness class A in the French standard: too little for a public stair",
+          "cs": "podle francouzské normy tvrdostní třída A: na veřejné schodiště málo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "worktops",
+    "name": {
+      "es": "Encimeras y tablas de cortar",
+      "en": "Worktops and chopping boards",
+      "cs": "Kuchyňské desky a prkénka"
+    },
+    "decides": {
+      "es": "En cocinas profesionales, el código alimentario modelo de Estados Unidos admite el arce duro u otra madera igual de dura y cerrada. En Europa no hemos encontrado una regla así: mandan el agua del fregadero y el movimiento de la tapa ancha.",
+      "en": "In commercial kitchens the US model food code allows hard maple or an equally hard, close-grained wood. For Europe we found no such rule; water at the sink and the movement of a wide top decide.",
+      "cs": "Do profesionálních kuchyní pouští vzorový potravinářský předpis USA tvrdý javor nebo stejně tvrdé dřevo s uzavřenými póry. Pro Evropu jsme takové pravidlo nenašli; rozhoduje voda u dřezu a pohyb široké desky."
+    },
+    "fits": [
+      "hard-maple",
+      "european-beech",
+      "birch",
+      "black-walnut",
+      "black-cherry",
+      "iroko",
+      "teak",
+      "olive"
+    ],
+    "avoid": [
+      {
+        "id": "european-oak",
+        "why": {
+          "es": "poros abiertos: no pasa en una cocina profesional de EE. UU.; el acero mojado lo mancha de negro",
+          "en": "open pores fail in an American commercial kitchen; wet steel leaves black stains",
+          "cs": "otevřené póry neprojdou v americké profesionální kuchyni; mokrá ocel nechá černé skvrny"
+        }
+      },
+      {
+        "id": "wenge",
+        "why": {
+          "es": "se astilla, y las astillas no van con la comida",
+          "en": "it splinters, and splinters have no place near food",
+          "cs": "třepí se a třísky do jídla nepatří"
+        }
+      },
+      {
+        "id": "rubberwood",
+        "why": {
+          "es": "solo si el fabricante dice con qué conservante la trató",
+          "en": "only if the maker names the preservative used",
+          "cs": "jen když výrobce řekne, čím ho ošetřil"
+        }
+      }
+    ]
+  },
+  {
+    "id": "furniture",
+    "name": {
+      "es": "Muebles",
+      "en": "Furniture",
+      "cs": "Nábytek"
+    },
+    "decides": {
+      "es": "Entre el 8 y el 10 % de humedad para casas con calefacción. Ponga por escrito cuánta albura admite y qué variación de color, porque la luz oscurece el cerezo y aclara el nogal.",
+      "en": "8 to 10% moisture for heated homes. Put the share of sapwood and the range of colour in writing, because light darkens cherry and bleaches walnut.",
+      "cs": "Do vytápěných bytů 8 až 10 % vlhkosti. Podíl běle a rozpětí barev si nechte potvrdit písemně, protože třešeň na světle tmavne a ořech bledne."
+    },
+    "fits": [
+      "european-oak",
+      "black-walnut",
+      "european-beech",
+      "european-ash",
+      "black-cherry",
+      "hard-maple",
+      "birch",
+      "european-walnut"
+    ],
+    "avoid": [
+      {
+        "id": "purpleheart",
+        "why": {
+          "es": "se compra por el violeta, y la luz lo vuelve marrón",
+          "en": "bought for its purple, which light turns brown",
+          "cs": "kupuje se kvůli fialové a ta na světle zhnědne"
+        }
+      },
+      {
+        "id": "padauk",
+        "why": {
+          "es": "el rojo del primer día acaba en marrón oscuro, con cualquier acabado",
+          "en": "the red of the first day turns dark brown under any finish",
+          "cs": "červená z prvního dne skončí tmavě hnědá pod každým nátěrem"
+        }
+      },
+      {
+        "id": "zebrano",
+        "why": {
+          "es": "en tapas macizas, nada de tablas de cara tangencial; mejor corte radial o chapa",
+          "en": "no flat-sawn boards in a solid top; take quartered stock or veneer",
+          "cs": "na masivní desku neberte tangenciální prkna; lepší je radiální řez nebo dýha"
+        }
+      }
+    ]
+  },
+  {
+    "id": "doors",
+    "name": {
+      "es": "Puertas interiores y panelados",
+      "en": "Interior doors and panelling",
+      "cs": "Vnitřní dveře a obložení stěn"
+    },
+    "decides": {
+      "es": "Entre el 9 y el 13 % de humedad para estancias de 12 a 21 °C, y entre el 6 y el 10 % si hace más calor. Un panel ancho tiene que moverse libre dentro del bastidor.",
+      "en": "9 to 13% moisture for rooms kept at 12 to 21 °C, 6 to 10% where it is warmer. A wide solid panel must be free to move in its frame.",
+      "cs": "Do místností s teplotou 12 až 21 °C dřevo s vlhkostí 9 až 13 %, do teplejších 6 až 10 %. Široká masivní výplň se musí v rámu volně pohybovat."
+    },
+    "fits": [
+      "european-oak",
+      "sapele",
+      "khaya",
+      "black-walnut",
+      "european-ash",
+      "norway-spruce",
+      "scots-pine"
+    ],
+    "avoid": [
+      {
+        "id": "european-beech",
+        "why": {
+          "es": "una hoja maciza de 900 mm se mueve unos 15 mm en cuatro puntos",
+          "en": "a one-piece slab 900 mm wide moves about 15 mm over four points of moisture",
+          "cs": "masivní deska široká 900 mm se při čtyřech bodech pohne asi o 15 mm"
+        }
+      }
+    ]
+  },
+  {
+    "id": "veneer",
+    "name": {
+      "es": "Chapa",
+      "en": "Veneer",
+      "cs": "Dýhy"
+    },
+    "decides": {
+      "es": "A los compradores estadounidenses les gustan de seis a nueve anillos por pulgada, es decir, de 2,8 a 4,2 mm cada uno. No existe una definición publicada de calidad de chapa: acuerde un paquete numerado y una muestra.",
+      "en": "American buyers like six to nine rings to the inch, or 2.8 to 4.2 mm each. No published definition of veneer quality exists, so agree on a numbered bundle and a sample.",
+      "cs": "Američtí nákupčí mají rádi šest až devět letokruhů na palec, tedy 2,8 až 4,2 mm na jeden. Zveřejněná definice kvality dýhy neexistuje, proto se domluvte na očíslovaném svazku a na vzorku."
+    },
+    "fits": [
+      "black-walnut",
+      "european-walnut",
+      "european-oak",
+      "white-oak",
+      "sapele",
+      "european-ash",
+      "zebrano",
+      "macassar-ebony"
+    ],
+    "avoid": [
+      {
+        "id": "brazilian-rosewood",
+        "why": {
+          "es": "Anexo A de la UE, la lista más estricta; sin certificado no se vende",
+          "en": "Annex A in the EU, the strictest list; no sale without a certificate",
+          "cs": "příloha A v EU, nejpřísnější seznam; bez certifikátu se neprodává"
+        }
+      }
+    ]
+  },
+  {
+    "id": "handles",
+    "name": {
+      "es": "Mangos de herramienta",
+      "en": "Tool handles",
+      "cs": "Násady a topůrka"
+    },
+    "decides": {
+      "es": "Fibra recta de punta a punta. En el fresno, anillos de más de 1,5 mm; los estrechos dan una madera ligera y quebradiza.",
+      "en": "Straight grain from end to end. In ash, rings wider than 1.5 mm; narrow ones make light, brittle wood.",
+      "cs": "Rovná vlákna od konce ke konci. U jasanu letokruhy širší než 1,5 mm; úzké znamenají lehké a křehké dřevo."
+    },
+    "fits": [
+      "european-ash",
+      "hard-maple",
+      "birch"
+    ],
+    "avoid": [
+      {
+        "id": "european-beech",
+        "why": {
+          "es": "se raja con 18,1 N por mm de ancho, el fresno con 25,5; déjela para cepillos",
+          "en": "splits at 18.1 N per mm of width, ash at 25.5; keep it for brushes and planes",
+          "cs": "štípe se při 18,1 N na mm šířky, jasan při 25,5; nechte ho na kartáče a hoblíky"
+        }
+      }
+    ]
+  },
+  {
+    "id": "saunas",
+    "name": {
+      "es": "Saunas",
+      "en": "Saunas",
+      "cs": "Sauny"
+    },
+    "decides": {
+      "es": "No hemos encontrado norma. Cuanto más densa la madera, más quema, y los bancos no admiten resina: cedro rojo del Pacífico para los bancos; abeto o hinoki bien seco para las paredes.",
+      "en": "We found no standard. The denser the wood, the hotter it feels, and a bench must be free of resin: red cedar for the benches, spruce or well-dried hinoki for the walls.",
+      "cs": "Normu jsme nenašli. Čím hustší dřevo, tím víc pálí, a lavice nesmí ronit pryskyřici: na lavice červený cedr, na stěny smrk nebo dobře vysušené hinoki."
+    },
+    "fits": [
+      "western-red-cedar",
+      "norway-spruce",
+      "hinoki"
+    ],
+    "avoid": [
+      {
+        "id": "scots-pine",
+        "why": {
+          "es": "en un banco caliente suelta resina",
+          "en": "on a hot bench the resin runs",
+          "cs": "na horké lavici roní pryskyřici"
+        }
+      },
+      {
+        "id": "european-oak",
+        "why": {
+          "es": "demasiado denso: el banco quema la piel",
+          "en": "too dense: the bench is hot on bare skin",
+          "cs": "moc hustý: lavice pálí na holé kůži"
+        }
+      }
+    ]
+  },
+  {
+    "id": "guitars",
+    "name": {
+      "es": "Tapas, cajas y mástiles de guitarra",
+      "en": "Guitar tops, bodies and necks",
+      "cs": "Kytary: desky, korpusy a krky"
+    },
+    "decides": {
+      "es": "En las tapas, rigidez para su peso y corte radial; la referencia es la pícea de Sitka, 11 GPa con 425 kg/m³. En aros, fondos y mástiles, poco movimiento y papeles que dejen viajar a la guitarra terminada.",
+      "en": "For tops, stiffness for the weight and quarter-sawn wood; the yardstick is Sitka spruce, 11 GPa at 425 kg/m³. For backs, sides and necks, little movement and papers that let the finished guitar travel.",
+      "cs": "U vrchních desek tuhost vzhledem k váze a radiální řez; měřítkem je smrk sitka, 11 GPa při 425 kg/m³. U zad, lubů a krků malý pohyb a papíry, se kterými smí hotová kytara cestovat."
+    },
+    "fits": [
+      "norway-spruce",
+      "western-red-cedar",
+      "indian-rosewood",
+      "mahogany",
+      "hard-maple",
+      "sapele",
+      "black-walnut",
+      "koa"
+    ],
+    "avoid": [
+      {
+        "id": "brazilian-rosewood",
+        "why": {
+          "es": "Anexo A: ninguna de las exenciones con que viajan otros palisandros",
+          "en": "Annex A: none of the exemptions that let other rosewoods travel",
+          "cs": "příloha A: žádná z výjimek, se kterými cestují jiné palisandry"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fingerboards",
+    "name": {
+      "es": "Diapasones y puentes",
+      "en": "Fingerboards and bridges",
+      "cs": "Hmatníky a kobylky"
+    },
+    "decides": {
+      "es": "Dureza y estabilidad en habitaciones secas. Una tesis de Edimburgo da una contracción radial del 2,7 % al palisandro de la India, del 4,8 % al arce duro y del 8,3 % al ébano africano.",
+      "en": "Hard, and stable in dry rooms. An Edinburgh thesis gives radial shrinkage of 2.7% for Indian rosewood, 4.8% for hard maple and 8.3% for African ebony.",
+      "cs": "Tvrdost a klid v suchém vzduchu. Edinburská disertace uvádí radiální seschnutí 2,7 % u indického palisandru, 4,8 % u kanadského javoru a 8,3 % u afrického ebenu."
+    },
+    "fits": [
+      "indian-rosewood",
+      "african-blackwood",
+      "gaboon-ebony",
+      "macassar-ebony",
+      "hard-maple",
+      "pau-ferro",
+      "ziricote",
+      "bog-oak"
+    ],
+    "avoid": [
+      {
+        "id": "snakewood",
+        "why": {
+          "es": "solo para quien acepte grietas finas como un pelo",
+          "en": "only for a player who accepts hairline cracks",
+          "cs": "jen pro hráče, kterému nevadí vlasové trhlinky"
+        }
+      }
+    ]
+  },
+  {
+    "id": "turning",
+    "name": {
+      "es": "Tornería y mangos de cuchillo",
+      "en": "Turning and knife handles",
+      "cs": "Soustružení a střenky nožů"
+    },
+    "decides": {
+      "es": "Ningún organismo del sector ha publicado un umbral. Se pagan la densidad, el dibujo y el brillo; pregunte la humedad medida y la fecha en que se enceró la pieza.",
+      "en": "No trade body has published a threshold. Buyers pay for density, figure and polish; ask for the moisture reading and the date the piece was waxed.",
+      "cs": "Žádný oborový svaz limit nezveřejnil. Platí se za hustotu, kresbu a lesk; ptejte se na naměřenou vlhkost a na datum, kdy byl kus navoskován."
+    },
+    "fits": [
+      "olive",
+      "african-blackwood",
+      "cocobolo",
+      "snakewood",
+      "lignum-vitae",
+      "thuya-burl",
+      "ziricote",
+      "bog-oak"
+    ],
+    "avoid": [
+      {
+        "id": "pink-ivory",
+        "why": {
+          "es": "el rosa acaba marrón, con barniz UV o sin él",
+          "en": "the pink goes brown sooner or later, UV finish or not",
+          "cs": "růžová dřív nebo později zhnědne, i pod lakem s UV filtrem"
+        }
+      }
+    ]
+  }
+]

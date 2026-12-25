@@ -1,0 +1,60 @@
+{
+ "key": "5984d1e7e0a28214",
+ "seconds": 131.5,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.022,
+   "seed": 11,
+   "pace": 12.8,
+   "gap": 0.76,
+   "text": "Když na jihu Afriky někoho bolí hlava, zapálí si prý někdy kůru. Ta kůra je ze stromu, který dává dřevo zvané pink ivory, a to je opravdu tak růžové, jak to zní. Některé kusy mají barvu žvýkačky a nikdo je nenatíral. Ovoce ten strom nese taky, malé a sladké, prodává se na ulici. Šikovný strom.",
+   "heard": "Když na jihu Afriky někoho bolí hlava, zapálí si prý někdy kůru. Ta kůra je ze stromu, který dávdá dřevo zvané Pink Ivory, a to je opravdu tak růžové, jak to zní. Některé kusy mají barvu žvíkačky, a nikdo je nenatíral. Ovoce ten strom nese taky, malé a sladké, prodává se na ulici. Šikovný strom."
+  },
+  {
+   "part": 1,
+   "score": 0.011,
+   "seed": 11,
+   "pace": 12.1,
+   "gap": 0.88,
+   "text": "Vás bude zajímat, co s tou růžovou bude dál. Zhnědne. Udělá to světlo a udělá to s každým kusem, jenom vám nikdo neřekne kdy. Komu to řeknete předem, ten mávne rukou a koupí si ho stejně. Kdo na to přijde sám, ten zavolá. Takže fotku u okna, na ni datum, do faktury větu o barvě a zásobu do tmy.",
+   "heard": "Vás bude zajímat, co s tou růžovou bude dál. Zhnědne. Udělá to světlo a udělá to s každým kusem, jenom vám nikdo neřekne kdy. Komu to řeknete předem, ten mávne rukou a koupí si ho stejně. Kdo na to přijde sám, ten zavolá. Takže fotku u okna, na ní datum, do faktury větu o barvě a zásobu do tmy."
+  },
+  {
+   "part": 2,
+   "score": 0.038,
+   "seed": 11,
+   "pace": 13.8,
+   "gap": 1.02,
+   "text": "Na ceně je zvláštní, že ji zvedá pila. Slušné prkno přijde v Americe na sto deset dolarů za board foot. To samé dřevo v čistých hranolcích na soustruh stojí tři sta a s trochou kresby pět set. Rozdíl leží na podlaze v pilinách. Kdybyste to chtěli zkusit sami, musí vám z prkna vyjít bez chyby víc než třetina, a to jste teprve na nule.",
+   "heard": "Na ceně je zvláštní, že ji zvedá pila. Slušné prkno přijde v Americe na 110 dolarů za board food. To samé dřevo v čistých ranoucích na soustruh stojí 300 a s trochou kresby 500. Rozdíl leží na podlaze v pilinách. Kdybyste to chtěli zkusit sami, musí vám z prkna výjít bez chyby víc než třetina, a to jste teprve na nule."
+  },
+  {
+   "part": 3,
+   "score": 0.013,
+   "seed": 11,
+   "pace": 13.8,
+   "gap": 0.68,
+   "text": "Když vám někdo nabídne kus nápadně levně, vezměte ho do ruky. Pravý váží asi jako voda, kdežto namořený javor nebo bříza vám proti němu budou připadat duté. A pro jistotu přejeďte smirkem roh, pod povrchem má být pořád stejná růžová.",
+   "heard": "Když vám někdo nabídne kus nápadně levně, vezměte ho do ruky. Pravý váží asi jako voda, kdežto namořený javor nebo bříza vám proti němu budou připadat duté. A pro jistotu přejeďte smyrkem roh. Pod povrchem má být pořád stejná růžová."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 12.7,
+   "gap": 1.04,
+   "text": "Než zaplatíte, chtějte číslo licence. V Jihoafrické republice je ten strom od roku dva tisíce dvacet dva chráněný a papír potřebuje každý, kdo ho kácí, veze, prodává nebo posílá za hranice. Bez něj hrozí pokuta a taky vězení.",
+   "heard": "Než zaplatíte, chtějte číslo licence. V Jihoafrické republice je ten strom od roku 2022 chráněný a papír potřebuje každý, kdo ho kácí, veze, prodává nebo posílá za hranice. Bez něj hrozí pokuta a taky vězení."
+  },
+  {
+   "part": 5,
+   "score": 0.023,
+   "seed": 11,
+   "pace": 12.7,
+   "gap": 0.82,
+   "text": "Vypráví se, že hůl z tohohle dřeva směli kdysi nosit jenom náčelníci a že ostatní za ni platili životem. To druhé se píše všude a nikdo neví, odkud se to vzalo. A že je vzácnější než diamanty, vám řekne každý druhý prodavač. Zeptejte se ho, jak má široká prkna, a bude ticho.",
+   "heard": "Vypráví se, že hůz tohohle dřeva směli kdysi nosit jenom náčelníci a že ostatní za ní platili životem. To druhé se píše všude a nikdo neví, odkud se to vzalo. A že je vzácnější než diamanty, vám řekne každý druhý prodavač. Zeptejte se ho, jak má široká prkna a bude ticho."
+  }
+ ]
+}

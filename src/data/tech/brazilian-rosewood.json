@@ -1,0 +1,222 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.68,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 135.0,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 13.93,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 67.2,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 12410,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 2.9,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 4.6,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 8.5,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1,
+   2,
+   5
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": null,
+  "risks": [
+   "checks",
+   "end-splits"
+  ],
+  "schedule": null,
+  "s": [
+   2,
+   4,
+   5,
+   9,
+   16,
+   18,
+   19
+  ]
+ },
+ "machining": {
+  "blunting": "low",
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12,
+   16,
+   17
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   24,
+   25,
+   26
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Brazilian Rosewood",
+   "url": "https://www.wood-database.com/brazilian-rosewood/"
+  },
+  {
+   "title": "Embrapa (Carvalho), Espécies Arbóreas Brasileiras vol. 1: Jacarandá-da-Bahia",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140088/1/Especies-Arboreas-Brasileiras-vol-1-Jacaranda-da-Bahia.pdf",
+   "lang": "pt"
+  },
+  {
+   "title": "CITESwoodID (Richter, Gembruch, Koch): Dalbergia nigra",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdani.htm"
+  },
+  {
+   "title": "TRAFFIC: Trade in Dalbergia nigra and the European Union, June 2012",
+   "url": "https://www.traffic.org/site/assets/files/7566/dalbergia-nigra-and-eu.pdf"
+  },
+  {
+   "title": "CIRAD/ITTO Tropical Timber Atlas, 2017: Rosewood Para (Dalbergia spruceana) and drying schedules",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "RVO, Netherlands CITES authority: Dalbergia (Dutch)",
+   "url": "https://www.rvo.nl/onderwerpen/cites/cites-soort/hout/dalbergia"
+  },
+  {
+   "title": "Regierungspräsidium Darmstadt: species protection in the timber trade, April 2020 (German)",
+   "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2022-03/Merkblatt%20Artenschutz%20im%20Holzhandel%202020.pdf"
+  },
+  {
+   "title": "StewMac: Brazilian Rosewood Back and Side Set 010",
+   "url": "https://www.stewmac.com/tonewoods/woodstax---shop-tonewood-by-the-piece/brazilian-rosewood-back--side-set---010"
+  },
+  {
+   "title": "StewMac: Indian Rosewood Back and Side Set for Dreadnought Guitar",
+   "url": "https://www.stewmac.com/shop-by-brand/stewmac/indian-rosewood-back-side-set-for-dreadnought-guitar"
+  },
+  {
+   "title": "The Wood Database: East Indian Rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "The Wood Database: Gluing Oily Tropical Hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "Fine Woodworking 203 (J. Jewitt): Finishing oily woods",
+   "url": "https://www.finewoodworking.com/project-guides/finishing/finishing-oily-woods"
+  },
+  {
+   "title": "TRGS 907, annex 2: woods that sensitise the skin (German)",
+   "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/trgs907/anl2.htm"
+  },
+  {
+   "title": "Kite et al. 2010, Dalnigrin, a marker for Dalbergia nigra, Phytochemistry (abstract in AGRIS)",
+   "url": "https://agris.fao.org/search/zh/records/65de1d380f3e94b9e5caa406"
+  },
+  {
+   "title": "Timberline: grading rules and sizes for back and side sets",
+   "url": "https://shop.exotichardwoods.co.uk/indian-rosewood-guitar-back-sides-waaa-no-152.html"
+  },
+  {
+   "title": "ATIBT: technical guide for the trade in tropical veneers (French)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/ATIBT-GUIDE-TECHNIQUE-COMMERCIALISATION-PLACAGES-TROPICAUX-FR.pdf"
+  },
+  {
+   "title": "WoodBin: Brazilian rosewood",
+   "url": "https://woodbin.com/ref/wood-species/brazilian-rosewood/"
+  },
+  {
+   "title": "Kepma Guitars: the wood process",
+   "url": "https://kepmaguitarco.squarespace.com/the-kepma-wood-process"
+  },
+  {
+   "title": "Premier Guitar (A. Powers, Taylor Guitars): Water's War on Wood",
+   "url": "https://www.premierguitar.com/acoustic-soundboard-waters-war-on-wood"
+  },
+  {
+   "title": "StewMac: Brazilian Rosewood Unslotted Fingerboard 038",
+   "url": "https://www.stewmac.com/shop-by-brand/stewmac/brazilian-rosewood-unslotted-fingerboard-for-guitar---038"
+  },
+  {
+   "title": "The Wood Database: Pau Ferro",
+   "url": "https://www.wood-database.com/pau-ferro/"
+  },
+  {
+   "title": "The Wood Database: Ziricote",
+   "url": "https://www.wood-database.com/ziricote/"
+  },
+  {
+   "title": "Hearne Hardwoods price list, December 2026 (Bolivian rosewood)",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

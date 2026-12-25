@@ -1,0 +1,248 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.49,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 71.9,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 9.07,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 42.1,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 11,
+   "s": [
+    4
+   ]
+  },
+  "janka_n": {
+   "v": 4280,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 2.3,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 5.1,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 7.5,
+   "s": [
+    1
+   ]
+  },
+  "fsp_pct": {
+   "v": 24,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   5,
+   5
+  ],
+  "termites": "S",
+  "borers": "S",
+  "treatHeart": 1,
+  "treatSap": 1,
+  "useClass": 1,
+  "s": [
+   2
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "warp",
+   "checks",
+   "stain"
+  ],
+  "schedule": "US T6-D2 (4/4–6/4) · CIRAD 5 (53 °C / 83 % → 62 °C / 26 %) · UK E",
+  "s": [
+   2,
+   3,
+   5,
+   6,
+   10,
+   21,
+   22,
+   25
+  ]
+ },
+ "machining": {
+  "blunting": "low",
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "good",
+  "s": [
+   2,
+   4,
+   5,
+   7,
+   9,
+   10,
+   22
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Cuenta como madera tropical aunque venga de plantación. El tablero encolado de canto sale de la 4407 y suele ir a la 4421.",
+   "en": "Counts as tropical although it comes from plantations. Edge-glued panels leave 4407 and usually go to 4421.",
+   "cs": "Počítá se jako tropické, i když je z plantáží. Spárovka už nepatří do 4407, zpravidla jde do 4421."
+  },
+  "s": [
+   26,
+   27,
+   28
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Rubberwood",
+   "url": "https://www.wood-database.com/rubberwood/"
+  },
+  {
+   "title": "Tropical Timber Atlas (ATIBT, CIRAD, ITTO): Hevea, pages 399-401, and drying schedules, pages 22-26",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "USDA, Dry Kiln Schedules for Commercial Woods (FPL-GTR-57), copy at Northern Arizona University",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "Killmann and Hong, Rubberwood: the success of an agricultural by-product, FAO Unasylva 201 (2000)",
+   "url": "https://www.fao.org/4/x4565e/x4565e11.htm"
+  },
+  {
+   "title": "GD Holz, Holz vom Fach: Rubberwood",
+   "url": "https://www.holzvomfach.de/fachwissen-holz/holz-abc/rubberwood/",
+   "lang": "de"
+  },
+  {
+   "title": "FAO, Asia-Pacific Forestry Sector Outlook Study: utilization, processing and demand for rubberwood (2001), chapter 4: processing and prices",
+   "url": "https://www.fao.org/4/Y0153E/Y0153E06.htm"
+  },
+  {
+   "title": "Martens Hout (Belgium): technical sheet Rubberwood",
+   "url": "https://www.martenshout.be/storage/11930/Technische-Fiche-Rubberwood-MARTENS-HOUT.pdf"
+  },
+  {
+   "title": "Queensland Government: Rubberwood",
+   "url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/forests-wood/properties-timbers/rubberwood"
+  },
+  {
+   "title": "Martens Hout (Belgium): solid wood worktops and panels, web prices in December 2026",
+   "url": "https://www.martenshout.be/nl/ons-gamma/werkbladen-en-tafels/houten-werkbladen"
+  },
+  {
+   "title": "Vietnam Yellow Pages: rubber wood finger joint board, grades and sizes of a Vietnamese maker",
+   "url": "https://yellowpages.com.vn/ps/3165/rubber-wood-finger-joint.html"
+  },
+  {
+   "title": "Malaysian Timber Council: Malaysian Grading Rules",
+   "url": "https://mtc.com.my/resources-MalaysianGradingRules"
+  },
+  {
+   "title": "The Wood Database: European beech (comparison figures)",
+   "url": "https://www.wood-database.com/european-beech/"
+  },
+  {
+   "title": "The Wood Database: English oak (comparison figures)",
+   "url": "https://www.wood-database.com/english-oak/"
+  },
+  {
+   "title": "Queensland Government: Powderpost beetle",
+   "url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/forests-wood/pests-diseases/trees-timber/powderpost-beetle"
+  },
+  {
+   "title": "Meethaworn and Srivaro 2017, Structural performance of finger-jointed rubberwood manufactured by factories in Thailand, BioResources 12(4)",
+   "url": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2017/10/BioRes_12_4_9420_Meethaworn_S_Structural_Perform_Finger_Jointed_Rubberwood_Manufact_Thailand_12763-1.pdf"
+  },
+  {
+   "title": "Global Wood: Report from China, 1-15 February 2026",
+   "url": "https://globalwood.org/market/timber_prices_2026/aaw20260201d.htm"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2019/2072, consolidated 15 October 2026, Annex VII point 102",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2072-20261015"
+  },
+  {
+   "title": "European Commission, 15 December 2026: EU deforestation law to apply from end of year",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+  },
+  {
+   "title": "Centrum Hout, houtinfo.nl: Rubberwood",
+   "url": "https://www.houtinfo.nl/node/162"
+  },
+  {
+   "title": "FAO, the same study, chapter 2: resource properties",
+   "url": "https://www.fao.org/4/Y0153E/Y0153E04.htm"
+  },
+  {
+   "title": "SS Resources (Vietnam) at Tradeindia: rubber wood finger joint board, specification",
+   "url": "https://www.tradeindia.com/products/customized-thickness-rubber-wood-finger-joint-board-8338509.html"
+  },
+  {
+   "title": "FAO, the same study, chapter 5: outlook",
+   "url": "https://www.fao.org/4/Y0153E/Y0153E07.htm"
+  },
+  {
+   "title": "Rubco (Kerala): edge-glued rubberwood panels, sizes and tolerances",
+   "url": "https://www.rubcogroup.com/panel-boards"
+  },
+  {
+   "title": "USDA Forest Products Laboratory, Wood Handbook (2010), table 13-2, copy at the California Air Resources Board",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

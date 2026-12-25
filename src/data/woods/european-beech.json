@@ -1,0 +1,135 @@
+{
+ "id": "european-beech",
+ "family": "Fagaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Haya europea",
+  "Haya vaporizada",
+  "Steamed beech",
+  "Rotbuche",
+  "Hêtre",
+  "Buk lesní",
+  "Pařený buk"
+ ],
+ "countries": [
+  "DE",
+  "FR",
+  "RO",
+  "SK",
+  "CZ",
+  "SI",
+  "HR",
+  "BA",
+  "RS",
+  "PL",
+  "UA",
+  "ES"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 690,
+  "max": 750,
+  "typical": 710
+ },
+ "janka": 6460,
+ "durability": 5,
+ "stability": 2,
+ "workability": 5,
+ "shrinkage": {
+  "radial": 5.8,
+  "tangential": 11.7
+ },
+ "uses": [
+  "furniture",
+  "flooring",
+  "plywood",
+  "veneer",
+  "joinery",
+  "turning",
+  "tool-handles",
+  "small-objects",
+  "packaging",
+  "pulp",
+  "railway-sleepers"
+ ],
+ "hex": [
+  "#e3c39d",
+  "#d6a884",
+  "#c08d6b"
+ ],
+ "related": [
+  "european-oak",
+  "hard-maple",
+  "european-ash",
+  "birch"
+ ],
+ "price": {
+  "band": 1,
+  "tradeEurM3": [
+   733,
+   856
+  ],
+  "retailUsdBf": [
+   2.5,
+   10
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2018,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: European beech",
+   "url": "https://www.wood-database.com/european-beech/"
+  },
+  {
+   "title": "MITECO: Haya europea, ficha",
+   "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/internacional-especies-madera/18_haya-europea_tcm30-544083.pdf",
+   "lang": "es"
+  },
+  {
+   "title": "Timber-Online: China beech log imports 2025",
+   "url": "https://www.timber-online.net/log_wood/2025/11/555-000-m--of-beech-logs-imported.html"
+  },
+  {
+   "title": "Timber-Online: German beech lumber exports 2025",
+   "url": "https://www.timber-online.net/sawn_timber/2026/02/beech-lumber-exports-2025--increases-in-asia--decreases-in-north.html"
+  },
+  {
+   "title": "Timber-Online: freight and exchange rates, March 2026",
+   "url": "https://www.timber-online.net/log_wood/2026/03/the-impact-of-freight-and-exchange-rates.html"
+  },
+  {
+   "title": "Timber-Online: early end to the hardwood season",
+   "url": "https://www.timber-online.net/log_wood/2026/02/early-end-to-the-2025-2026-hardwood-season.html"
+  },
+  {
+   "title": "Woodworking Network: European beech",
+   "url": "https://www.woodworkingnetwork.com/wood/wood-explorer/european-beech-0"
+  },
+  {
+   "title": "CORDIS: red heart in beech",
+   "url": "https://cordis.europa.eu/project/rcn/75349/brief/es"
+  },
+  {
+   "title": "Fijnhout Drenthe: price list, 10 April 2026 (Dutch)",
+   "url": "https://fijnhoutdrenthe.nl/wp-content/uploads/2026/04/Prijslijst-10-april-2026-NL.pdf"
+  },
+  {
+   "title": "Rare Woods USA: European beech, prices by the board foot, December 2026",
+   "url": "https://www.rarewoodsusa.com/species/beech-european/"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "key": "0ca56203195358ee",
+ "seconds": 123.0,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.04,
+   "seed": 11,
+   "pace": 16.0,
+   "gap": 0.52,
+   "text": "In nineteen forty-three, in the middle of a war, American and British officials sat down to talk about one of the softest timbers on the market. They wanted Ecuador's balsa. The Mosquito, one of the fast aircraft of that war, was built like a sandwich, with birch plywood for the bread and balsa for the filling.",
+   "heard": "In 1943, in the middle of a war, American and British officials sat down to talk about one of the softest timbers on the market. They wanted Ecuador's Bolsa. The Mosquito, one of the first aircraft of that war, was built like a sandwich with birch plywood for the bread and Bolsa for the filling."
+  },
+  {
+   "part": 1,
+   "score": 0.011,
+   "seed": 11,
+   "pace": 15.9,
+   "gap": 0.64,
+   "text": "We are still selling the filling. It goes into turbine blades, boat decks and train panels, and the person who ends up using the thing never sees it. That is why the complaints come late and sound strange. A customer rings to say the deck has gone soft around the cleats. The bread is fine. Somebody ran a bolt straight through, the sea followed the bolt, and wet balsa rots like a forgotten pear. Send the advice about fittings in writing with the first order and you are spared that phone call.",
+   "heard": "We are still selling the filling. It goes into turbine blades, boat decks and train panels, and the person who ends up using the thing never sees it. That is why the complaints come late and sound strange. A customer rings to say the deck has gone soft around the cleats. The bread is fine. Somebody ran a bolt straight through, the sea followed the bolt, and wet balsa rots like a forgotten pear. Send the advice about fittings in writing with the first order, and you were spared that phone call."
+  },
+  {
+   "part": 2,
+   "score": 0.041,
+   "seed": 11,
+   "pace": 15.4,
+   "gap": 0.7,
+   "text": "The other surprise is weight. End grain drinks resin, getting on for three kilos per square metre in a sheet an inch thick, and the yard finds out when the part is finished. Sheets coated at the factory take less than half of that. Say so when you quote.",
+   "heard": "The other surprise is weight. N-Grain drinks resin, getting on for 3 kilos per square metre in a sheet an inch thick, and the yacht finds out when the part is finished. Sheets coated at the factory take less than half of that. Say so when you quote."
+  },
+  {
+   "part": 3,
+   "score": 0.034,
+   "seed": 11,
+   "pace": 14.2,
+   "gap": 0.6,
+   "text": "All you need yourself is a set of scales, because here the grade is the density. One American dealer charges forty per cent more if you want to choose it, and double for the very light or the very heavy. Words such as light and medium change from mill to mill. Write kilos per cubic metre, with a lowest and a highest figure for single pieces. Averages forgive too much.",
+   "heard": "All you need yourself is a set of scales, because here the grade is the density. One American dealer charges 40% more if you want to choose it, and double for the very light or the very heavy. Words such as light and medium change from mil to mil. Write kilos per cubic meter, with a lowest and a highest figure for single pieces. Averages forgive too much."
+  },
+  {
+   "part": 4,
+   "score": 0.075,
+   "seed": 11,
+   "pace": 15.8,
+   "gap": 0.62,
+   "text": "Ask where it grew, too. When the blade makers were buying everything in sight, in twenty twenty, wild wood went into the mix, some of it carried over from Peru, and exporters have since admitted that it never really stopped.",
+   "heard": "Ask where it grew, too. When the blade makers were buying everything in sight, in 2020, wild wood went into the mix, some of it carried over from Peru, and exporters have since admitted that it never really stopped."
+  },
+  {
+   "part": 5,
+   "score": 0.029,
+   "seed": 11,
+   "pace": 14.9,
+   "gap": 0.6,
+   "text": "And don't be alarmed by the freight papers. A forty-foot container of balsa, packed to the roof, comes to less than seven tonnes. The crane driver will think you forgot to load it.",
+   "heard": "And don't be alarmed by the freight papers. A 40-foot container of Balsa, packed to the roof, comes to less than 7 tons. The crane driver will think you forgot to load it."
+  }
+ ]
+}

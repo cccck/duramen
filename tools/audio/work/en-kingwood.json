@@ -1,0 +1,60 @@
+{
+ "key": "05b23ae4ecb7ca1f",
+ "seconds": 120.4,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.143,
+   "seed": 11,
+   "pace": 15.4,
+   "gap": 0.7,
+   "text": "There's a king missing from kingwood. People point to two French ones, Louis the Fourteenth and Louis the Fifteenth, and nobody can show you much on paper. The English used to call it princes wood, so at least it was promoted.",
+   "heard": "There's a king missing from Kingwood. People point to two French ones, Louis XIV and Louis XV, and nobody can show you much on paper. The English used to call it Prince's Wood, so at least it was promoted."
+  },
+  {
+   "part": 1,
+   "score": 0.011,
+   "seed": 11,
+   "pace": 14.5,
+   "gap": 0.64,
+   "text": "The figures have been handed down the same way. For decades table after table said it weighed twelve hundred kilos to the cubic metre, and that turned out to be a single estimate, printed in nineteen forty-three. The hardness is no better. One laboratory took ten known trees and got eight thousand eight hundred and forty newtons. American shops print almost fifteen thousand and don't say who measured it. Use the lower one, and when the customer asks why yours is smaller, you'll have an answer and the shop won't.",
+   "heard": "The figures have been handed down the same way. For decades, table after table said it weighed 1,200 kilos to the cubic meter, and that turned out to be a single estimate, printed in 1943. The hardness is no better. One laboratory took 10 known trees and got 8,840 newtons. American shops print almost 15,000, and don't say who measured it. use the lower one and when the customer asks why yours is smaller you'll have an answer and the shop won't."
+  },
+  {
+   "part": 2,
+   "score": 0.056,
+   "seed": 11,
+   "pace": 16.1,
+   "gap": 0.62,
+   "text": "What you're really selling is a shortage of width. The trunk is about as thick as your thigh and often hollow. So a nice board costs around a hundred dollars a board foot in America, the same wood in turning squares a hundred and fifty, and a clean little block for a guitar bridge about three hundred and sixty. If somebody wants a table top, talk to him about another wood.",
+   "heard": "What you're really selling is a shortage of width. The trunk is about as thick as your thigh and often hollow. So a nice board costs around $100 a board foot in America, the same wood in turning squares $150, and a clean little block for a guitar bridge, about $360. If somebody wants a tabletop, talk to him about another wood."
+  },
+  {
+   "part": 3,
+   "score": 0.024,
+   "seed": 23,
+   "pace": 14.2,
+   "gap": 0.54,
+   "text": "Keep a loupe on your key ring. There's a Mexican relation called camatillo that turns up under the same name, and by eye you'd struggle to tell them apart. On the end grain camatillo is full of pale bands. Kingwood has one thin line now and then, if you're lucky.",
+   "heard": "Keep a loop on your keyring. There's a Mexican relation called Camatillo that turns up under the same name, and by eye, you'd struggle to tell them apart. On the end grain, Camatillo is full of pale bands. Kingwood has one thin line now and then. If you're lucky."
+  },
+  {
+   "part": 4,
+   "score": 0.016,
+   "seed": 23,
+   "pace": 15.4,
+   "gap": 0.56,
+   "text": "And have a word with whoever does the polishing. Water won't shift the colour but alcohol will, and a pad of shellac can pull violet right across the maple beside it. Seal the pale wood first.",
+   "heard": "and have a word with whoever does the polishing. Water won't shift the color, but alcohol will, and a pad of shellac can pull violet right across the maple beside it. Seal the pale wood first."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.0,
+   "gap": 0.72,
+   "text": "Oh, and before you drop a pen blank in the post for a customer abroad: it weighs less than an egg, and customs wants the same permit as for a container. The stamp is the cheap part.",
+   "heard": "Oh, and before you drop a pen blank in the post for a customer abroad, it weighs less than an egg and customs wants the same permit as for a container. The stamp is the cheap part."
+  }
+ ]
+}

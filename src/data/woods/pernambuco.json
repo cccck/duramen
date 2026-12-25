@@ -1,0 +1,94 @@
+{
+ "id": "pernambuco",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "brazilwood",
+  "pau-brasil",
+  "ibirapitanga",
+  "pau de pernambuco",
+  "palo de Brasil",
+  "Pernambukholz",
+  "bois de Pernambouc",
+  "legno di Pernambuco"
+ ],
+ "countries": [
+  "BR"
+ ],
+ "plantations": [
+  "BR"
+ ],
+ "density": {
+  "min": 800,
+  "max": 1200,
+  "typical": 1050
+ },
+ "janka": 12540,
+ "durability": 1,
+ "stability": 3,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 4.7,
+  "tangential": 8.5
+ },
+ "uses": [
+  "musical-instruments",
+  "turning",
+  "small-objects",
+  "inlay",
+  "heritage"
+ ],
+ "hex": [
+  "#a8431f",
+  "#6b2414",
+  "#d2702f"
+ ],
+ "related": [
+  "snakewood",
+  "gaboon-ebony",
+  "norway-spruce",
+  "brazilian-rosewood"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": null,
+  "usdKg": null
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "EN",
+  "iucnYear": 1998,
+  "risk": 4
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Brazilwood",
+   "url": "https://www.wood-database.com/brazilwood/"
+  },
+  {
+   "title": "Wikipedia: Paubrasilia",
+   "url": "https://en.wikipedia.org/wiki/Paubrasilia"
+  },
+  {
+   "title": "Mongabay, February 2026",
+   "url": "https://news.mongabay.com/2026/02/brazil-wanted-more-protections-for-its-endangered-national-tree-then-france-called/"
+  },
+  {
+   "title": "Agência Pública, July 2026",
+   "url": "https://apublica.org/2026/07/pau-brasil-como-se-da-esquema-ilegal-da-madeira-que-nomeou-pais/"
+  },
+  {
+   "title": "NAMM: CoP20 rules for pernambuco",
+   "url": "https://www.namm.org/policy/business-compliance/cites-conference-parties-cop20-update-new-requirements-pernambuco-trade"
+  },
+  {
+   "title": "Muirapiranga as a bow wood substitute (HAL)",
+   "url": "https://hal.archives-ouvertes.fr/hal-00808958v1"
+  },
+  {
+   "title": "Rare Woods USA: Pernambuco, prices",
+   "url": "https://www.rarewoodsusa.com/species/pernambuco/"
+  }
+ ]
+}

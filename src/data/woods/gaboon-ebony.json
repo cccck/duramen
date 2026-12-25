@@ -1,0 +1,105 @@
+{
+ "id": "gaboon-ebony",
+ "family": "Ebenaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Gaboon ebony",
+  "Cameroon ebony",
+  "Ébène d'Afrique",
+  "Afrikanisches Ebenholz",
+  "Mévini",
+  "Évila",
+  "Abokpo",
+  "Kanran",
+  "Wumu"
+ ],
+ "countries": [
+  "CM",
+  "GA",
+  "CG",
+  "CD",
+  "GQ",
+  "CF",
+  "NG"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 750,
+  "max": 1100,
+  "typical": 955
+ },
+ "janka": 13700,
+ "durability": 1,
+ "stability": 2,
+ "workability": 2,
+ "shrinkage": {
+  "radial": 8.3,
+  "tangential": 11.2
+ },
+ "uses": [
+  "musical-instruments",
+  "small-objects",
+  "inlay",
+  "knife-handles",
+  "turning",
+  "carving",
+  "tool-handles",
+  "sports",
+  "furniture"
+ ],
+ "hex": [
+  "#1c1715",
+  "#2b2320",
+  "#4a3d35"
+ ],
+ "related": [
+  "macassar-ebony",
+  "african-blackwood",
+  "wenge",
+  "bog-oak"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   100,
+   200
+  ],
+  "usdKg": [
+   15,
+   22
+  ]
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "VU",
+  "iucnYear": 2019,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database",
+   "url": "https://www.wood-database.com/gaboon-ebony/"
+  },
+  {
+   "title": "CIRAD Tropix 2026 technical sheet",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Africa/AFRICAN_EBONY%202026_EN.PDF"
+  },
+  {
+   "title": "PROTA (Plant Resources of Tropical Africa): Diospyros crassiflora",
+   "url": "https://plantuse.plantnet.org/en/Diospyros_crassiflora_(PROTA)"
+  },
+  {
+   "title": "Deblauwe 2021, review of Central African forest ebony",
+   "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/826ef83e-8450-4020-912d-b3b84457408b/content"
+  },
+  {
+   "title": "UCLA Newsroom on elephants and ebony, August 2025",
+   "url": "https://newsroom.ucla.edu/releases/elephant-extinction-threatens-rainforests-trees-guitars-pianos"
+  },
+  {
+   "title": "Timberline: timber catalogue, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  }
+ ]
+}

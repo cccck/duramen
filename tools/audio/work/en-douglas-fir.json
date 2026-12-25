@@ -1,0 +1,60 @@
+{
+ "key": "fe068da05cfaebb9",
+ "seconds": 120.7,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.3,
+   "gap": 0.7,
+   "text": "A museum from Utah has picked up a building a thousand feet long for one dollar. It's an airship hangar from the Second World War, it stands in Oregon, and it's made of Douglas fir. A gale had torn a hole in the roof. That was in the small print.",
+   "heard": "A museum from Utah has picked up a building a thousand feet long for one dollar. It's an airship hangar from the Second World War. It stands in Oregon, and it's made of Douglas fir. A gale had torn a hole in the roof. That was in the small print."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 23,
+   "pace": 15.3,
+   "gap": 0.66,
+   "text": "There's always small print with this wood. The first line of it is the name. The clean board on the showroom wall is usually American, from the coast, with rings one to three millimetres wide. What turns up on the lorry may well be European, five to ten millimetres in the ring, and knotty. Same species, same word on the invoice, and nobody has told a lie. So write down where it grew and how wide a ring you'll accept, and you'll be spared a very unpleasant phone call.",
+   "heard": "There's always small print with this wood. The first line of it is the name. The clean board on the showroom wall is usually American, from the coast, with rings 1 to 3 millimetres wide. What turns up on the lorry may well be European, 5 to 10 millimetres in the ring, and knotty. Same species, same word on the invoice, and nobody has told a lie. so write down where it grew and how wide a ring you'll accept and you'll be spared a very unpleasant phone call."
+  },
+  {
+   "part": 2,
+   "score": 0.044,
+   "seed": 11,
+   "pace": 15.1,
+   "gap": 0.58,
+   "text": "The second line is stiffness. Douglas is sold on it, but it was the American wood that earned the name. Plantation Douglas sits about level with spruce, and the engineer doesn't mind either way, because a beam marked C twenty-four goes into the sums with the same figure whatever tree it came from. A client who wants a slimmer beam has to buy a higher grade.",
+   "heard": "The second line is stiffness. Douglas is sold on it, but it was the American wood that earned the name. Plantation Douglas sits about level with spruce, and the engineer doesn't mind either way, because a beam marked C24 goes into the sums with the same figure whatever tree it came from. A client who wants a slimmer beam has to buy a higher grade."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 12.5,
+   "gap": 0.7,
+   "text": "Then comes the phrase sapwood-free. On French paper it can leave five per cent of sapwood in the piece, and that's the rule, not a crafty sawmill. If you mean none, write none.",
+   "heard": "Then comes the phrase sapwood free. On French paper, it can leave 5% of sapwood in the piece. And that's the rule. Not a crafty sawmill. If you mean none, write none."
+  },
+  {
+   "part": 4,
+   "score": 0.021,
+   "seed": 11,
+   "pace": 16.7,
+   "gap": 0.54,
+   "text": "Give the heartwood its due, though. Kew Gardens in London flew its flag from one trunk of this tree, more than two hundred feet of it, from the end of the fifties until two thousand and seven. Decay finished it off, with some help from the woodpeckers.",
+   "heard": "Give the heartwood its due though. Kew Gardens in London flew its flag from one trunk of this tree, more than 200 feet of it, from the end of the 50s until 2007. Decay finished it off with some help from the woodpeckers."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.9,
+   "gap": 0.72,
+   "text": "What it can't stand is iron. An ordinary screw, a bit of rain, and there's a black ring around the head. Keep an offcut like that under the counter. The next time somebody grumbles about the price of stainless, hand it to him and go and put the kettle on.",
+   "heard": "What it can't stand is iron. An ordinary screw, a bit of rain, and there's a black ring around the head. Keep an offcut like that under the counter. The next time somebody grumbles about the price of stainless, hand it to him and go and put the kettle on."
+  }
+ ]
+}

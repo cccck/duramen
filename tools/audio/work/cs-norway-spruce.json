@@ -1,0 +1,60 @@
+{
+ "key": "b3c86df6c310946c",
+ "seconds": 130.9,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.011,
+   "seed": 11,
+   "pace": 13.9,
+   "gap": 0.76,
+   "text": "V jednom norském městečku stojí věž ze smrku, má osmnáct podlaží a zvláštní vrozenou vadu. Je moc lehká. Ve větru by se kývala víc, než by se lidem uvnitř líbilo, a tak dostala nahoře betonové podlahy, aby seděla. Až se vás zase někdo zeptá, jestli smrk něco unese, povězte mu tohle.",
+   "heard": "Jednom norském městečku stojí věž ze smrku, má 18 podlaží a zvláštní vrozenou vadu. Je moc lehká. Ve větru by se kývala víc, než by se lidem uvnitř líbilo, a tak dostala nahoře betonové podlahy, aby seděla. Až se vás zase někdo zeptá, jestli smrk něco unese, povězte mu tohle."
+  },
+  {
+   "part": 1,
+   "score": 0.021,
+   "seed": 11,
+   "pace": 12.8,
+   "gap": 1.0,
+   "text": "Většina smrku má klidnější život, v krovech, v paletách a v bednění na beton. I pravidla pro něj byla klidná, až do března dva tisíce dvacet šest. Německé a rakouské pily prodávaly sušené a nastavované hranoly ve dvou provedeních, jedno na koukání a druhé na schování. To hezčí pak obor zrušil.",
+   "heard": "Většina smrků má klidnější život. V krovech, v paletách a v bednění na beton. I pravidla pro něj byla klidná až do března 2026. Německé a rakouské pily prodávaly sušené a nastavované hranuly ve dvou provedeních, jedno na koukání a druhé na schování. To hezčí pak obor zrušil."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.2,
+   "gap": 0.7,
+   "text": "Dnes vám může přijet hranol s modrými skvrnami a s kouskem chybějící hrany a nikdo vás nepodvedl. Jestli se na ten strop bude zákazník dívat z postele, sepište ještě před objednávkou, co tam chce vidět. A dodávku prohlédněte hned, máte na to tři pracovní dny.",
+   "heard": "Dnes vám může přijet hranol s modrými skvrnami a s kouskem chybějící hrany a nikdo vás nepodvedl. Jestli se na ten strop bude zákazník dívat z postele, se pište ještě před objednávkou, co tam chce vidět. A dodávku prohlédněte hned. Máte na to tři pracovní dny."
+  },
+  {
+   "part": 3,
+   "score": 0.009,
+   "seed": 11,
+   "pace": 13.5,
+   "gap": 0.78,
+   "text": "Druhý nepříjemný telefonát bývá kvůli plotu. Vždycky se najde někdo, kdo má levně impregnovaný smrk. Jenže smrk se při sušení uvnitř zavře, a co nepustí dovnitř déšť, nepustí tam ani ochranu. Barva zůstane na povrchu. Sloupek pak u země potichu hnije, nikomu nevadí a jednou v noci, když zafouká, si plot lehne. Borovice impregnaci pije. Prodejte borovici.",
+   "heard": "Druhý nepříjemný telefonát bývá kvůli plotu. Vždycky se najde někdo, kdo má levně impregnovaný smrk. Jenže smrk se při sušení uvnitř zavře. A co nepustí dovnitř déšť? Nepustí tam ani ochranu. Barva zůstane na povrchu. Sloupek pak u země potichu hněje. Nikomu nevadí a jednou v noci, když zafouká, si plot lehne. Borovice impregnaci pije. Prodejte borovici."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 13.9,
+   "gap": 0.62,
+   "text": "Taky budete vysvětlovat cenu. V roce dva tisíce osmnáct bylo u nás tolik kůrovcového dřeva, že metr krychlový nastojato stál asi patnáct eur, tedy jako jeden lepší oběd. To dřevo je pryč. Koncem roku dva tisíce dvacet pět byla rakouská kulatina dražší než kdy dřív a pila, která ji takhle nakoupila, vám moc neuleví.",
+   "heard": "Taky budete vysvětlovat cenu. V roce 2018 bylo u nás tolik kůrovcového dřeva, že metr krychlový na stoja to stál asi 15 eur, tedy jako jeden lepší oběd. To dřevo je pryč. Koncem roku 2025 byla rakouská kulatina dražší než kdy dřív a pila, která ji takhle nakoupila, vám moc neuleví."
+  },
+  {
+   "part": 5,
+   "score": 0.013,
+   "seed": 11,
+   "pace": 14.3,
+   "gap": 0.66,
+   "text": "A kdyby k vám zašel houslař, buďte na něj hodní. Profesionální houslisté jednou dostali do ruky staré italské housle a úplně nové a nikdo jim neřekl, co je co. Stradivárky většina z nich nepoznala. Skoro dva ze tří by si domů vzali ty nové.",
+   "heard": "A kdyby k vám zašel houslaš, buďte na něj hodní. Profesionální houslisté jednou dostali do ruky staré italské housle a úplně nové a nikdo jim neřekl, co je co. Stradivárky většina z nich nepoznala. Skoro dva ze tří by si domů vzali ty nové."
+  }
+ ]
+}

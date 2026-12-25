@@ -1,0 +1,98 @@
+{
+ "id": "macassar-ebony",
+ "family": "Ebenaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Makassar ebony",
+  "kayu eboni",
+  "kayu hitam",
+  "striped ebony",
+  "ébène de Macassar",
+  "Makassar-Ebenholz",
+  "ébano Macassar"
+ ],
+ "countries": [
+  "ID"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 1100,
+  "max": 1200,
+  "typical": 1120
+ },
+ "janka": 14140,
+ "durability": 1,
+ "stability": 3,
+ "workability": 2,
+ "shrinkage": {
+  "radial": 3.4,
+  "tangential": 7.7
+ },
+ "uses": [
+  "veneer",
+  "furniture",
+  "musical-instruments",
+  "sports",
+  "inlay",
+  "turning",
+  "small-objects",
+  "interior-panelling"
+ ],
+ "hex": [
+  "#5a3a26",
+  "#1d1512",
+  "#a5754a",
+  "#d8bd92"
+ ],
+ "related": [
+  "gaboon-ebony",
+  "zebrano",
+  "ziricote",
+  "amboyna"
+ ],
+ "price": {
+  "band": 4,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   75,
+   85
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "VU",
+  "iucnYear": 1998,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Macassar ebony",
+   "url": "https://www.wood-database.com/macassar-ebony/"
+  },
+  {
+   "title": "Wikipedia (German): Diospyros celebica, with physical data",
+   "url": "https://de.wikipedia.org/wiki/Diospyros_celebica"
+  },
+  {
+   "title": "Adi Setiawan: colonial ebony trade, Lembaran Sejarah 19(2), 2023",
+   "url": "https://journal.ugm.ac.id/lembaran-sejarah/article/download/92876/38889"
+  },
+  {
+   "title": "Mongabay Indonesia: Kayu eboni",
+   "url": "https://mongabay.co.id/2021/11/08/kayu-eboni-flora-endemik-sulawesi-bernilai-tinggi/"
+  },
+  {
+   "title": "Wikipedia (Czech): Vila Tugendhat",
+   "url": "https://cs.wikipedia.org/wiki/Vila_Tugendhat"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Timberline: timber catalogue, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  }
+ ]
+}

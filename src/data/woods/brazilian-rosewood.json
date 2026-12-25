@@ -1,0 +1,93 @@
+{
+ "id": "brazilian-rosewood",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Rio rosewood",
+  "Bahia rosewood",
+  "jacarandá",
+  "jacarandá-da-bahia",
+  "cabiúna",
+  "caviúna legítima",
+  "palissandre de Rio",
+  "palissandre du Brésil",
+  "Rio-Palisander",
+  "palissandro",
+  "palissander Rio"
+ ],
+ "countries": [
+  "BR"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 720,
+  "max": 1000,
+  "typical": 835
+ },
+ "janka": 12410,
+ "durability": 1,
+ "stability": 4,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 2.9,
+  "tangential": 4.6
+ },
+ "uses": [
+  "musical-instruments",
+  "furniture",
+  "veneer",
+  "interior-panelling",
+  "inlay",
+  "turning",
+  "heritage"
+ ],
+ "hex": [
+  "#5a3426",
+  "#2b1a16",
+  "#7c4a33"
+ ],
+ "related": [
+  "indian-rosewood",
+  "madagascar-rosewood",
+  "cocobolo",
+  "pau-ferro"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": null,
+  "usdKg": null
+ },
+ "legal": {
+  "cites": "I",
+  "iucn": "VU",
+  "iucnYear": 2025,
+  "risk": 4
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Brazilian rosewood",
+   "url": "https://www.wood-database.com/brazilian-rosewood/"
+  },
+  {
+   "title": "Richter & Dallwitz, Commercial timbers: Dalbergia nigra",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/papdanig.htm"
+  },
+  {
+   "title": "TRAFFIC: Dalbergia nigra and the EU",
+   "url": "https://www.traffic.org/site/assets/files/7566/dalbergia-nigra-and-eu.pdf"
+  },
+  {
+   "title": "Velasquez Runk, Rosewood: global exploitation (Forest History Today, 2022)",
+   "url": "https://foresthistory.org/wp-content/uploads/2023/09/FHT_2022_Velasquez_Runk_Rosewood_Global_Exploitation.pdf"
+  },
+  {
+   "title": "Dalbergia nigra identification study (PMC2794071)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2794071"
+  },
+  {
+   "title": "Taylor Guitars: history of Brazilian rosewood guitars",
+   "url": "https://blog.taylorguitars.com/inside-the-making-of-two-taylor-50th-anniversary-brazilian-rosewood-guitars"
+  }
+ ]
+}

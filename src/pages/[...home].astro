@@ -1,0 +1,187 @@
+---
+import Page from '../layouts/Page.astro';
+import Player from '../components/Player.astro';
+import WoodCard from '../components/WoodCard.astro';
+import WorldMap from '../components/WorldMap.astro';
+import { num, t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { asset, href, pathsFor } from '../lib/routes.ts';
+import { TIERS, getScript, getSellers, getWoods, getWoodText, guideAudio, lightness, photosIn, sortWoods, toneOf } from '../lib/data.ts';
+
+export const getStaticPaths = () => pathsFor('home', 'home');
+const { lang } = Astro.props as { lang: Lang };
+const woods = getWoods();
+const byColour = [...woods].sort((a, b) => lightness(toneOf(b)) - lightness(toneOf(a)) || a.id.localeCompare(b.id));
+const sellers = getSellers();
+const countries = new Set(sellers.map((s) => s.country)).size;
+
+const STORIES = ['lignum-vitae', 'thuya-burl', 'pernambuco', 'huanghuali', 'bog-oak', 'agarwood'];
+const stories = STORIES.map((id) => {
+  const wood = woods.find((w) => w.id === id)!;
+  const text = getWoodText(id, lang);
+  const photos = photosIn(wood, lang);
+  return { wood, text, photo: photos.object ?? photos.tree ?? photos.grain };
+});
+
+const hard = sortWoods(woods, 'janka', 'desc').filter((w) => w.janka !== null);
+const dense = sortWoods(woods, 'density', 'desc').filter((w) => w.density.typical !== null);
+const extremes: { key: UiKey; wood: (typeof woods)[number]; value: string }[] = [
+  { key: 'home.hardest', wood: hard[0], value: `${num(lang, hard[0].janka!)} N` },
+  { key: 'home.softest', wood: hard.at(-1)!, value: `${num(lang, hard.at(-1)!.janka!)} N` },
+  { key: 'home.heaviest', wood: dense[0], value: `${num(lang, dense[0].density.typical!)} kg/m³` },
+  { key: 'home.lightest', wood: dense.at(-1)!, value: `${num(lang, dense.at(-1)!.density.typical!)} kg/m³` },
+];
+const listed = woods.filter((w) => w.legal.cites).length;
+const oneIn = Math.round(woods.length / listed);
+---
+<Page lang={lang} view="home">
+  <section class="intro wrap">
+    <div>
+      <h1>{t(lang, 'home.title')}</h1>
+      <p class="lead">{t(lang, 'home.lead', { n: sellers.length })}</p>
+    </div>
+    <Player lang={lang} id="guide" seconds={guideAudio()[lang]} script={getScript('guide', lang)} title={t(lang, 'home.start')} />
+  </section>
+
+  <nav class="book" aria-label={t(lang, 'home.book')}>
+    <ul>
+      {byColour.map((w) => (
+        <li data-tier={w.tier}>
+          <a href={href(lang, 'wood', w.id)}>
+            <span class="leaf" style={`background:${toneOf(w)}`}>{w.photos.grain && <img src={asset(`/photos/${w.id}/strip.webp`)} width="200" height="900" alt="" loading="lazy" decoding="async" />}</span>
+            <span class="tab"><span>{w.names[lang]}</span></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+
+  <section class="section wrap tiers">
+    {TIERS.map((tier) => {
+      const list = woods.filter((w) => w.tier === tier);
+      return (
+        <div class="tier-block paint" data-tier={tier}>
+          <p class="count">{list.length}</p>
+          <h2>{t(lang, `tiers.${tier}`)}</h2>
+          <p>{t(lang, `tiers.${tier}.text`)}</p>
+          <p class="names">{list.map((w, i) => <Fragment>{i > 0 && ', '}<a href={href(lang, 'wood', w.id)}>{w.names[lang]}</a></Fragment>)}.</p>
+        </div>
+      );
+    })}
+  </section>
+
+  <section class="stories">
+    <div class="wrap section">
+      <h2>{t(lang, 'home.stories')}</h2>
+      <div class="story-grid">
+        {stories.map(({ wood, text, photo }, i) => (
+          <a class="story" href={href(lang, 'wood', wood.id)} data-tier={wood.tier}>
+            {photo ? <img src={asset(photo.src)} srcset={photo.srcset} sizes={`(max-width: 38rem) 92vw, (max-width: 56rem) 46vw, ${i % 5 ? 23 : 47.5}rem`} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" decoding="async" /> : <span class="blank" style={`background:${wood.hex[0]}`} />}
+            <span class="story-text"><span class="tier">{wood.names[lang]}</span><span class="hook">{text.deck}</span></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap extremes">
+    <h2>{t(lang, 'home.extremes')}</h2>
+    <dl>
+      {extremes.map(({ key, wood, value }) => (
+        <div>
+          <dt>{t(lang, key)}</dt>
+          <dd><a href={href(lang, 'wood', wood.id)}>{wood.names[lang]}</a><span>{value}</span></dd>
+        </div>
+      ))}
+    </dl>
+    <a class="button quiet" href={href(lang, 'compare')}>{t(lang, 'compare.title')}</a>
+  </section>
+
+  <section class="where">
+    <div class="wrap section">
+      <div class="where-text">
+        <h2>{t(lang, 'home.map')}</h2>
+        <p class="lead">{t(lang, 'home.map.text', { n: sellers.length, c: countries })}</p>
+        <a class="button" href={href(lang, 'map')}>{t(lang, 'map.title')}</a>
+      </div>
+      <WorldMap lang={lang} sellers={sellers} decorative />
+    </div>
+  </section>
+
+  <section class="law">
+    <div class="wrap section">
+      <h2>{t(lang, 'home.law', { n: oneIn })}</h2>
+      <div><p class="lead">{t(lang, 'home.law.text')}</p><a class="button" href={href(lang, 'market')}>{t(lang, 'nav.market')}</a></div>
+    </div>
+  </section>
+</Page>
+
+<style>
+  .intro { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2rem 4rem; align-items: end; padding-block: clamp(2rem, 5vw, 4rem) clamp(1.75rem, 4vw, 3rem); }
+  .intro h1 { font-size: clamp(2.5rem, 5.4vw, 4.75rem); margin-bottom: 1.1rem; }
+
+  /* The veneer book: sixty leaves, each with its name on a paper tab. */
+  .book { background: var(--ink); overflow-x: auto; scrollbar-width: thin; scrollbar-color: #62726a var(--ink); }
+  .book ul { display: flex; list-style: none; height: clamp(24rem, 58vh, 36rem); min-width: 100%; }
+  .book li { flex: 1 1 0; min-width: 0; transition: flex-grow 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .book a { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100%; text-decoration: none; position: relative; }
+  .leaf { min-height: 0; border-right: 1px solid rgb(0 0 0 / 0.28); forced-color-adjust: none; }
+  .leaf img { width: 100%; height: 100%; object-fit: cover; }
+  .tab { min-height: 11.75rem; background: var(--sheet); box-shadow: inset -1px 0 0 var(--line); border-top: 0.55rem solid var(--tier); display: grid; justify-content: center; padding-top: 0.55rem; overflow: hidden; }
+  .tab span { writing-mode: vertical-rl; font-size: 0.75rem; line-height: 1; white-space: nowrap; }
+  @media (hover: hover) and (min-width: 62.01rem) {
+    .book li:hover, .book li:focus-within { flex-grow: 7; }
+    .book li:hover .tab span, .book li:focus-within .tab span { font: 800 1.0625rem/1 var(--serif); white-space: normal; max-height: 10.3rem; }
+  }
+  .book a:focus-visible { outline-offset: -4px; outline-color: #ffd48a; z-index: 1; }
+  .book a:focus-visible::after { content: ''; position: absolute; inset: 4px; border: 3px solid var(--ink); }
+  @media (max-width: 78rem), (hover: none) and (max-width: 90rem) { .book li { flex: 0 0 2.6rem; } .tab span { font-size: 0.8125rem; } }
+  @media (max-width: 34rem) { .book li { flex-basis: calc(100vw / 8.5); } }
+
+  .tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem; }
+  .tier-block { display: grid; align-content: start; gap: 0.7rem; }
+  .count { font: 800 clamp(3.5rem, 7vw, 6rem)/0.8 var(--sans); letter-spacing: -0.04em; }
+  .tier-block h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+  .names { font: 400 1rem/1.5 var(--serif); color: var(--ink-2); }
+
+  .stories { background: var(--sheet); }
+  .story-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2rem 1.5rem; margin-top: 2rem; }
+  .story { grid-column: span 4; text-decoration: none; display: grid; align-content: start; gap: 0.9rem; }
+  .story :is(img, .blank) { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .story-text { display: grid; gap: 0.5rem; }
+  .hook { font: 600 1.25rem/1.25 var(--serif); text-wrap: pretty; }
+  .story:hover .hook { text-decoration: underline; text-decoration-thickness: 1px; }
+  .story:nth-child(1) { grid-column: span 8; }
+  .story:nth-child(1) :is(img, .blank) { aspect-ratio: 16 / 9; }
+  .story:nth-child(1) .hook { font-size: clamp(1.5rem, 2.6vw, 2.125rem); font-weight: 800; line-height: 1.1; }
+  .story:nth-child(6) { grid-column: 1 / -1; grid-template-columns: subgrid; column-gap: 1.5rem; align-items: end; }
+  .story:nth-child(6) :is(img, .blank) { grid-column: span 8; aspect-ratio: 2 / 1; }
+  .story:nth-child(6) .story-text { grid-column: span 4; }
+  .story:nth-child(6) .hook { font-size: clamp(1.25rem, 1.8vw, 1.5rem); line-height: 1.25; }
+
+  .extremes dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; margin: 2rem 0; border-top: 2px solid var(--ink); padding-top: 1.25rem; }
+  .extremes dt { font-size: 0.9375rem; color: var(--ink-2); }
+  .extremes dd { display: grid; gap: 0.35rem; margin-top: 0.35rem; }
+  .extremes dd a { font: 800 1.625rem/1.05 var(--serif); }
+  .extremes dd span { font-size: 1.0625rem; }
+
+  .where { background: var(--sheet); }
+  .where .wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 3rem; align-items: center; }
+  .where-text { display: grid; gap: 1.1rem; justify-items: start; }
+  .law { background: var(--luxury); color: #fff; }
+  .law .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2rem 4rem; align-items: start; }
+  .law .lead { color: #fff; margin-bottom: 1.25rem; }
+  .law .button { background: #fff; color: var(--ink); }
+  .law :focus-visible { outline-color: #fff; }
+
+  @media (max-width: 56rem) {
+    .intro, .where .wrap, .law .wrap, .tiers { grid-template-columns: minmax(0, 1fr); }
+    .story, .story:nth-child(1), .story:nth-child(6) { grid-column: span 6; grid-template-columns: none; align-items: start; }
+    .story:nth-child(6) :is(img, .blank), .story:nth-child(6) .story-text { grid-column: auto; }
+    .story:nth-child(6) :is(img, .blank) { aspect-ratio: 4 / 3; }
+    .extremes dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 38rem) {
+    .story-grid { grid-template-columns: minmax(0, 1fr); }
+    .story, .story:nth-child(1), .story:nth-child(6) { grid-column: 1 / -1; }
+  }
+</style>

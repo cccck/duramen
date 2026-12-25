@@ -1,0 +1,15 @@
+# Python 3.11
+torch==2.16.0
+torchaudio==2.11.1
+transformers @ git+https://github.com/huggingface/transformers@c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70
+zyphra-textnorm==0.4.3
+huggingface_hub==2.8.0
+safetensors==0.8.0
+numpy==2.4.6
+soundfile==0.14.0
+librosa==0.11.0
+pyloudnorm==0.2.0
+jiwer==4.0.0
+num2words==0.5.14
+faster-whisper==1.2.1
+mlx-whisper==0.4.3; sys_platform == "darwin" and platform_machine == "arm64"

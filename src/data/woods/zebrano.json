@@ -1,0 +1,101 @@
+{
+ "id": "zebrano",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Zingana",
+  "Allen élé"
+ ],
+ "countries": [
+  "GA",
+  "CM",
+  "CG",
+  "GQ"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 690,
+  "max": 880,
+  "typical": 805
+ },
+ "janka": 8160,
+ "durability": 3,
+ "stability": 2,
+ "workability": 2,
+ "shrinkage": {
+  "radial": 7.6,
+  "tangential": 10.8
+ },
+ "uses": [
+  "veneer",
+  "furniture",
+  "interior-panelling",
+  "vehicles",
+  "inlay",
+  "turning",
+  "musical-instruments",
+  "tool-handles",
+  "small-objects",
+  "sports"
+ ],
+ "hex": [
+  "#c19a62",
+  "#4a3323",
+  "#d6b683"
+ ],
+ "related": [
+  "wenge",
+  "bubinga",
+  "macassar-ebony",
+  "ziricote"
+ ],
+ "price": {
+  "band": 3,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   8.3,
+   30
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "VU",
+  "iucnYear": 1998,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database",
+   "url": "https://www.wood-database.com/zebrawood/"
+  },
+  {
+   "title": "CIRAD Tropix 2026 technical sheet",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Africa/ZEBRANO%202026_EN.PDF"
+  },
+  {
+   "title": "PROTA (Plant Resources of Tropical Africa): Microberlinia brazzavillensis",
+   "url": "https://plantuse.plantnet.org/en/Microberlinia_brazzavillensis_(PROTA)"
+  },
+  {
+   "title": "Vila Tugendhat, the building",
+   "url": "https://www.vilatugendhat.cz/en/about-the-house/dum/"
+  },
+  {
+   "title": "Fijnhout Drenthe: price list, 10 April 2026 (Dutch)",
+   "url": "https://fijnhoutdrenthe.nl/wp-content/uploads/2026/04/Prijslijst-10-april-2026-NL.pdf"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Timberline: timber catalogue, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  }
+ ]
+}

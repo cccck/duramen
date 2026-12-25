@@ -1,0 +1,97 @@
+{
+ "id": "indian-rosewood",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "East Indian rosewood",
+  "Bombay blackwood",
+  "Java palisander",
+  "beete",
+  "sitsal",
+  "palissandre des Indes",
+  "Ostindischer Palisander"
+ ],
+ "countries": [
+  "IN",
+  "LK",
+  "ID"
+ ],
+ "plantations": [
+  "ID",
+  "IN"
+ ],
+ "density": {
+  "min": 770,
+  "max": 860,
+  "typical": 855
+ },
+ "janka": 10440,
+ "durability": 1,
+ "stability": 4,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 2.6,
+  "tangential": 5.9
+ },
+ "uses": [
+  "musical-instruments",
+  "furniture",
+  "veneer",
+  "inlay",
+  "turning",
+  "carving",
+  "interior-panelling",
+  "flooring"
+ ],
+ "hex": [
+  "#553040",
+  "#2f1d25",
+  "#7a4b45"
+ ],
+ "related": [
+  "brazilian-rosewood",
+  "siamese-rosewood",
+  "cocobolo",
+  "teak"
+ ],
+ "price": {
+  "band": 4,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   35,
+   60
+  ],
+  "usdKg": [
+   1.9,
+   2.0
+  ]
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "VU",
+  "iucnYear": 2020,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: East Indian rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "Richter & Dallwitz, Commercial timbers: Dalbergia latifolia",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/papdalat.htm"
+  },
+  {
+   "title": "Wikipedia: Dalbergia latifolia",
+   "url": "https://en.wikipedia.org/wiki/Dalbergia_latifolia"
+  },
+  {
+   "title": "European Journal of Forest Research: Indonesian rosewood seizures",
+   "url": "https://link.springer.com/article/10.1007/s10342-024-01674-0"
+  },
+  {
+   "title": "US Department of Justice: Gibson settlement",
+   "url": "https://www.justice.gov/archives/opa/pr/gibson-guitar-corp-agrees-resolve-investigation-lacey-act-violations"
+  }
+ ]
+}

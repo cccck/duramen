@@ -1,0 +1,36 @@
+---
+/** Job by job: what decides the choice, which woods fit and which are asked for but do not. */
+import { t, type Lang } from '../lib/i18n.ts';
+import { href } from '../lib/routes.ts';
+import { getUses, getWood } from '../lib/data.ts';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const name = (id: string) => getWood(id).names[lang];
+---
+<div class="uses">
+  {getUses().map((u) => (
+    <section>
+      <div>
+        <h3>{u.name[lang]}</h3>
+        <p>{u.decides[lang]}</p>
+      </div>
+      <dl>
+        <div><dt>{t(lang, 'sell.fits')}</dt><dd>{u.fits.map((id, i) => <Fragment>{i > 0 && ', '}<a href={href(lang, 'wood', id)}>{name(id)}</a></Fragment>)}</dd></div>
+        {u.avoid.length > 0 && <div><dt>{t(lang, 'sell.avoid')}</dt><dd><ul>{u.avoid.map((a) => <li><a href={href(lang, 'wood', a.id)}>{name(a.id)}</a>: {a.why[lang]}</li>)}</ul></dd></div>}
+      </dl>
+    </section>
+  ))}
+</div>
+<style>
+  .uses { font: 400 0.9375rem/1.5 var(--sans); border-bottom: 1px solid var(--line); }
+  section { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 0.75rem 2rem; padding: 1.1rem 0 1.2rem; border-top: 1px solid var(--line); }
+  section:first-child { border-top: 2px solid var(--ink); }
+  h3 { font: 700 1.0625rem/1.25 var(--sans); letter-spacing: 0; }
+  section p { margin-top: 0.25rem; color: var(--ink-2); }
+  dl { display: grid; gap: 0.6rem; align-content: start; }
+  dl > div { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0.75rem; }
+  dt { font-weight: 700; }
+  ul { list-style: none; display: grid; gap: 0.3rem; }
+  @media (max-width: 44rem) { section, dl > div { grid-template-columns: minmax(0, 1fr); } dl > div { gap: 0; } }
+</style>

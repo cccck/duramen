@@ -1,0 +1,69 @@
+{
+ "key": "15ec3501784da2bb",
+ "seconds": 132.4,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.053,
+   "seed": 37,
+   "pace": 14.1,
+   "gap": 0.66,
+   "text": "V Kalifornii sedmdesátých let jezdily dodávky, které měly uvnitř lepší dřevo než leckterá jídelna. Firmy, které je zařizovaly, prý spotřebovaly víc palisandru Rio než výrobci kytar. Když se vás zákazník zeptá, kam se všechen poděl, klidně mu řekněte, že část naposledy viděli na dálnici.",
+   "heard": "V Kalifornii 70. let jezdili dodávky, které měly uvnitř lepší dřevo než lecterá jídelna. Firmy, které je zařizovaly, prý spotřebovaly víc palisandru Rio než výrobci kytar. Když se vás zákazník zeptá, kam se všechen poděl, klidně mu řekněte, že část naposledy viděli na dálnici."
+  },
+  {
+   "part": 1,
+   "score": 0.01,
+   "seed": 11,
+   "pace": 13.9,
+   "gap": 0.86,
+   "text": "Kytaristé to vyprávějí jinak. Podle nich vyhořel firmě Martin sklad i se vším, co v něm bylo. Historka je to krásná a popel zatím nikdo nenašel. Změnil se předpis. V roce devatenáct set šedesát sedm si Brazílie začala nechávat kulatinu doma a za dva roky bylo po širokých kusech, ze kterých Martin žil.",
+   "heard": "Kytaristé to vyprávějí jinak, podle nich vyhořel firmi Martin sklad i se vším, co v něm bylo. Historka je to krásná a popel zatím nikdo nenašel. Změnil se předpis. V roce 1967 si Brazílie začala nechávat kulatinu doma a za dva roky bylo po širokých kusech, ze kterých Martin žil."
+  },
+  {
+   "part": 2,
+   "score": 0.058,
+   "seed": 11,
+   "pace": 13.9,
+   "gap": 0.92,
+   "text": "Nás ale živí papíry. Od roku devatenáct set devadesát dva je tohle dřevo na nejpřísnějším seznamu CITES a úlevy, které znáte od jiných palisandrů, hotová kytara, deset kilo, tu prostě nejsou. V Evropě chce každý kus vlastní osvědčení dřív, než ho vůbec dáte do výlohy. První jakost je tedy ta, která leží v deskách s papíry.",
+   "heard": "Násaleživý papíry. Od roku 1992 je tohle dřevo na nejpřísnějším seznamu Saitís a Ulevy, které znáte od jiných palisandrů, hotová kytara 10 kilo, tu prostě nejsou. V Evropě chce každý kus vlastní osvědčení dřív, než ho vůbec dáte do výlohy. První jakost je tedy ta, která leží v deskách z papíry."
+  },
+  {
+   "part": 3,
+   "score": 0.024,
+   "seed": 11,
+   "pace": 14.7,
+   "gap": 0.6,
+   "text": "V prosinci dva tisíce dvacet šest měl jeden americký dodavatel sadu s pořádnými doklady za dvanáct set padesát dolarů a vedle ní indickou za sto třicet. Pro Ameriku jsou takové papíry v pořádku. Do Evropy se ale stará zásoba odtamtud na prodej dovézt nesmí.",
+   "heard": "V prosinci 2026 měl jeden americký dodavatel sadu s pořádnými doklady za 1250 dolarů a vedlení indickou za 130. Pro Ameriku jsou takové papíry v pořádku. Do Evropy se ale stará zásoba od tamtut na prodej dovést nesmí."
+  },
+  {
+   "part": 4,
+   "score": 0.018,
+   "seed": 11,
+   "pace": 14.0,
+   "gap": 0.7,
+   "text": "Řekněme, že vám někdo zavolá: po dědovi zůstala za truhlárnou hromada. U nás, na Slovensku a ve východním Německu prý takové hromady ještě jsou, některé i stoleté. Chtějte faktury dřív než fotografie. A pak se ptejte na trhliny, protože se snadno štípe, a kdo prodává oba palisandry, řekne vám, že s indickými sadami je mnohem míň starostí.",
+   "heard": "Řekněme, že vám někdo zavolá, po dědovi zůstala zatruhlárnou hromada. U nás, na Slovensku a ve východním Německu prítakové hromady ještě jsou, některé i stoleté. Chtějte faktury dřív než fotografie. A pak se ptejte na trhliny, protože se snadno štípe a kdo prodává oba palisandry, řekne vám, že s indickými sadami je mnohem mín starostí."
+  },
+  {
+   "part": 5,
+   "score": 0.033,
+   "seed": 11,
+   "pace": 12.9,
+   "gap": 0.76,
+   "text": "Jestli je to ono? Začněte nosem. Škrábněte v koutě, kam nikdo nekouká, a máte tu růže, i když příborník stojí v jednom pokoji půl života. Zbytek ať rozhodne laboratoř, stačí jí pár hoblinek.",
+   "heard": "Jestli je to ono. Začněte nosem. Škrábněte v koutě, kam nikdo nekouká, a máte tu růže. Jakdyž příborník stojí v jednom pokoji půl života. Zbytek, ať rozhodne laboratoř, stačí jí pár hoblinek."
+  },
+  {
+   "part": 6,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 12.9,
+   "gap": 0.38,
+   "text": "A když prodávající slíbí, že osvědčení pošle dodatečně, slibte mu totéž o penězích.",
+   "heard": "A když prodávající slíbí, že osvědčení pošle dodatečně, slibte mu totéž o penězích."
+  }
+ ]
+}

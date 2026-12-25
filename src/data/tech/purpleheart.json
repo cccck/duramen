@@ -1,0 +1,371 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.76,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 151.7,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 20.26,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 83.7,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 15.3,
+   "s": [
+    4
+   ]
+  },
+  "janka_n": {
+   "v": 11190,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.4,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 10.6,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.23,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.35,
+   "s": [
+    3
+   ]
+  },
+  "fsp_pct": {
+   "v": 23,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   2,
+   3
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 1,
+  "useClass": 3,
+  "s": [
+   2,
+   3,
+   8,
+   10,
+   11,
+   33
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D55",
+   "grade": "NF B 52-001-1 HS ST I",
+   "s": [
+    51
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "end-splits",
+   "warp",
+   "case-hardening"
+  ],
+  "schedule": "US T6-D2 (25–38 mm), T3-D1 (50 mm) · CIRAD 6 (53 °C / 85 % → 65 °C / 28 %) · UK E",
+  "s": [
+   2,
+   3,
+   4,
+   5,
+   7,
+   18,
+   31,
+   32,
+   33,
+   43
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": "moderate",
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   12,
+   13,
+   14,
+   16,
+   17,
+   33,
+   34,
+   35
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   48,
+   49,
+   50
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Purpleheart",
+   "url": "https://www.wood-database.com/purpleheart/"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ITTO, ATIBT, 2017), pages 741-743: Amarante",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "GD Holz (German timber trade federation): species sheet 178, Amarant / Pau roxo (September 2022)",
+   "url": "https://www.gdholz.net/services/files/holzarten-merkblaetter/178_Amarant.pdf"
+  },
+  {
+   "title": "USDA Forest Products Laboratory: Wood Handbook (2010)",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "ITTO lesser used species: Peltogyne paniculata",
+   "url": "https://www.tropicaltimber.info/specie/amarante-peltogyne-paniculata/"
+  },
+  {
+   "title": "ITTO lesser used species: Peltogyne porphyrocardia",
+   "url": "https://www.tropicaltimber.info/specie/amarante-peltogyne-porphyrocardia/"
+  },
+  {
+   "title": "IPT São Paulo: Pau-roxo (Peltogyne confertiflora)",
+   "url": "https://madeiras.ipt.br/pau-roxo/"
+  },
+  {
+   "title": "Boogaerdt Hout: purperhart data sheet, text of the Houtvademecum 2026 (October 2026)",
+   "url": "https://www.boogaerdthout.nl/wp-content/uploads/2026/10/Purperhart.pdf"
+  },
+  {
+   "title": "Hupkes Wijma: Purpleheart",
+   "url": "https://hupkeswijma.com/en/timber-species/purpleheart"
+  },
+  {
+   "title": "CTBG French Guiana: Guyan'Info Bois 11 (June 2005), fire tests on five Guianese woods",
+   "url": "https://ctbg.cirad.fr/content/download/961/5335/file/GIB%2011.pdf"
+  },
+  {
+   "title": "Boogaerdt Hout: Forestlines wood and aluminium cladding, reaction to fire",
+   "url": "https://www.boogaerdthout.nl/houttoepassing/forestlines-gevelbekleding/"
+  },
+  {
+   "title": "NWFA technical publication A200: Wood species used in wood flooring (2023)",
+   "url": "https://cdn.shopify.com/s/files/1/2953/2504/files/Wood_Species_6e91d10f-841c-4d6e-ac76-66a6dddc1816.pdf"
+  },
+  {
+   "title": "Hardwood Floors Magazine: Species specs, purpleheart (30 April 2021)",
+   "url": "https://hardwoodfloorsmag.com/2021/04/30/species-specs-purpleheart/"
+  },
+  {
+   "title": "WoodWeb knowledge base: steam-bending kiln-dried purpleheart",
+   "url": "https://woodweb.com/knowledge_base/SteamBending_KilnDried_Purpleheart.html"
+  },
+  {
+   "title": "Brazilian Wood Depot: 12-week outdoor exposure test of six decking woods",
+   "url": "https://www.bwdepot.com/how-ipe-decking-weathers-over-time/"
+  },
+  {
+   "title": "Brazilian Wood Depot: Purpleheart decking",
+   "url": "https://www.bwdepot.com/hardwood-decking/purpleheart-decking/"
+  },
+  {
+   "title": "The Wood Database: Preventing color changes in exotic woods",
+   "url": "https://www.wood-database.com/wood-articles/preventing-color-changes-in-exotic-woods/"
+  },
+  {
+   "title": "USDA FPL-GTR-57: Dry kiln schedules for commercial woods",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "Fijnhout Drenthe (Dutch dealer): price list of 10 April 2026",
+   "url": "https://fijnhoutdrenthe.nl/wp-content/uploads/2026/04/Prijslijst-10-april-2026-NL.pdf"
+  },
+  {
+   "title": "Hearne Hardwoods (USA): price list, opened December 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "The Woodyard (USA): current price list, opened December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Timberline (UK): catalogue 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "AdvantageLumber (USA): prefinished flooring prices, opened 24 December 2026",
+   "url": "https://www.advantagelumber.com/flooring.htm"
+  },
+  {
+   "title": "Guyana Forestry Commission: Forest Sector Information Report 2022",
+   "url": "https://forestry.gov.gy/wp-content/uploads/2024/10/Forest-Sector-Information-Report-2022.pdf"
+  },
+  {
+   "title": "Guyana Forestry Commission: National Log Export Policy, third phase (2020-2025)",
+   "url": "https://forestry.gov.gy/wp-content/uploads/2020/11/Revised-National-Log-Export-Policy-3rd-Phase-2020-2025.pdf"
+  },
+  {
+   "title": "Guyana Forestry Commission: EU timber licensing by mid-2027 (9 December 2026)",
+   "url": "https://forestry.gov.gy/2026/12/09/guyana-eyes-beginning-eu-timber-licensing-by-mid-2027/"
+  },
+  {
+   "title": "DBSuriname: log exports remain large (19 October 2026)",
+   "url": "https://www.dbsuriname.com/2026/10/19/export-rondhout-blijft-aanzienlijk-ondanks-beleidsdoelstellingen-om-lokale-verwerking-te-ontwikkelen/"
+  },
+  {
+   "title": "IUCN Red List category of Peltogyne lecointei (GBIF)",
+   "url": "https://api.gbif.org/v1/species/2952727/iucnRedListCategory"
+  },
+  {
+   "title": "Brazilian environment ministry: new national list of threatened plants (29 October 2026)",
+   "url": "https://www.gov.br/mma/pt-br/noticias/mma-atualiza-lista-nacional-de-plantas-ameacadas-de-extincao"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, annexes to the wildlife trade rules (Peltogyne is not named)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Hooijer: Purpleheart parquet, technical sheet",
+   "url": "https://hooijer.com/wp-content/uploads/2024/05/Traditioneel-purperhart.pdf"
+  },
+  {
+   "title": "SIST EN 13226:2025, solid parquet elements (published summary)",
+   "url": "https://standards.iteh.ai/catalog/standards/sist/e81be43b-4efc-4cb4-8f33-78af7d8be0a4/sist-en-13226-2025"
+  },
+  {
+   "title": "Whitmore's Timber (UK): Purpleheart",
+   "url": "https://whitmores.co.uk/timber/purpleheart/"
+  },
+  {
+   "title": "Rare Woods USA: Purpleheart",
+   "url": "https://www.rarewoodsusa.com/species/purpleheart/"
+  },
+  {
+   "title": "Rockler (USA): exotic veneer packs of 3 square feet",
+   "url": "https://www.rockler.com/exotic-3-square-foot-veneer-packs"
+  },
+  {
+   "title": "World Customs Organization and ATIBT: notes to chapter 44 of the Harmonized System",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "DG Floors: apitong trailer decking guide",
+   "url": "https://dgfloors.com/apitong-trailer-decking/"
+  },
+  {
+   "title": "NHLA: Rules for the measurement and inspection of hardwood lumber (2019), tropical hardwoods",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "Éditions Quae: extract of a guide to the woods of French Guiana (2009), harvest by species",
+   "url": "https://www.quae.com/extract/2460"
+  },
+  {
+   "title": "Commission Implementing Regulation (EU) 2025/1093: country risk list of the deforestation regulation",
+   "url": "https://www.boe.es/doue/2025/1093/L00001-00003.pdf"
+  },
+  {
+   "title": "The Wood Database: Jatoba",
+   "url": "https://www.wood-database.com/jatoba/"
+  },
+  {
+   "title": "The Wood Database: Hard maple",
+   "url": "https://www.wood-database.com/hard-maple/"
+  },
+  {
+   "title": "ATIBT pamphlet 4: Wood moisture content and drying levels (2023)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/Contrats-et-usages-Bois-tropicaux/PAMPHLET-4-WOOD-MOISTURE-CONTENT-AND-DRYING-LEVELS.pdf"
+  },
+  {
+   "title": "Fijnhout Amsterdam: Purperhart for furniture, floors and guitars",
+   "url": "https://www.fijnhout.nl/houtsoort/purperhart/"
+  },
+  {
+   "title": "Cámara Forestal de Bolivia: chronology of the wood case in Arica (25 October 2026)",
+   "url": "https://cfb.org.bo/noticias/cronologia-del-caso-maderas"
+  },
+  {
+   "title": "Cámara Forestal de Bolivia: ATIBT asks for confirmatory analyses, with ATIBT's statement on ipe, cumaru and purpleheart",
+   "url": "https://cfb.org.bo/noticias/atibt-solicita-analisis-cientificos-confirmatorios"
+  },
+  {
+   "title": "Cámara Forestal de Bolivia: wood exports to close 2026 at the lowest level in decades (14 October 2026)",
+   "url": "https://cfb.org.bo/noticias/exportaciones-de-madera-boliviana-cerrarian-2026-en-su-nivel-mas-bajo-en-decadas"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  },
+  {
+   "title": "CEN TC124 WG2 TG1: Approved Grading Report, visual grading (6 May 2024), supplement to EN 1912",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2024/05/AGR-VISUAL-2024-05-06.pdf"
+  }
+ ]
+}

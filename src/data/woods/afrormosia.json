@@ -1,0 +1,114 @@
+{
+ "id": "afrormosia",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Afrormosie",
+  "Assamela",
+  "Assaméla",
+  "Kokrodua",
+  "Obang",
+  "Bohala",
+  "Oleo pardo",
+  "African teak",
+  "Teca africana"
+ ],
+ "countries": [
+  "CD",
+  "CM",
+  "CG",
+  "CI",
+  "GH",
+  "NG",
+  "CF"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 620,
+  "max": 800,
+  "typical": 725
+ },
+ "janka": 6980,
+ "durability": 1,
+ "stability": 5,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 3.2,
+  "tangential": 6.2
+ },
+ "uses": [
+  "boatbuilding",
+  "flooring",
+  "joinery",
+  "decking",
+  "furniture",
+  "veneer",
+  "interior-panelling",
+  "cladding",
+  "doors-windows",
+  "turning"
+ ],
+ "hex": [
+  "#8c6239",
+  "#6b4527",
+  "#a67c4a"
+ ],
+ "related": [
+  "teak",
+  "iroko",
+  "wenge",
+  "bubinga"
+ ],
+ "price": {
+  "band": 3,
+  "tradeEurM3": [
+   860,
+   1400
+  ],
+  "retailUsdBf": [
+   10.8,
+   20
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "EN",
+  "iucnYear": 2020,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database",
+   "url": "https://www.wood-database.com/afrormosia/"
+  },
+  {
+   "title": "CIRAD Tropix 2026 technical sheet",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Africa/AFRORMOSIA%202026_EN.PDF"
+  },
+  {
+   "title": "PROTA (Plant Resources of Tropical Africa): Pericopsis elata",
+   "url": "https://plantuse.plantnet.org/en/Pericopsis_elata_(PROTA)"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 February 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_February_2026.pdf"
+  },
+  {
+   "title": "Greenpeace briefing on importing timber from DRC, 2014",
+   "url": "https://www.greenpeace.org/static/planet4-netherlands-stateless/2018/06/Importing-timber-from-DRC-2014.pdf"
+  },
+  {
+   "title": "Wood Store: price list of exotic timber, valid from 1 November 2024 (Czech)",
+   "url": "https://www.palubky-rezivo.eu/exoticke-rezivo/"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Rare Woods USA: Afrormosia, prices",
+   "url": "https://www.rarewoodsusa.com/species/afrormosia/"
+  }
+ ]
+}

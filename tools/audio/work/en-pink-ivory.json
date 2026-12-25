@@ -1,0 +1,60 @@
+{
+ "key": "1abd3d32f70d8203",
+ "seconds": 122.5,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.1,
+   "gap": 0.5,
+   "text": "People will tell you pink ivory is rarer than diamonds. Smile and ask how wide the boards are. The tree’s common enough in places, it just never gets big. No elephant comes into it. The wood is pink, sometimes as pink as bubble gum, all the way through.",
+   "heard": "People will tell you pink ivory is rarer than diamonds. Smile and ask how wide the boards are. The tree's common enough in places, it just never gets big. No elephant comes into it. The wood is pink, sometimes as pink as bubblegum, all the way through."
+  },
+  {
+   "part": 1,
+   "score": 0.008,
+   "seed": 11,
+   "pace": 15.6,
+   "gap": 0.66,
+   "text": "If you sell it, start with the awkward bit. The pink goes. It doesn’t go tomorrow, and nobody can tell you when, but light turns every piece brown in the end. The customer who hears that from you beforehand will shrug and buy it anyway. The one who finds out by himself will ring you. So take the photograph by the window, write the date on it, and put on the invoice that the colour changes.",
+   "heard": "If you sell it, start with the awkward bit, the pink goes, it doesn't go tomorrow, and nobody can tell you when, but light turns every piece brown in the end. The customer who hears that from you beforehand will shrug and buy it anyway. The one who finds out by himself will ring you, so take the photograph by the window, write the date on it, and put on the invoice that the color changes."
+  },
+  {
+   "part": 2,
+   "score": 0.022,
+   "seed": 11,
+   "pace": 15.7,
+   "gap": 0.6,
+   "text": "Then the money, because it’s a funny sort of wood. A decent board costs about a hundred and ten dollars a board foot in the States. Cut that same wood into clean little squares and the going rate is three hundred. Five hundred with a bit of figure. All the difference is in what ended up on the floor. If you’re thinking of sawing your own, you need more than a third of the board to come out perfect, and that’s before you’ve paid the man at the saw.",
+   "heard": "then the money because it's a funny sort of wood. A decent board costs about $110 a board foot in the States. Cut that same wood into clean little squares, and the going rate is $300. $500 with a bit of figure, all the difference is in what ended up on the floor. If you're thinking of sawing your own, you need more than a third of the board to come out perfect, and that's before you've paid the man at the saw."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.9,
+   "gap": 0.58,
+   "text": "If somebody offers you some surprisingly cheap, it’s probably maple with a coat of dye. Pick it up. The real thing weighs about the same as water, and maple feels like a biscuit next to it. If you’re still not sure, sand a corner.",
+   "heard": "If somebody offers you some surprisingly cheap, it's probably maple with a coat of dye. Pick it up. The real thing weighs about the same as water, and maple feels like a biscuit next to it. If you're still not sure, sand a corner."
+  },
+  {
+   "part": 4,
+   "score": 0.014,
+   "seed": 11,
+   "pace": 15.3,
+   "gap": 0.66,
+   "text": "The law can spoil your week, though. In South Africa it’s a protected tree. Cutting it, carrying it, selling it, sending it abroad, all of that takes a licence, and people can go to prison without one. So ask for the number before you pay.",
+   "heard": "The law can spoil your week though. In South Africa it's a protected tree. Cutting it, carrying it, selling it, sending it abroad, all of that takes a license, and people can go to prison without one. So ask for the number before you pay."
+  },
+  {
+   "part": 5,
+   "score": 0.061,
+   "seed": 11,
+   "pace": 14.8,
+   "gap": 0.62,
+   "text": "And who would want an old piece? In the summer of twenty twenty-four a pot made of it came up for auction, thirty-six years old. The house expected two thousand dollars at most and got just over five. Whatever was left of the pink, somebody wanted it.",
+   "heard": "And who would want an old piece? In the summer of 2024, a pot made of it came up for auction, 36 years old. The house expected $2,000 at most and got just over five. Whatever was left of the pink, somebody wanted it."
+  }
+ ]
+}

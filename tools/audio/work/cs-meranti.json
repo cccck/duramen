@@ -1,0 +1,60 @@
+{
+ "key": "a8f1bf50efbc7105",
+ "seconds": 111.3,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.141,
+   "seed": 11,
+   "pace": 13.7,
+   "gap": 0.92,
+   "text": "V Americe se v meranti jezdí na dovolenou. Podlahu, stěny i strop obytného vozu tam dělají z tenké překližky, říkají jí lauan, a přes ni nalepí něco hezčího. Vozí ji z Indonésie. Jenže úřady na ni teď naložily clo navíc, u továren bez vlastní sazby skoro devětapadesát procent, a tak Američané nakupují v Malajsii. Jestli berete desky odtamtud, nedivte se, když se bude čekat.",
+   "heard": "V Americe se v Meranti jezdí na dovolenou, podlahu, stěny i strop obytného vozu tam dělají stenké překlišky, říkají ji lawan, a přes ni nalepí něco hezčího. Vozí ji z Indonésie. Jenže úřady na ni teď naložili klo navíc, u továren bez vlastní sazby skoro 59%, a tak američané nakupují v Malajsi. Jestli berete desky od tamtut, nedivte se, když se bude čekat."
+  },
+  {
+   "part": 1,
+   "score": 0.069,
+   "seed": 59,
+   "pace": 13.4,
+   "gap": 0.64,
+   "text": "Vy ale nejspíš řešíte okna. Tak si do auta hoďte osobní váhu. Položte na ni třímetrový hranol, padesát dva na sto padesát pět. Když ukáže třináct kilo a něco, můžete ho nabídnout do Belgie. Jedenáct stačí Němcům i Holanďanům. A s devíti kily ho Němci do okna vůbec nepustí.",
+   "heard": "Vy ale nejspíš řešíte okna. Tak si do auta hoďte osobní váhu. Položte na ně 3 metrový hranol. 52 na 155. Když ukáže 13 kilo a něco, můžete ho nabídnout do Belgie. 11 stačí Němcům i Holandianům. A z 9 kili ho Němci do okna vůbec nepustí."
+  },
+  {
+   "part": 2,
+   "score": 0.038,
+   "seed": 11,
+   "pace": 14.0,
+   "gap": 0.52,
+   "text": "Od pohledu to totiž nepoznáte. Tmavého těžkého meranti chtěla Evropa tolik, že ho začalo být málo, a pod stejným jménem dnes jezdí dřevo bledší a lehčí.",
+   "heard": "Od pohledu to totiž nepoznáte. Tmavého těžkého meranti chtěla Evropa tolik, že ho začalo být málo a pod stejným jménem dnes jezdí dřevo blečí a lehčí."
+  },
+  {
+   "part": 3,
+   "score": 0.038,
+   "seed": 11,
+   "pace": 13.8,
+   "gap": 0.56,
+   "text": "Zákazník vám možná řekne, že meranti hnije. Tak mu povězte o Austrálii. Obešli tam sto osmdesát sedm oken a shnilých bylo devět. Dole, ve spojích, a na většině z nich se patnáct let nikdo neobtěžoval s barvou. Pak se ho zeptejte, kdy natíral ta svoje.",
+   "heard": "Zákazník vám možná řekne, že Meranti hněje. Tak mu povězte o Austrálii. Obešli tam 187 oken a šnilých bylo 9. Dole, ve spojích. A na většině z nich se 15 let nikdo neobtěžoval s barvou. Pak se ho zeptejte, kdy natíral ta svoje."
+  },
+  {
+   "part": 4,
+   "score": 0.01,
+   "seed": 11,
+   "pace": 13.6,
+   "gap": 0.88,
+   "text": "A kdyby chtěl raději mahagon, máte po ruce historku. Američané tohle dřevo prodávali jako filipínský mahagon. Obchodníci s tím pravým si v roce devatenáct set dvacet pět stěžovali a úřadům trvalo asi třicet let, než se rozhodly. Mahagon se říkat smí, ale slovo filipínský se nesmí nikdy vynechat.",
+   "heard": "A kdyby chtěl raději Mahagon, máte po ruce historku. Američané tohle dřevo prodávali jako filipínský Mahagon. Obchodníci s tím pravým si v roce 1925 stěžovali a úřadům trvalo asi 30 let, než se rozhodli. Mahagon se říkat smí, ale slovo filipínský se nesmí nikdy vynechat."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 12.9,
+   "gap": 0.84,
+   "text": "Zajímá vás, jak si stojí cena? Podívejte se ke Světové bance. Ze dřeva tam mají pět položek. Tři z nich jsou meranti.",
+   "heard": "Zajímá vás, jak si stojí cena? Podívejte se ke světové bance. Ze dřeva tam mají pět položek. Tři z nich jsou meranti."
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.45,
+   "s": [
+    1,
+    2
+   ]
+  },
+  "mor_mpa": {
+   "v": 85.5,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 13.4,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 49.8,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 7.8,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 3160,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 20,
+   "s": [
+    3
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.6,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.4,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.15,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.27,
+   "s": [
+    3
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   3,
+   4
+  ],
+  "termites": "S",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 3,
+  "useClass": 3,
+  "s": [
+   4,
+   5,
+   6,
+   23,
+   24
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "C30",
+   "grade": "NF B 52-001 ST-I",
+   "s": [
+    6
+   ]
+  },
+  {
+   "class": "C24",
+   "grade": "NF B 52-001 ST-II",
+   "s": [
+    6
+   ]
+  },
+  {
+   "class": "C18",
+   "grade": "NF B 52-001 ST-III",
+   "s": [
+    6
+   ]
+  },
+  {
+   "class": "C35",
+   "grade": "DIN 4074-1 S13",
+   "s": [
+    29,
+    30
+   ]
+  },
+  {
+   "class": "C24",
+   "grade": "DIN 4074-1 S10",
+   "s": [
+    3,
+    7
+   ]
+  },
+  {
+   "class": "C18",
+   "grade": "DIN 4074-1 S7",
+   "s": [
+    8
+   ]
+  },
+  {
+   "class": "C24",
+   "grade": "UNI 11035-1",
+   "s": [
+    8
+   ]
+  },
+  {
+   "class": "C22",
+   "grade": "NEN 5468 A/B",
+   "s": [
+    9
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "resin",
+   "checks"
+  ],
+  "schedule": "US T11-A4 (4/4), T10-A3 (8/4), T5-A1 (10/4–12/4)",
+  "s": [
+   1,
+   6,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   2,
+   6,
+   9,
+   10,
+   11,
+   13,
+   14
+  ]
+ },
+ "hs": {
+  "logs": "4403.25 (≥ 15 cm) / 4403.26",
+  "sawn": "4407.19",
+  "veneer": "4408.10",
+  "note": {
+   "es": "Para la aduana no es pino, pícea ni abeto, y tampoco entra en S-P-F (4407.13) ni en Hem-fir (4407.14).",
+   "en": "For customs it is not pine, spruce or fir, nor part of S-P-F (4407.13) or Hem-fir (4407.14).",
+   "cs": "Pro celnici to není borovice, smrk ani jedle a nepatří ani do S-P-F (4407.13) nebo Hem-fir (4407.14)."
+  },
+  "s": [
+   26,
+   27,
+   28
+  ],
+  "euDuty": [
+   0,
+   0,
+   0
+  ]
+ },
+ "sources": [
+  {
+   "title": "Virginia Tech Dendrology: Pseudotsuga menziesii, wood technology sheet (figures from the USDA Wood Handbook and FPL-GTR-57)",
+   "url": "https://dendro.cnre.vt.edu/DENDROLOGY/woodtech/pseudotsuga_menziesii.pdf"
+  },
+  {
+   "title": "The Wood Database: Douglas-Fir",
+   "url": "https://www.wood-database.com/douglas-fir/"
+  },
+  {
+   "title": "D. Grosser, Das Holz der Kiefer (LWF Wissen 57), comparison tables after DIN 68364, DIN 68100 and DIN 4074-1",
+   "url": "https://lwf.bayern.de/mam/cms04/waldschutz/dateien/lwf-wissen_57-12.pdf"
+  },
+  {
+   "title": "Codifab / FCBA: Comprendre et maîtriser la durabilité du bois dans la construction (extracts of EN 350:2016 and FD P20-651)",
+   "url": "https://www.codifab.fr/uploads/media/61af7e6b41d04/comprendre-et-maitriser-la-durabilite-du-bois-dans-la-construction-web-v2.pdf",
+   "lang": "fr"
+  },
+  {
+   "title": "Buildwise: timbers most suitable for exterior joinery (2025), classes after NBN EN 350",
+   "url": "https://buildwise.be/media/y3ypmb02/tableau-nl.pdf"
+  },
+  {
+   "title": "France Douglas: Référentiel produits, Le Douglas",
+   "url": "https://wp-strapi-uploads.s3.eu-west-3.amazonaws.com/referentiel_68pages_couv_2_pages_d7aaa85fff.pdf",
+   "lang": "fr"
+  },
+  {
+   "title": "Holzbau Deutschland / Überwachungsgemeinschaft KVH: Vereinbarung über KVH, March 2026",
+   "url": "https://www.holzbau-deutschland.de/fileadmin/user_upload/eingebundene_Downloads/2026-04-02_KVH-Vereinbarung.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "CEN TC124 WG2 TG1: Approved Grading Report, visual grading (6 May 2024), supplement to EN 1912",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2024/05/AGR-VISUAL-2024-05-06.pdf"
+  },
+  {
+   "title": "Houtvademecum: Oregon pine",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/64"
+  },
+  {
+   "title": "Teknos / Thünen-Institut: data sheet Douglas fir (EN 350:2016)",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_douglas-fir_03_en.pdf"
+  },
+  {
+   "title": "J. Riegler, Die Douglasie aus der Sicht des Verarbeiters (waldwissen.net)",
+   "url": "https://www.waldwissen.net/de/waldwirtschaft/holz-und-markt/verarbeitung-und-technik/douglasie-aus-der-sicht-des-verarbeiters",
+   "lang": "de"
+  },
+  {
+   "title": "U. H. Sauter, Douglasie: eine Holzart mit Potenzial (waldwissen.net)",
+   "url": "https://www.waldwissen.net/de/waldwirtschaft/holz-und-markt/verarbeitung-und-technik/douglasie-holz-mit-potenzial",
+   "lang": "de"
+  },
+  {
+   "title": "GD Holz, Holz-ABC: Douglasie",
+   "url": "https://holzvomfach.de/fachwissen-holz/holz-abc/douglasie/",
+   "lang": "de"
+  },
+  {
+   "title": "Western Wood Products Association: Douglas Fir and Douglas Fir-Larch",
+   "url": "https://www.wwpa.org/western-lumber/western-species/douglas-fir/"
+  },
+  {
+   "title": "Oregon-Canadian Forest Products: Douglas Fir",
+   "url": "https://ocfp.com/douglas-fir/"
+  },
+  {
+   "title": "Gebräuche im Handel mit Holz und Holzprodukten in Deutschland ('Tegernseer Gebräuche'), 2023 edition",
+   "url": "https://www.habisreutinger.de/media/import/CSimages/1175/117556/Tegernseer%20Gebr%C3%A4uche.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "K. Richter, M. Ehmcke, Das Holz der Fichte (LWF Wissen 80), comparison table after DIN 68364:2003",
+   "url": "https://lfl.bayern.de/mam/cms04/forsttechnik-holz/dateien/w80_richter_holz_der_fichte.pdf"
+  },
+  {
+   "title": "L'Info Durable: prices of standing timber in French private forests in 2025 (26 May 2026)",
+   "url": "https://www.linfodurable.fr/en-france-les-prix-du-bois-en-foret-privee-en-baisse-de-4-en-2025-56614"
+  },
+  {
+   "title": "Government of British Columbia: Softwood lumber trade with the U.S. (duty deposit rates)",
+   "url": "https://www2.gov.bc.ca/gov/content/industry/forestry/competitive-forest-industry/softwood-lumber-trade-with-the-u-s"
+  },
+  {
+   "title": "RBC: Decades of trade disputes reshape Canada's softwood lumber sector (25 February 2026)",
+   "url": "https://www.rbc.com/en/economics/wp-content/uploads/sites/23/2026/02/Decades-of-trade-disputes-reshape-Canadas-softwood-lumber-sector.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "WSL: Microscopic Wood Anatomy, Pseudotsuga menziesii and Larix decidua",
+   "url": "https://static.wsl.ch/land/products/dendro/species.html?code=PSME"
+  },
+  {
+   "title": "Greenspec: Timber cladding (BRE Digest 494 on UK-grown Douglas, service lives)",
+   "url": "https://www.greenspec.co.uk/building-design/timber-cladding"
+  },
+  {
+   "title": "Holzbau Deutschland: Ausschreibung Bauschnittholz, KVH, Balkenschichtholz und Brettschichtholz (November 2017), table of use classes",
+   "url": "https://www.holzbau-deutschland.de/fileadmin/user_upload/eingebundene_Downloads/2017-11_Information_Ausschreibung_Holzsortimente.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "Forêt Wallonne 61 (2002): wood properties of European, Japanese and hybrid larch, with Belgian Douglas and spruce for comparison (University of Liège / Gembloux)",
+   "url": "https://orbi.uliege.be/bitstream/2268/23094/1/fw61_37-41_2002.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  },
+  {
+   "title": "EN 1912:2024, Structural timber: strength classes and species (sample pages with table 1)",
+   "url": "https://cdn.standards.iteh.ai/samples/67517/cdf86a96b34b432794919e0152363c32/SIST-EN-1912-2024.pdf"
+  },
+  {
+   "title": "Holzbau Deutschland: Information Bauschnittholz, Kennzeichnung (table 1, after DIN EN 1912)",
+   "url": "https://www.holzbau-deutschland.de/fileadmin/user_upload/eingebundene_Downloads/Information-Bauschnittholz-Kennzeichnung.pdf"
+  }
+ ]
+}

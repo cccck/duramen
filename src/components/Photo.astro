@@ -1,0 +1,13 @@
+---
+/** A photo with its caption and the credit its licence asks for, for use outside the articles. */
+import '../styles/article.css';
+import type { Photo } from '../lib/markdown.ts';
+import { asset } from '../lib/routes.ts';
+
+interface Props { photo: Photo; sizes: string }
+const { photo, sizes } = Astro.props;
+---
+<figure class={`photo photo-${photo.kind}`}>
+  <img src={asset(photo.src)} srcset={photo.srcset} sizes={sizes} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" decoding="async" />
+  <figcaption>{photo.caption} <span class="credit"><a href={photo.page} rel="noopener external">{photo.credit}</a>, {photo.licenseUrl ? <a href={photo.licenseUrl} rel="noopener external">{photo.license}</a> : photo.license}</span></figcaption>
+</figure>

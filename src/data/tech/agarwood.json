@@ -1,0 +1,260 @@
+{
+ "figures": {},
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   3,
+   14,
+   17
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": null,
+  "risks": [
+   "stain",
+   "checks"
+  ],
+  "schedule": null,
+  "s": [
+   3,
+   5,
+   6,
+   8,
+   12,
+   13,
+   31
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": null,
+  "gluing": null,
+  "s": [
+   3,
+   4,
+   5,
+   6,
+   11,
+   14,
+   15,
+   16
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Aquilaria no figura en la lista de maderas tropicales del SA: estos códigos son los probables. Astillas y polvo para incienso o perfume: 1211.90; aceite: 3301.29.",
+   "en": "Aquilaria is not on the HS list of tropical woods: these are the likely codes. Chips and powder for incense or perfume: 1211.90; oil: 3301.29.",
+   "cs": "Aquilaria není na seznamu tropických dřevin HS, uvádíme pravděpodobné kódy. Štěpky a prášek na kadidlo nebo parfém: 1211.90, olej: 3301.29."
+  },
+  "s": [
+   45,
+   46,
+   47
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "Dwianto and others, IOP Conference Series 374, 2019: basic properties of agarwood trees, West Kalimantan and Lombok",
+   "url": "https://iopscience.iop.org/article/10.1088/1755-1315/374/1/012062/pdf"
+  },
+  {
+   "title": "LY/T 2904-2017 Agarwood (Chinese forestry standard, official English text)",
+   "url": "https://www.forestry.gov.cn/html/lykj/lykj_1716/20211001171502346779184/file/20211001172637448195806.pdf"
+  },
+  {
+   "title": "LY/T 3223-2020 Quality grading of agarwood (Chinese)",
+   "url": "https://agarwoodlibrary.com/standard_pdf/industry_standard/LYT3223-2020_%E6%B2%89%E9%A6%99%E8%B4%A8%E9%87%8F%E5%88%86%E7%BA%A7.pdf"
+  },
+  {
+   "title": "LY/T 3137-2019 Agarwood products, general requirements (Chinese)",
+   "url": "https://agarwoodlibrary.com/standard_pdf/industry_standard/LYT3137-2019_%E6%B2%89%E9%A6%99%E4%BA%A7%E5%93%81%E9%80%9A%E7%94%A8%E6%8A%80%E6%9C%AF%E8%A6%81%E6%B1%82.pdf"
+  },
+  {
+   "title": "LY/T 3374-2024 Growing, inducing and harvesting agarwood (Chinese)",
+   "url": "https://agarwoodlibrary.com/standard_pdf/industry_standard/LYT3374-2024_%E6%B2%89%E9%A6%99%E6%A0%BD%E5%9F%B9%E5%92%8C%E4%BA%BA%E5%B7%A5%E7%BB%93%E9%A6%99%E5%8F%96%E9%A6%99%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B.pdf"
+  },
+  {
+   "title": "DB46/T 422-2017 Quality grades of agarwood (Hainan province, Chinese)",
+   "url": "https://agarwoodlibrary.com/standard_pdf/local_standard/DB46T422-2017_%E6%B2%89%E9%A6%99%E8%B4%A8%E9%87%8F%E7%AD%89%E7%BA%A7.pdf"
+  },
+  {
+   "title": "SNI 7631:2011 Gaharu (Indonesian standard)",
+   "url": "https://arkn-fpd.org/data_content/standard/13264_SNI_7631-2011.pdf"
+  },
+  {
+   "title": "Pasaribu, Waluyo and Pari, Indonesian Journal of Forestry Research 2(1), 2015: trade grades of West Sumatra, resin and prices",
+   "url": "https://ejournal.aptklhi.org/index.php/ijfr/article/download/530/190"
+  },
+  {
+   "title": "RSC Advances, 2026: the science of 'sinking and dark-colored' superior agarwood (abstract only, read through OpenAlex)",
+   "url": "https://doi.org/10.1039/d5ra08081a"
+  },
+  {
+   "title": "PLOS ONE, 2 December 2024: resinous included phloem as a key indicator of authentic or fake agarwood",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312102"
+  },
+  {
+   "title": "The Paper / CCTV News, 14 September 2025: beads of pale wood injected with oil and sold as agarwood (Chinese)",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31610854?commTag=true"
+  },
+  {
+   "title": "Grandawood (Australian grower and seller): does an agarwood bead sink? Density by calculation",
+   "url": "https://grandawood.com.au/blogs/news/sinking-agarwood-how-to-know-if-an-agarwood-bead-sinks-without-sinking-it"
+  },
+  {
+   "title": "Grandawood: questions and answers on beads, scent and care",
+   "url": "https://grandawood.com.au/pages/f-a-q"
+  },
+  {
+   "title": "TRAFFIC, 2000: Heart of the Matter, agarwood use and trade",
+   "url": "https://www.traffic.org/site/assets/files/9731/agarwood-use-and-trade-and-cites-implementation.pdf"
+  },
+  {
+   "title": "TRAFFIC, 2010: Wood for the Trees, the agarwood (gaharu) trade in Malaysia",
+   "url": "https://www.traffic.org/site/assets/files/3179/wood-for-the-trees-agarwood-malaysia.pdf"
+  },
+  {
+   "title": "PROSEA: Aquilaria malaccensis",
+   "url": "https://plantuse.plantnet.org/en/Aquilaria_malaccensis_(PROSEA)"
+  },
+  {
+   "title": "Ilangarathne and others, 2025: wood of planted Aquilaria crassna and Gyrinops walla in Sri Lanka",
+   "url": "https://ns.jvolsu.com/index.php/en/component/attachments/download/955"
+  },
+  {
+   "title": "Karlinasari, Danu and Nandika, Wood Research 62(5), 2017: density and hardness of resinous Aquilaria malaccensis",
+   "url": "https://www.woodresearch.sk/wr/201705/02.pdf"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Aquilaria",
+   "url": "https://www.delta-intkey.com/wood/en/www/thymaqu.htm"
+  },
+  {
+   "title": "ITTO Technical Series 51, 2022: review of the agarwood-producing genera (published with CITES)",
+   "url": "https://cites-tsp.org/sites/default/files/resources_files/2022-12/Review_of_the_agarwood_producing_genera.pdf"
+  },
+  {
+   "title": "Study of planted 'Qinan' agarwood against the Chinese Pharmacopoeia (Chinese)",
+   "url": "https://www.chenxiang123.com/china-yaodian-qinan-chenxiang-zhiliang-fenxi-pingjia/"
+  },
+  {
+   "title": "Molecules 26(24), 2021: review of agarwood with the limits of the Chinese Pharmacopoeia 2020",
+   "url": "https://www.mdpi.com/1420-3049/26/24/7708"
+  },
+  {
+   "title": "Liu and others, Molecules 18(3), 2013: whole-tree induction of agarwood in Aquilaria sinensis",
+   "url": "https://www.mdpi.com/1420-3049/18/3/3086"
+  },
+  {
+   "title": "Species+: Aquilaria malaccensis, quotas and EU opinions, 24 December 2026",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/24742/legal"
+  },
+  {
+   "title": "Species+: Aquilaria crassna, quotas and EU opinions, 24 December 2026",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/27640/legal"
+  },
+  {
+   "title": "Species+: Aquilaria filaria, quotas and EU opinions, 24 December 2026",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/16426/legal"
+  },
+  {
+   "title": "Species+: Gyrinops versteegii, quotas and EU opinions, 24 December 2026",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/20212/legal"
+  },
+  {
+   "title": "CITES SC81 Doc. 35.3 (Rev. 1), 2026: Review of Significant Trade",
+   "url": "https://cites.org/sites/default/files/documents/SC/81/agenda/E-SC81-35-03-R1.pdf"
+  },
+  {
+   "title": "Regulation (EC) No 865/2006, consolidated text of 18 February 2025, articles 56 and 57",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R0865-20250218"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383: annexes and annotation #14 (Spanish edition)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "The Sentinel, Assam, December 2026: third agarwood consignment to Dubai",
+   "url": "https://www.sentinelassam.com/topheadlines/assam-exports-third-agarwood-consignment-worth-rs-214-crore-to-dubai-under-odop"
+  },
+  {
+   "title": "Ajmal Perfumes, Dubai: agarwood in 50 g packs, prices seen on 24 December 2026",
+   "url": "https://en-ae.ajmal.com/agarwood/agarwood-only"
+  },
+  {
+   "title": "Yamadamatsu, Kyoto: price list in force since 1 January 2024 (Japanese, before tax)",
+   "url": "https://yamadamatsu.co.jp//wp-content/themes/original/pdf/price_revision.pdf"
+  },
+  {
+   "title": "Xinhua Index: China agarwood price index, April 2026 (Chinese)",
+   "url": "https://idea-cp.cnfin.com/ice/2026/05/18/a2c4f769d48546169e5a4477be8b26a1.pdf"
+  },
+  {
+   "title": "Xinhua Index: China agarwood price index, May 2026 (Chinese)",
+   "url": "https://idea-cp.cnfin.com/ice/2026/06/29/2df98c5ea13e4180bd30ce0d5d3c6a57.pdf"
+  },
+  {
+   "title": "Xinhua Index: China agarwood price index, first issue, September 2025 (Chinese)",
+   "url": "https://idea-cp.cnfin.com/ice/2025/10/17/71bd8173a9554766b23ad4e6f323a0df.pdf"
+  },
+  {
+   "title": "chenxiang.info, 27 November 2026: reading of the Xinhua agarwood index for October 2026 (Chinese)",
+   "url": "https://www.chenxiang.info/hangqing/2026-10-jiage-zhishu-chicun-daogua/"
+  },
+  {
+   "title": "Kadoorie Farm and Botanic Garden, Hong Kong, 9 May 2025: study of the global agarwood trade",
+   "url": "https://www.kfbg.org/en/KFBG-blog/post/KFBG-Scientists-Reveal-Urgent-Strategies-to-Combat-Agarwood-Trade-Threats-and-Protect-Endangered-Species"
+  },
+  {
+   "title": "Mongabay, April 2025: global agarwood trade heavily dependent on wild, threatened trees",
+   "url": "https://news.mongabay.com/2025/04/global-agarwood-trade-heavily-dependent-on-wild-threatened-trees-study/"
+  },
+  {
+   "title": "Mongabay, March 2026: planters stranded as Bangladesh agarwood scheme falters",
+   "url": "https://news.mongabay.com/2026/03/planters-stranded-by-degraded-forests-as-bangladesh-agarwood-scheme-falters/"
+  },
+  {
+   "title": "IPB University, thesis: resin content and colour of inoculated Aquilaria malaccensis from Prabumulih (Indonesian)",
+   "url": "https://repository.ipb.ac.id/handle/123456789/84396"
+  },
+  {
+   "title": "ITTO/CITES workshop report on agarwood, 2015",
+   "url": "https://www.itto.int/files/user/cites/outputs/Report%20of%20Asian%20Regional%20Workshop%20on%20Agarwood20Feb.pdf"
+  },
+  {
+   "title": "ITTO news, 22 November 2022: agarwood at the CITES conference",
+   "url": "https://www.itto.int/news/2022/11/22/cites_cop_examines_agarwood_after_release_of_itto_cites_report/"
+  },
+  {
+   "title": "Processes 7(7), 2019: oil from planted Aquilaria crassna in Vietnam",
+   "url": "https://www.mdpi.com/2227-9717/7/7/432"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

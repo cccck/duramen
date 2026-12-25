@@ -1,0 +1,295 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.72,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 137,
+   "s": [
+    2
+   ]
+  },
+  "moe_gpa": {
+   "v": 20.18,
+   "s": [
+    2
+   ]
+  },
+  "crushing_mpa": {
+   "v": 76,
+   "s": [
+    2
+   ]
+  },
+  "shear_mpa": {
+   "v": 9.5,
+   "s": [
+    3
+   ]
+  },
+  "janka_n": {
+   "v": 10720,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 6.0,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 8.2,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 13.9,
+   "s": [
+    1
+   ]
+  },
+  "fsp_pct": {
+   "v": 24,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   2,
+   2
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 1,
+  "useClass": 4,
+  "s": [
+   2,
+   4
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D40",
+   "grade": "NF B 52-001-1",
+   "s": [
+    2
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "warp",
+   "case-hardening",
+   "stain"
+  ],
+  "schedule": "CIRAD 8 (48 °C / 84 % → 60 °C / 28 %)",
+  "s": [
+   2,
+   5,
+   7,
+   8,
+   9,
+   10,
+   13,
+   34
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   8,
+   11,
+   12,
+   13,
+   18,
+   31,
+   32
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   35,
+   36,
+   37
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Bubinga",
+   "url": "https://www.wood-database.com/bubinga/"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ITTO, ATIBT, 2017), pages 25 and 195-197",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "PROTA: Guibourtia tessmannii",
+   "url": "https://plantuse.plantnet.org/en/Guibourtia_tessmannii_(PROTA)"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "Drvna industrija 65 (2), 2014: Bubinga",
+   "url": "https://hrcak.srce.hr/file/182025"
+  },
+  {
+   "title": "Fijnhout Drenthe (dealer): Bubinga, sizes and prices, opened 23 December 2026",
+   "url": "https://fijnhoutdrenthe.nl/produkt/bubinga/"
+  },
+  {
+   "title": "Kwaliteit Parket: Bubinga sheet",
+   "url": "https://www.kwaliteitparket.nl/media/wysiwyg/PDF/Bubinga.pdf"
+  },
+  {
+   "title": "GHZ Cham (timber merchant): Bubinga data sheet",
+   "url": "https://www.ghz-cham.de/files/downloads/Bubinga.pdf"
+  },
+  {
+   "title": "SIST EN 13226:2025, solid parquet elements (published summary)",
+   "url": "https://standards.iteh.ai/catalog/standards/sist/e81be43b-4efc-4cb4-8f33-78af7d8be0a4/sist-en-13226-2025"
+  },
+  {
+   "title": "Hausjournal: Bubinga-Holz",
+   "url": "https://www.hausjournal.net/bubinga-holz",
+   "lang": "de"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz, Hamburg): Bubinga",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/caegu-bu.htm"
+  },
+  {
+   "title": "NWFA technical publication A200: Wood species used in wood flooring (2004)",
+   "url": "https://static1.squarespace.com/static/5ba115a955b02c52b1dc57b7/t/5c6c640d0d92974ccb6c87de/1550607375900/wood_species.pdf"
+  },
+  {
+   "title": "Fritz Kohl (veneer mill): Bubinga",
+   "url": "https://fritz-kohl.de/furnier/bubinga/"
+  },
+  {
+   "title": "ATIBT: Grading rules of African sawn timber (April 1999)",
+   "url": "https://www.atibt.org/wp-content/uploads/2018/09/Règles-ATIBT-avivés-afrique-FR-EN-.pdf"
+  },
+  {
+   "title": "ATIBT: Disillusionment with SATA rules",
+   "url": "https://www.atibt.org/en/news/8800/disillusionment-with-sata-rules"
+  },
+  {
+   "title": "Hearne Hardwoods (dealer): Bubinga lumber, sizes, grades and prices, opened 23 December 2026",
+   "url": "https://www.hearnehardwoods.com/bubinga-lumber/"
+  },
+  {
+   "title": "The Wood Database: East Indian rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "Commercial timbers (Hamburg): Zebrano",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/caemibra.htm"
+  },
+  {
+   "title": "Commercial timbers (Hamburg): Pterocarpus soyauxii",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/papptsoy.htm"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, annexes to the wildlife trade rules",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Species+: Guibourtia tessmannii, quotas and EU opinions",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/68058/legal"
+  },
+  {
+   "title": "Species+: Guibourtia demeusei, quotas and EU opinions",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/68201/legal"
+  },
+  {
+   "title": "Species+: Guibourtia pellegriniana, EU opinions",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/68309/legal"
+  },
+  {
+   "title": "CITES SC81 Doc. 35.3 (Rev. 1), 2026: Review of Significant Trade",
+   "url": "https://cites.org/sites/default/files/documents/SC/81/agenda/E-SC81-35-03-R1.pdf"
+  },
+  {
+   "title": "ATIBT: Gabon, kevazingo once again authorised (18 October 2024)",
+   "url": "https://www.atibt.org/en/news/13551/gabon-the-exploitation-of-kevazingo-wood-is-once-again-authorized"
+  },
+  {
+   "title": "Forest Trends: Gabon timber legality dashboard (September 2024)",
+   "url": "https://forest-trends.org/wp-content/uploads/2022/01/Dashboard-Gabon_Sept-2024.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 February 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_February_2026.pdf"
+  },
+  {
+   "title": "Rare Woods USA (dealer): Bubinga, opened 23 December 2026",
+   "url": "https://www.rarewoodsusa.com/species/bubinga/"
+  },
+  {
+   "title": "Fijnhout Drenthe (dealer): Zebrano, opened 23 December 2026",
+   "url": "https://fijnhoutdrenthe.nl/produkt/zebrano/"
+  },
+  {
+   "title": "TRAFFIC: survey of China's rosewood market (prices of 2018, published 2022)",
+   "url": "https://www.traffic.org/site/assets/files/19229/rosewood_market_full_report_final.pdf"
+  },
+  {
+   "title": "The Wood Database: Gluing oily tropical hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "Buildwise: table of wood species (2025)",
+   "url": "https://buildwise.be/media/y3ypmb02/tableau-nl.pdf"
+  },
+  {
+   "title": "The Wood Database: Ovangkol",
+   "url": "https://www.wood-database.com/ovangkol/"
+  },
+  {
+   "title": "ATIBT: Compilation of technical sheets (moisture terms)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/Compilation-de-17-Fiches-techniques-du-bois.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff (TARIC data) for heading 4407, as published by HMRC for Northern Ireland, read 23 December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

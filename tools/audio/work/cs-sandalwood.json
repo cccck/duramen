@@ -1,0 +1,51 @@
+{
+ "key": "9f17d1b41fea6fcc",
+ "seconds": 105.6,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.019,
+   "seed": 11,
+   "pace": 14.3,
+   "gap": 0.92,
+   "text": "Třicet kilo santalu, nebo čtyři španělské dolary. Takový účet dostal před dvěma sty lety na Havaji každý zdravý muž, protože si náčelníci u amerických obchodníků nabrali zboží na dluh. Za ceny, které se dnes platí v Indii, by ho ta hromádka přišla na víc než tři tisíce dolarů. Kdo tehdy zaplatil v mincích, tomu dodatečně gratuluji.",
+   "heard": "30 kilo santalu, nebo 4 španělské dolary. Takový účet dostal před dvěma stylety na Hawaii každý zdravý muž, protože si náčelníci u amerických obchodníků nabrali zboží na dluh. Za ceny, které se dnes platí v Indii, by ho ta hromádka přišla na víc než 3000 dolarů. Kdo tehdy zaplatil v mincích, tomu dodatečně gratuluji."
+  },
+  {
+   "part": 1,
+   "score": 0.069,
+   "seed": 11,
+   "pace": 14.0,
+   "gap": 0.92,
+   "text": "Dnes se na santalu prodělává pohodlněji. Stačí nedočíst fakturu. Řekněme, že jeden dodavatel suší na dvanáct procent vlhkosti, druhý skončí na pětadvaceti a oba si řeknou o stejné peníze za kilo. V každé tuně od toho druhého je přes devadesát kilo vody navíc a vy jste ji koupili za cenu parfému. Vlhkost patří do stejného řádku jako váha.",
+   "heard": "Dnes se na Santalu prodělává pohodlněji. Stačí nedočíst fakturu. Řekněme, že jeden dodavatel suší na 12% vlhkosti, druhý skončí na 25% a oba si řeknou o stejné peníze za kilo. V každé tuně od toho druhého je přes 90 kg vody navíc, a vy jste ji koupili za cenu parfému. Vlhkost patří do stejného řádku jako váha."
+  },
+  {
+   "part": 2,
+   "score": 0.011,
+   "seed": 11,
+   "pace": 13.8,
+   "gap": 0.84,
+   "text": "Zeptejte se taky, ze které části stromu to je. Dole u země je v kmeni dvakrát tolik oleje co o tři metry výš. Rozbor, který vám ukážou, tak může být do posledního čísla pravdivý, a přesto vám přivezou ten horní konec. Navrtejte, co se dá, prach smíchejte a do laboratoře ho pošlete vy.",
+   "heard": "Zeptejte se taky, ze které části stromu to je. Dole u země je v kmení dvakrát tolik oleje co o 3 metry výš. Rozbor, který vám ukážou, tak může být do posledního čísla pravdivý a přesto vám přivezou ten horní konec. Navrtejte, co se dá, prach smíchejte a do laboratoře ho pošlete vy."
+  },
+  {
+   "part": 3,
+   "score": 0.016,
+   "seed": 23,
+   "pace": 13.3,
+   "gap": 0.74,
+   "text": "O kmeny z Indie se nepokoušejte, ven nesmějí. A doma z nich zdaleka nevyřezávají jen sochy bohů. Když se před pár lety v Kérale prodalo třicet tun, dvacet šest jich odvezla státní mýdlárna.",
+   "heard": "O kmeny z Indie se nepokoušejte, ven nesmějí. A doma z nich zdaleka nevyřezávají jen sochy bohů. Když se před pár lety v Kérale prodalo 30 tun, 26 jich odvezla státní mídlárna."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 13.6,
+   "gap": 0.66,
+   "text": "Nakonec něco pro dobrou náladu. Němečtí vědci zjistili, že santalový tón rozpozná i lidská kůže a že se s ním škrábance v laboratorní misce zavírají rychleji. Má to jeden háček, použili totiž vůni z chemičky. Na rozdíl od té vaší ji nikdo nemusel kopat, vážit ani proclívat.",
+   "heard": "Nakonec něco pro dobrou náladu. Němečtí vědci zjistili, že Santalový tón rozpozná i lidská kůže a že se s ním škrábance v laboratorní misce zavírají rychleji. Má to jeden háček. Použili totiž vůni z chemičky. Na rozdíl od té vaší ji nikdo nemusel kopat, vážit ani proclívat."
+  }
+ ]
+}

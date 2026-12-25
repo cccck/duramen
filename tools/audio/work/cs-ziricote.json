@@ -1,0 +1,51 @@
+{
+ "key": "0587e65e5facb110",
+ "seconds": 114.3,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.046,
+   "seed": 11,
+   "pace": 14.1,
+   "gap": 0.58,
+   "text": "Volá vám kytarář, že má po palisandru vyrážku, a co prý mu dáte místo něj. Jen ne ziricote. Tohle dřevo umí u stejných lidí vyvolat stejnou reakci, takže by se za týden mohl ozvat znovu, tentokrát z čekárny.",
+   "heard": "Volá vám kytará, že má po palisandru vyrážku a co prý mu dáte místo něj. Jen nezrycote. Tohle dřevo umí u stejných lidí vyvolat stejnou reakci. Takže by se za týden mohl ozvat znovu. Tentokrát z čekárny."
+  },
+  {
+   "part": 1,
+   "score": 0.023,
+   "seed": 11,
+   "pace": 14.2,
+   "gap": 0.76,
+   "text": "Ostatním ho klidně prodávejte, ale písemně. V prosinci měl jeden americký obchodník jedenáct prken a u deseti napsal, že jsou popraskaná. I to jediné, které dostalo áčko, mělo trhlinku. Schne rychle a praská u toho. Tak to rovnou zapište do objednávky, prkno to a to, trhlina tolik a tolik centimetrů, a nechte zákazníka podepsat. Když si to někdo kupuje pro sebe domů, věta o přírodním materiálu vás nezachrání.",
+   "heard": "Ostatním ho klidně prodávejte, ale písemně. V prosinci měl jeden americký obchodník 11 prken a u deseti napsal, že jsou popraskaná. I to jediné, které dostalo Ačko, mělo trhlinku. Snerychle a praská u toho. Tak to rovnou zapište do objednávky. Prkno to a to. Trhli na tolik a tolik centimetrů a nechte zákazníka podepsat. Když si to někdo kupuje pro sebe domů, věta o přírodním materiálu vás nezachrání."
+  },
+  {
+   "part": 2,
+   "score": 0.023,
+   "seed": 11,
+   "pace": 14.4,
+   "gap": 0.6,
+   "text": "Než nějaké prkno zlevníte, zkuste ho v duchu rozřezat. V regálu stojí board foot sedmdesát pět dolarů. V hranolcích na nože vychází u stejného obchodníka na dvě stě padesát. Trhlina, která zničí čelo zásuvky, proběhne mezi dvěma střenkami a nikdo se o ní nedozví.",
+   "heard": "Než nějaké prkno zlevníte, zkuste ho v duchu rozřezat. V regálu stojí Board Food 75 dolarů. V hranoucích na nože vychází u stejného obchodníka na 250. Trhlina, která zničí čelo zásuvky, proběhne mezi dvěma střenkami a nikdo se o ní nedozví."
+  },
+  {
+   "part": 3,
+   "score": 0.022,
+   "seed": 11,
+   "pace": 14.4,
+   "gap": 1.0,
+   "text": "Kytaráři za tu černou pavučinu na hnědém dřevě platí. Sada je zhruba dvakrát dražší než z indického palisandru, zato se obejde bez povolení CITES. Jenže kde není povolení, není ani číslo, které byste si ověřili. Když jde dřevo z Mexika, chtějte papír, se kterým opustilo les, a papír z každého skladu po cestě. Na všech má být stejný kód místa, kde se strom pokácel. Jestli se kódy liší, kupujete pohádku, a za tu se na board feet neplatí.",
+   "heard": "Kytaráři za tu černou pavučinu na hnědém dřevě platí. Sada je zhruba dvakrát dražší než z indického palisandru, za to se obejde bez povolení siteys. Jenže kde není povolení, není ani číslo, které byste si ověřili. Když jde dřevo z Mexika, chtějte papír, se kterým opustilo les, a papír z každého skladu po cestě. Na všech má být stejný kód místa, kde se strom pokácel. Jestli se kódy liší, kupujete pohádku a za tu se na Board Feed neplatí."
+  },
+  {
+   "part": 4,
+   "score": 0.062,
+   "seed": 11,
+   "pace": 14.6,
+   "gap": 0.78,
+   "text": "Doma na Yucatánu mu říkají siricote a mají ho v zahradách kvůli ovoci. Vaří ho v sirupu na Den mrtvých. Vědci ho tam zkusili pěstovat i na dřevo, zalévali ho a prořezávali. Po devíti letech měly takhle opečovávané stromy průměr jedenáct centimetrů. To je tak akorát na střenku.",
+   "heard": "Doma na Yucatan mu říkají sirikote a mají ho v zahradách kvůli ovoci. Vaří ho v sirupu na den mrtvých. Vědci ho tam zkusili pěstovat i na dřevo, zalévali ho a prořezávali. Po devíti letech měli takhle opečovávané stromy průměr 11 cm. To je tak akorát na střenku."
+  }
+ ]
+}

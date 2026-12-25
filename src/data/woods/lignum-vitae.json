@@ -1,0 +1,113 @@
+{
+ "id": "lignum-vitae",
+ "family": "Zygophyllaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "palo santo",
+  "palo de vida",
+  "guayaco",
+  "gaïac",
+  "Pockholz",
+  "pokhout",
+  "ironwood",
+  "holywood",
+  "guajakové dřevo"
+ ],
+ "countries": [
+  "JM",
+  "CU",
+  "DO",
+  "HT",
+  "BS",
+  "PR",
+  "MX",
+  "NI",
+  "HN",
+  "CO",
+  "VE",
+  "GT"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 1000,
+  "max": 1300,
+  "typical": 1260
+ },
+ "janka": 19510,
+ "durability": 1,
+ "stability": 2,
+ "workability": 2,
+ "shrinkage": {
+  "radial": 5.3,
+  "tangential": 8.7
+ },
+ "uses": [
+  "marine-piling",
+  "boatbuilding",
+  "tool-handles",
+  "sports",
+  "turning",
+  "aerospace-energy",
+  "medicinal",
+  "heritage"
+ ],
+ "hex": [
+  "#4c4a2a",
+  "#2b2a1a",
+  "#7d7440"
+ ],
+ "related": [
+  "snakewood",
+  "ipe",
+  "african-blackwood",
+  "balsa"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   170,
+   170
+  ],
+  "usdKg": [
+   57,
+   57
+  ]
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "EN",
+  "iucnYear": 2019,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Lignum vitae",
+   "url": "https://www.wood-database.com/lignum-vitae/"
+  },
+  {
+   "title": "Wikipedia: Lignum vitae",
+   "url": "https://en.wikipedia.org/wiki/Lignum_vitae"
+  },
+  {
+   "title": "Wikipedia: Guaiacum officinale",
+   "url": "https://en.wikipedia.org/wiki/Guaiacum_officinale"
+  },
+  {
+   "title": "Guaiac: history of a remedy and a test (PMC5555855)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5555855"
+  },
+  {
+   "title": "Hydro Review: Return of an old friend for turbine bearings",
+   "url": "https://www.renewableenergyworld.com/?p=728922144"
+  },
+  {
+   "title": "Gilmer Wood: lignum vitae, pieces and prices, December 2026",
+   "url": "https://www.gilmerwood.com/search/results?utf8=%E2%9C%93&q=lignum"
+  },
+  {
+   "title": "Rare Woods USA: Argentine lignum vitae, prices",
+   "url": "https://www.rarewoodsusa.com/species/lignum-vitae-argentine/"
+  }
+ ]
+}

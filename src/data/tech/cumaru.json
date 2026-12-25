@@ -1,0 +1,288 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.86,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 175.1,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 22.33,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 95.5,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 17.6,
+   "s": [
+    4
+   ]
+  },
+  "janka_n": {
+   "v": 14800,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 5.3,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.6,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.29,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.44,
+   "s": [
+    3
+   ]
+  },
+  "fsp_pct": {
+   "v": 22,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   1
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": null,
+  "useClass": 4,
+  "s": [
+   2,
+   3,
+   5,
+   6,
+   24
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D60",
+   "grade": "EN 1912",
+   "s": [
+    2
+   ]
+  },
+  {
+   "class": "D60",
+   "grade": "NEN 5493",
+   "s": [
+    5
+   ]
+  },
+  {
+   "class": "D50",
+   "grade": "NF B 52-001-1",
+   "s": [
+    2
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "end-splits",
+   "warp",
+   "case-hardening"
+  ],
+  "schedule": "CIRAD 9 (41 °C / 82 % → 60 °C / 34 %)",
+  "s": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": "unsuitable",
+  "gluing": "difficult",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   11,
+   12,
+   23
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Tarima perfilada: 4409.22.",
+   "en": "Profiled decking: 4409.22.",
+   "cs": "Profilovaná terasová prkna: 4409.22."
+  },
+  "s": [
+   25,
+   26,
+   27
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Cumaru",
+   "url": "https://www.wood-database.com/cumaru/"
+  },
+  {
+   "title": "Tropical Timber Atlas (ATIBT, CIRAD, ITTO; Quae 2017): Cumaru / Tonka",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "GD Holz, Merkblattreihe Holzarten, sheet 112: Cumarú (October 2024)",
+   "url": "https://www.gdholz.net/services/files/holzarten-merkblaetter/112_Cumaru.pdf"
+  },
+  {
+   "title": "ITTO Lesser Used Species: Cumaru, Tonka (Dipteryx odorata)",
+   "url": "https://www.tropicaltimber.info/specie/cumaru-dipteryx-odorata/"
+  },
+  {
+   "title": "Houtdatabase (Houtvademecum): Cumaru",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/18"
+  },
+  {
+   "title": "IPT São Paulo, Informações sobre madeiras: Cumaru",
+   "url": "https://madeiras.ipt.br/cumaru/",
+   "lang": "pt"
+  },
+  {
+   "title": "FNB, LCB, ATIBT, ARBUST, FCBA: guide to timber decking after NF DTU 51.4 and NF B 54-040 (2020)",
+   "url": "https://www.fnbois.com/wp-content/uploads/2020/06/Guide_Terrasse-FNB-LCB-ATB-ARBUST-FCBA_avec_liens_BD.pdf"
+  },
+  {
+   "title": "J. Gibson McIlvain: Where to buy cumaru decking and how it compares with ipe (July 2026)",
+   "url": "https://blog.mcilvain.com/where-to-buy-cumaru-decking-supplier.html"
+  },
+  {
+   "title": "Brazilian Wood Depot: Cumaru Red vs. Gold (2026)",
+   "url": "https://www.bwdepot.com/cumaru-gold-vs-red/"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 February 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_February_2026.pdf"
+  },
+  {
+   "title": "NWFA A200 Wood Species, 4th edition (2023)",
+   "url": "https://cdn.shopify.com/s/files/1/2953/2504/files/Wood_Species_6e91d10f-841c-4d6e-ac76-66a6dddc1816.pdf"
+  },
+  {
+   "title": "Pimentel et al. 2021: Shear strength of the glue line in tropical Amazon woods, Scientia Forestalis 49(132)",
+   "url": "https://www.repositorio.unb.br/bitstream/10482/43596/1/ARTIGO_ResistenciaCisalhamentoLinha.pdf"
+  },
+  {
+   "title": "J. Gibson McIlvain: Bulk ipe decking, sourcing consistent quality and grading (2026)",
+   "url": "https://blog.mcilvain.com/bulk-ipe-decking-sourcing-consistent-quality-grading.html"
+  },
+  {
+   "title": "CERNE: Simulated in-service use of wood floors (ipe, cumaru, sucupira, amêndola)",
+   "url": "https://www.scielo.br/j/cerne/a/HcctGzvzy6VWzXYVRSmfkpj/?lang=en"
+  },
+  {
+   "title": "Klöpfer Holzhandel: Outdoor Flooring catalogue 2021",
+   "url": "https://blog.kloepfer.de/hubfs/KH_Outdoor%20Flooring%202021_RZ_web_DS.pdf"
+  },
+  {
+   "title": "DEG: Kompetenz in Terrassen (German decking catalogue)",
+   "url": "https://ares4.admin-intelligence.de/api/files/149/downloads/DEG%20Kompetenz%20in%20Terrassen%20Einzelseiten%20.pdf"
+  },
+  {
+   "title": "US Fish and Wildlife Service: letter on CITES CoP19 timber listings (January 2023)",
+   "url": "https://www.fws.gov/sites/default/files/documents/CoP19%20timber%20outcomes%20importer%20ltr%20FIN.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 July 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_July_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 April 2025",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_Apr_2025.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 February 2025",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_Feb2025.pdf"
+  },
+  {
+   "title": "J. Gibson McIlvain: Ipe wood, the complete guide (2026)",
+   "url": "https://blog.mcilvain.com/ipe-decking-complete-guide.html"
+  },
+  {
+   "title": "J. Gibson McIlvain: The best tropical hardwood for a curved deck (2026)",
+   "url": "https://blog.mcilvain.com/best-tropical-hardwood-curved-deck-steam-bent-kerfed.html"
+  },
+  {
+   "title": "Centrum Hout / Het Houtblad: Bomen over Braziliaanse houtsoorten 1 (October 2005)",
+   "url": "https://www.houtdatabase.nl/bomen_over/2005-7_Bomen_over_Braziliaanse_houtsoorten_1.pdf",
+   "lang": "nl"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff (TARIC data) for heading 4407, as published by HMRC for Northern Ireland, read 23 December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

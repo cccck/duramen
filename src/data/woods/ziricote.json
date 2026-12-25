@@ -1,0 +1,87 @@
+{
+ "id": "ziricote",
+ "family": "Boraginaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Siricote",
+  "Ciricote"
+ ],
+ "countries": [
+  "MX",
+  "BZ",
+  "GT"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 805,
+  "max": 980,
+  "typical": 805
+ },
+ "janka": 8780,
+ "durability": null,
+ "stability": 4,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 3.5,
+  "tangential": 6.7
+ },
+ "uses": [
+  "musical-instruments",
+  "veneer",
+  "furniture",
+  "interior-panelling",
+  "turning",
+  "small-objects",
+  "knife-handles",
+  "inlay",
+  "vehicles"
+ ],
+ "hex": [
+  "#4a382c",
+  "#6d5744",
+  "#1f1814"
+ ],
+ "related": [
+  "pau-ferro",
+  "brazilian-rosewood",
+  "macassar-ebony",
+  "bog-oak"
+ ],
+ "price": {
+  "band": 4,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   51,
+   80
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2022,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Ziricote",
+   "url": "https://www.wood-database.com/ziricote/"
+  },
+  {
+   "title": "Wikipedia: Cordia dodecandra",
+   "url": "https://en.wikipedia.org/wiki/Cordia_dodecandra"
+  },
+  {
+   "title": "Revista Mexicana de Biodiversidad 2014: young Cordia dodecandra in Yucatán",
+   "url": "https://www.redalyc.org/pdf/425/42531364036.pdf"
+  },
+  {
+   "title": "Madera y Bosques 2015: siricote plantations at Xmatkuil",
+   "url": "https://www.redalyc.org/pdf/617/61743002003.pdf"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  }
+ ]
+}

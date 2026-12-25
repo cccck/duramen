@@ -1,0 +1,60 @@
+{
+ "key": "a262af0db302498b",
+ "seconds": 117.6,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.052,
+   "seed": 11,
+   "pace": 15.5,
+   "gap": 1.36,
+   "text": "La primera vez que uno levanta un paquete de balsa casi se lo lleva a la cara. El brazo calcula lo que pesaría cualquier otra madera de ese tamaño, tira, y la balsa pesa la cuarta parte. Es un buen susto, pero como inspección se queda corta.",
+   "heard": "La primera vez que uno levanta un paquete de balsa, casi se lo lleva a la cara. El brazo calcula lo que pesaría cualquier otra madera de ese tamaño, tira, y la balsa pesa la cuarta parte. Es un buen susto, pero como inspección se queda corta."
+  },
+  {
+   "part": 1,
+   "score": 0.012,
+   "seed": 11,
+   "pace": 15.4,
+   "gap": 1.16,
+   "text": "La balsa se paga por volumen y se elige por peso, así que lleve una báscula. Lo que va dentro de las palas eólicas y de las cubiertas de barco anda por los ciento cincuenta kilos el metro cúbico. Una pieza de diez por diez y un metro de largo tiene que dar kilo y medio. Si una da novecientos gramos y la de al lado dos kilos, en el papel la media saldrá perfecta y en el taller del cliente no saldrá nada.",
+   "heard": "La balsa se paga por volumen y se elige por peso, así que lleve una báscula. Lo que va dentro de las palas eólicas y de las cubiertas de barco anda por los 150 kilos el metro cúbico. Una pieza de 10 por 10 y un metro de largo tiene que dar kilo y medio. Si una da 900 gramos y la de al lado 2 kilos, en el papel la media saldrá perfecta y en el taller del cliente no saldrá nada."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.8,
+   "gap": 0.96,
+   "text": "Los palos pesados tienen su historia. Vienen de árboles con unos años más, y en dos mil veinte, cuando China levantaba parques eólicos a contrarreloj, en las plantaciones de Ecuador se acabaron. Los cortadores se metieron en la selva y luego cruzaron a Perú.",
+   "heard": "Los palos pesados tienen su historia. Vienen de árboles con unos años más. Y en 2020, cuando China levantaba parques eólicos a contrarreloj, en las plantaciones de Ecuador se acabaron. Los cortadores se metieron en la selva y luego cruzaron a Perú."
+  },
+  {
+   "part": 3,
+   "score": 0.011,
+   "seed": 11,
+   "pace": 15.3,
+   "gap": 0.66,
+   "text": "Cuatro años más tarde varios exportadores reconocían que seguían añadiendo madera silvestre, hasta la mitad de la mezcla, y que la peruana viajaba con papeles ecuatorianos. Pida el nombre de la plantación, el año de corta y las guías de transporte, y mire si las fechas casan.",
+   "heard": "Cuatro años más tarde, varios exportadores reconocían que seguían añadiendo madera silvestre. Hasta la mitad de la mezcla, y que la peruana viajaba con papeles ecuatorianos. Pida el nombre de la plantación, el año de corta y las guías de transporte, y mire si las fechas cazan."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.7,
+   "gap": 0.9,
+   "text": "¿Y la pieza que sale más pesada de lo prometido? Es la resina. La testa la bebe como quien llega del desierto, casi tres kilos por metro cuadrado en una placa de una pulgada. Si las caras vienen selladas, se conforma con menos de la mitad. Cuéntelo cuando dé el precio.",
+   "heard": "¿Y la pieza que sale más pesada de lo prometido? Es la resina. La testa la bebe como quien llega del desierto, casi tres kilos por metro cuadrado en una placa de una pulgada. Si las caras vienen selladas, se conforma con menos de la mitad. Cuéntelo cuando dé el precio."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.7,
+   "gap": 0.86,
+   "text": "Y si alguien le dice que una madera tan blanda no llega a ninguna parte, cuéntele lo de Thor Heyerdahl. En mil novecientos cuarenta y siete ató nueve troncos en la costa de Perú, se subió con cinco compañeros y se plantó en la Polinesia al cabo de ciento un días. No consta que nadie le pidiera las coordenadas de la plantación.",
+   "heard": "Y si alguien le dice que una madera tan blanda no llega a ninguna parte, cuéntele lo de Thor Heyerdahl. En 1947 ató nueve troncos en la costa de Perú, se subió con cinco compañeros y se plantó en la Polinesia al cabo de 101 días. No consta que nadie le pidiera las coordenadas de la plantación."
+  }
+ ]
+}

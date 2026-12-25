@@ -1,0 +1,89 @@
+---
+import '../styles/map.css';
+import Page from '../layouts/Page.astro';
+import WorldMap from '../components/WorldMap.astro';
+import SellerEntry from '../components/SellerEntry.astro';
+import { t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { href, pathsFor } from '../lib/routes.ts';
+import { TIERS, getSellers, getWoods, sellersFor } from '../lib/data.ts';
+import { radius } from '../lib/map.ts';
+
+export const getStaticPaths = () => pathsFor('map', 'map');
+const { lang } = Astro.props as { lang: Lang };
+const sellers = [...getSellers()].sort((a, b) => b.weight - a.weight || a.name.localeCompare(b.name));
+const woods = getWoods().map((w) => ({ id: w.id, tier: w.tier, name: w.names[lang], n: sellersFor(w.id).length, page: href(lang, 'wood', w.id) })).sort((a, b) => a.name.localeCompare(b.name, lang));
+const regions = [...new Set(sellers.map((s) => s.region))].map((r) => ({ value: r, text: t(lang, `region.${r}`) })).sort((a, b) => a.text.localeCompare(b.text, lang));
+const groups = ['origin', 'trade', 'special'] as const;
+const forms = ['logs', 'sawn', 'veneer', 'plywood', 'decking', 'flooring', 'slabs', 'blanks', 'tonewood', 'mouldings', 'chips-oil'].filter((f) => sellers.some((s) => s.forms.includes(f)));
+const capital = (text: string) => text[0].toLocaleUpperCase(lang) + text.slice(1);
+const types = ['producer', 'sawmill', 'trader', 'veneer', 'retailer', 'specialist'] as const;
+---
+<Page lang={lang} view="map" title={t(lang, 'map.title')} description={t(lang, 'map.lead')}>
+  <noscript slot="head"><style>.map-filters { display: none !important; }</style></noscript>
+  <div class="wrap map-head">
+    <h1>{t(lang, 'map.title')}</h1>
+    <p class="lead">{t(lang, 'map.lead')}</p>
+  </div>
+  <form class="wrap filters map-filters" data-map-filter>
+    <label class="field">{t(lang, 'map.wood')}
+      <select name="wood">
+        <option value="">{t(lang, 'map.wood.any')}</option>
+        {TIERS.map((tier) => <optgroup label={t(lang, `tiers.${tier}`)}>{woods.filter((w) => w.tier === tier).map((w) => <option value={w.id} data-page={w.page}>{w.name} ({w.n})</option>)}</optgroup>)}
+      </select>
+    </label>
+    <label class="field">{t(lang, 'map.form')}
+      <select name="form"><option value="">{t(lang, 'map.form.any')}</option>{forms.map((v) => <option value={v}>{capital(t(lang, `form.${v}` as UiKey))}</option>)}</select>
+    </label>
+    <label class="field">{t(lang, 'map.kind')}
+      <select name="type"><option value="">{t(lang, 'map.kind.any')}</option>{types.map((v) => <option value={v}>{t(lang, `type.${v}`)}</option>)}</select>
+    </label>
+    <label class="field">{t(lang, 'map.region')}
+      <select name="region"><option value="">{t(lang, 'region.world')}</option>{regions.map((r) => <option value={r.value}>{r.text}</option>)}</select>
+    </label>
+    <button type="reset" class="button quiet">{t(lang, 'woods.reset')}</button>
+    <p class="map-count" role="status" data-count data-text={t(lang, 'sellers.count', { n: '#' })}>{t(lang, 'sellers.count', { n: sellers.length })}</p>
+    <p class="map-none" role="status" data-none data-plain={t(lang, 'map.none')} data-banned={t(lang, 'map.none.banned')}></p>
+  </form>
+  <section class="atlas" aria-label={t(lang, 'map.title')}>
+    <div class="wrap">
+      <div>
+        <div class="stage" data-stage-box>
+          <WorldMap lang={lang} sellers={sellers} />
+          <div class="zoom" hidden>
+            <button type="button" data-zoom="in" aria-label={t(lang, 'map.zoom.in')}><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg></button>
+            <button type="button" data-zoom="out" aria-label={t(lang, 'map.zoom.out')}><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12" /></svg></button>
+            <button type="button" data-zoom="reset" aria-label={t(lang, 'map.zoom.reset')}><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" /><path d="M3 10h14M10 3c5 5 5 9 0 14-5-5-5-9 0-14Z" /></svg></button>
+            <div class="pan">{([['left', 180], ['up', 270], ['down', 90], ['right', 0]] as const).map(([way, turn]) => <button type="button" data-pan={way} aria-label={t(lang, `map.pan.${way}`)}><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" transform={`rotate(${turn} 10 10)`} /></svg></button>)}</div>
+          </div>
+          <div class="tip" data-tip hidden></div>
+        </div>
+        <div class="legend">
+          <ul>{groups.map((g) => <li data-group={g}><i></i>{t(lang, `group.${g}`)}</li>)}</ul>
+          <ul><li><b>{t(lang, 'map.legend.size')}:</b></li>{[1, 2, 3, 4, 5].map((n) => <li><i data-size={n} style={`--r:${radius(n).toFixed(2)}`}></i>{t(lang, `weight.${n}` as UiKey)}</li>)}</ul>
+          <p>{t(lang, 'map.legend.note')}</p>
+        </div>
+      </div>
+      <aside class="detail" data-detail tabindex="-1" hidden>
+        <button type="button" class="close" data-close aria-label={t(lang, 'seller.close')} hidden>×</button>
+        <div data-slot>
+          <p class="hint">{t(lang, 'map.choose')}</p>
+          <div class="top-sellers">
+            <h2>{t(lang, 'map.top')}</h2>
+            <ol data-top></ol>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+  <section class="wrap sellers-list">
+    <div class="top">
+      <h2>{t(lang, 'map.list')}</h2>
+      <label class="field" data-search hidden>{t(lang, 'map.search')}<input type="search" name="q" autocomplete="off" /></label>
+    </div>
+    <p class="lead" data-none-list></p>
+    <div data-list>{sellers.map((s) => <SellerEntry lang={lang} seller={s} />)}</div>
+  </section>
+</Page>
+<script>
+  import '../client/map.ts';
+</script>

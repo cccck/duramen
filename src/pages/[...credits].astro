@@ -1,0 +1,41 @@
+---
+import '../styles/article.css';
+import Page from '../layouts/Page.astro';
+import { t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { asset, href, pathsFor } from '../lib/routes.ts';
+import { creditIn, getPage, getWoods, licenseIn } from '../lib/data.ts';
+import { host } from '../lib/format.ts';
+import { renderArticle } from '../lib/markdown.ts';
+
+export const getStaticPaths = () => pathsFor('credits', 'credits');
+const { lang } = Astro.props as { lang: Lang };
+const page = getPage('method', lang);
+const woods = [...getWoods()].sort((a, b) => a.names[lang].localeCompare(b.names[lang], lang));
+---
+<Page lang={lang} view="credits" title={t(lang, 'credits.title')} description={page.deck}>
+  <div class="wrap section">
+    <h1>{t(lang, 'credits.title')}</h1>
+    <div class="prose method" set:html={renderArticle(page.body, { lang }).html} />
+    <h2 id="photos">{t(lang, 'credits.photos')}</h2>
+    <p class="lead">{t(lang, 'credits.photos.text')}</p>
+    <ul>
+      {woods.map((w) => Object.keys(w.photos).length > 0 && (
+        <li>
+          <h3><a href={href(lang, 'wood', w.id)}>{w.names[lang]}</a></h3>
+          {Object.entries(w.photos).map(([kind, p]) => p && (
+            <p><a href={p.page} rel="noopener external"><img src={asset(`${p.base}-${Math.min(...p.widths)}.webp`)} alt={p.alt[lang]} width="96" height="64" loading="lazy" decoding="async" /></a><span><strong>{t(lang, `photo.${kind}` as UiKey)}.</strong> {creditIn(p.credit, lang)}, {p.licenseUrl ? <a href={p.licenseUrl} rel="noopener external">{licenseIn(p.license, lang)}</a> : licenseIn(p.license, lang)}. {host(p.page)}</span></p>
+          ))}
+        </li>
+      ))}
+    </ul>
+  </div>
+</Page>
+<style>
+  h1 { margin-bottom: 2rem; }
+  .method { margin-bottom: 3.5rem; }
+  .lead { margin-top: 0.75rem; }
+  ul { list-style: none; columns: 3 19rem; column-gap: 2.5rem; margin-top: 2rem; }
+  li { break-inside: avoid; padding-bottom: 1.5rem; }
+  li p { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 0.8rem; margin-top: 0.6rem; font-size: 0.8125rem; line-height: 1.4; }
+  img { width: 6rem; height: 4rem; object-fit: cover; }
+</style>

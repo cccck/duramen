@@ -1,0 +1,44 @@
+---
+/** What a sales person needs in front of a customer. */
+import { t, type Lang } from '../lib/i18n.ts';
+import { href } from '../lib/routes.ts';
+import type { WoodText } from '../lib/data.ts';
+
+interface Props { lang: Lang; text: WoodText }
+const { lang, text } = Astro.props;
+---
+{text.sell?.length > 0 && (
+  <section class="wrap section selling" id="selling">
+    <h2>{t(lang, 'sell.title')}</h2>
+    <div class="cols">
+      <div>
+        <h3>{t(lang, 'sell.arguments')}</h3>
+        <ul>{text.sell.map((s) => <li>{s}</li>)}</ul>
+        {text.refuse && <div class="refuse"><h3>{t(lang, 'sell.refuse')}</h3><p>{text.refuse}</p></div>}
+      </div>
+      {text.claims?.length > 0 && <div>
+        <h3>{t(lang, 'sell.claims')}</h3>
+        <dl>{text.claims.map((c) => <div><dt>{c.issue}</dt><dd>{c.text}</dd></div>)}</dl>
+      </div>}
+      {text.instead?.length > 0 && <div>
+        <h3>{t(lang, 'sell.instead')}</h3>
+        <dl>{text.instead.map((x) => <div><dt>{x.id ? <a href={href(lang, 'wood', x.id)}>{x.name}</a> : x.name}</dt><dd>{x.text}</dd></div>)}</dl>
+      </div>}
+    </div>
+  </section>
+)}
+<style>
+  .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 3rem; margin-top: 1.75rem; }
+  h3 { font: 700 1.0625rem/1.25 var(--sans); letter-spacing: 0; padding-bottom: 0.5rem; border-bottom: 2px solid var(--ink); }
+  ul { list-style: none; }
+  li, dl > div { padding: 0.8rem 0; border-bottom: 1px solid var(--line); }
+  li, dd { font: 400 1.0625rem/1.45 var(--serif); text-wrap: pretty; }
+  dt { font-weight: 700; line-height: 1.3; }
+  dd { margin-top: 0.2rem; }
+  .refuse { margin-top: 2rem; border: 3px solid var(--luxury); padding: 0.9rem 1.1rem 1rem; }
+  .refuse h3 { border: 0; padding: 0; }
+  .refuse p { margin-top: 0.3rem; }
+  @media (max-width: 68rem) { .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 44.01rem) and (max-width: 68rem) { .cols > :last-child { grid-column: 1 / -1; } .cols > :last-child dl { columns: 2; column-gap: 3rem; } .cols > :last-child dl > div { break-inside: avoid; } }
+  @media (max-width: 44rem) { .cols { grid-template-columns: minmax(0, 1fr); } }
+</style>

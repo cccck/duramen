@@ -1,0 +1,249 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 1.05,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 123.9,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 17.11,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 85.4,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 19510,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 5.3,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 8.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 14.0,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "very-slow",
+  "risks": [
+   "checks",
+   "end-splits"
+  ],
+  "schedule": null,
+  "s": [
+   2,
+   3,
+   4,
+   27
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "difficult",
+  "s": [
+   1,
+   2,
+   4,
+   5,
+   7,
+   8,
+   25,
+   26,
+   29
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "El palo santo (Bulnesia sarmientoi) tiene entrada propia en la lista: no declare uno por otro.",
+   "en": "Palo santo (Bulnesia sarmientoi) has its own entry on the list: do not declare one as the other.",
+   "cs": "Palo santo (Bulnesia sarmientoi) má na seznamu vlastní položku, nezaměňujte je."
+  },
+  "s": [
+   31,
+   32,
+   33
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Lignum vitae",
+   "url": "https://www.wood-database.com/lignum-vitae/"
+  },
+  {
+   "title": "S. J. Record: Lignum-vitae, Yale School of Forestry Bulletin 6 (1921)",
+   "url": "https://www.gutenberg.org/cache/epub/77763/pg77763.txt"
+  },
+  {
+   "title": "Renewable Energy World: Back to our roots, bearings at the Osage plant (2014)",
+   "url": "https://www.renewableenergyworld.com/wind-power/turbines-equipment/back-to-our-roots-the-return-of-an-old-friend-for-turbine-bearing-rehab/"
+  },
+  {
+   "title": "Hydro Leader: interview with Lignum Vitae North America (September 2021)",
+   "url": "https://hydroleadermagazine.com/lignum-vitae-llc-growing-environmentally-safe-water-lubricated-bearings-from-trees/"
+  },
+  {
+   "title": "Fine Woodworking forum: Sources for lignum vitae",
+   "url": "https://www.finewoodworking.com/forum/sources-for-lignum-vitae"
+  },
+  {
+   "title": "Lignum Vitae North America: Hydro bearings",
+   "url": "https://www.lignumvitaesolutions.com/hydro/"
+  },
+  {
+   "title": "The Wood Database: Gluing oily tropical hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Finishing exotic and tropical hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: How to tell genuine lignum vitae from Argentine lignum vitae",
+   "url": "https://www.wood-database.com/how-to-tell-genuine-lignum-vitae-from-argentine-lignum-vitae/"
+  },
+  {
+   "title": "CITESwoodID: Guaiacum spp.",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/zygguai.htm"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383: annexes of the EU wildlife trade regulation (CITES lists)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "NLWKN (Lower Saxony): Handel mit Holz, rules for trading protected woods",
+   "url": "https://nlwkn.niedersachsen.de/download/25663"
+  },
+  {
+   "title": "BearingNews: Volatile market, stable supply (May 2021)",
+   "url": "https://www.bearing-news.com/volatile-market-stable-supply-when-time-is-of-the-essence/"
+  },
+  {
+   "title": "Dertien & Duvall: Systematics of Guaiacum (Revista Mexicana de Biodiversidad, 2014)",
+   "url": "https://www.redalyc.org/pdf/425/42532096001.pdf"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2025/1093: EUDR country risk list",
+   "url": "https://www.boe.es/doue/2025/1093/L00001-00003.pdf"
+  },
+  {
+   "title": "Cuba: Non-detriment finding for Guaiacum officinale (CITES Tree Species Programme)",
+   "url": "https://cites-tsp.org/sites/default/files/project_files/2023-01/Dictamen_Gofficinale_Rev2.pdf"
+  },
+  {
+   "title": "Cuba: Non-detriment finding for Guaiacum sanctum (CITES Tree Species Programme)",
+   "url": "https://cites-tsp.org/sites/default/files/project_files/2023-01/Dictamen_Gsanctum_rev2.pdf"
+  },
+  {
+   "title": "Lignum Vitae North America: Corps of Engineers settlement on lubricants (2017)",
+   "url": "https://www.lignumvitaesolutions.com/usace-settlement-in-columbia-river-lubricant-suit-paves-the-way-for-changes-to-come-in-hydro/"
+  },
+  {
+   "title": "Rare Woods USA: Price list, June 2021",
+   "url": "https://www.rarewoodsusa.com/wp-content/uploads/2021/06/wood_06_02_2021.pdf"
+  },
+  {
+   "title": "Timberline Exotic Hardwoods (UK): Catalogue 2025",
+   "url": "https://www.exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "The Wood Database: Argentine lignum vitae",
+   "url": "https://www.wood-database.com/argentine-lignum-vitae/"
+  },
+  {
+   "title": "The Wood Database: Verawood",
+   "url": "https://www.wood-database.com/verawood/"
+  },
+  {
+   "title": "The frictional properties of lignum vitae (British Journal of Applied Physics, 1961), abstract",
+   "url": "https://doi.org/10.1088/0508-3443/12/3/308"
+  },
+  {
+   "title": "Impact resistance of oil-immersed lignum vitae (Scientific Reports, 2016)",
+   "url": "https://www.nature.com/articles/srep30090.pdf"
+  },
+  {
+   "title": "Species+ / CITES identification sheet: Guaiacum officinale",
+   "url": "https://speciesplus.net/api/v1/documents/14663"
+  },
+  {
+   "title": "The Wood Database: Preventing color changes in exotic woods",
+   "url": "https://www.wood-database.com/wood-articles/preventing-color-changes-in-exotic-woods/"
+  },
+  {
+   "title": "Hausjournal: Pockholz",
+   "url": "https://hausjournal.net/pockholz"
+  },
+  {
+   "title": "UK Integrated Online Tariff, headings 4403 and 4407 (December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "Richter & Dallwitz, Commercial Timbers: Guaiacum spp.",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/zyggu-li.htm"
+  },
+  {
+   "title": "Lignum vitae wood-derived composites for high lubricating performance (Journal of Cleaner Production, 2023), manuscript",
+   "url": "https://eprints.whiterose.ac.uk/203135/1/Manuscript-JCLP.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

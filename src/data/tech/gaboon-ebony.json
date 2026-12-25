@@ -1,0 +1,261 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.82,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 158.1,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 16.89,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 76.3,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 17,
+   "s": [
+    3
+   ]
+  },
+  "janka_n": {
+   "v": 13700,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 8.3,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 11.2,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 19.6,
+   "s": [
+    1
+   ]
+  },
+  "fsp_pct": {
+   "v": 29,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   1
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": null,
+  "useClass": 4,
+  "s": [
+   2
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "end-splits",
+   "warp"
+  ],
+  "schedule": "CIRAD 7 (45 °C / 83 % → 65 °C / 29 %)",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   8
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   18
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Diapasones y clavijas ya labrados: 9209.",
+   "en": "Shaped fingerboards and pegs: 9209.",
+   "cs": "Opracované hmatníky a kolíčky: 9209."
+  },
+  "s": [
+   28,
+   29,
+   30,
+   31
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Gaboon ebony",
+   "url": "https://www.wood-database.com/gaboon-ebony/"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ITTO, ATIBT, 2017), pages 25 and 51-53",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "PROTA: Diospyros crassiflora",
+   "url": "https://plantuse.plantnet.org/en/Diospyros_crassiflora_(PROTA)"
+  },
+  {
+   "title": "Rare Woods USA (dealer): Gabon ebony, pieces and prices, opened 23 December 2026",
+   "url": "https://www.rarewoodsusa.com/species/ebony-gabon/"
+  },
+  {
+   "title": "Rare Woods USA: grading system",
+   "url": "https://www.rarewoodsusa.com/grading-system/"
+  },
+  {
+   "title": "Drvna industrija 61 (3), 2010: African ebony",
+   "url": "https://hrcak.srce.hr/file/93661"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz, Hamburg): black ebonies of Africa and Madagascar",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/ebedi-bl.htm"
+  },
+  {
+   "title": "Riwoods catalogue 2023 (wood for instrument makers)",
+   "url": "https://riwoods.com/img/cms/Cataloghi/ing-2023.pdf"
+  },
+  {
+   "title": "The Wood Database: Gluing oily tropical hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Finishing exotic and tropical hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Preventing color changes in exotic woods",
+   "url": "https://www.wood-database.com/wood-articles/preventing-color-changes-in-exotic-woods/"
+  },
+  {
+   "title": "The Wood Database: East Indian rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, annexes to the wildlife trade rules",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Taylor Guitars: Sustainable ebony",
+   "url": "https://www.taylorguitars.com/about/sustainable-ebony"
+  },
+  {
+   "title": "Deblauwe 2021: review of the Central African forest ebony (Forest Ecology and Management 481)",
+   "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/826ef83e-8450-4020-912d-b3b84457408b/content"
+  },
+  {
+   "title": "Hearne Hardwoods (dealer): lumber price list, opened 23 December 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "ATIBT: Ebony Project annual report 2025",
+   "url": "https://www.atibt.org/en/news/13808/ebony-project-annual-report-2025-restoration-at-scale-science-breakthroughs-and-a-new-phase-of-impact-measurement"
+  },
+  {
+   "title": "Fine Woodworking: Woodworking with ebony (Garrett Hack's advice, 2012)",
+   "url": "https://www.finewoodworking.com/2012/09/13/woodworking-with-ebony"
+  },
+  {
+   "title": "Naturalis Biodiversity Center, Nature Today: wood anatomy of ebony (2020)",
+   "url": "https://www.naturetoday.com/intl/en/nature-reports/message/?msg=26899"
+  },
+  {
+   "title": "Fijnhout Drenthe (dealer): African ebony, sizes, opened 23 December 2026",
+   "url": "https://fijnhoutdrenthe.nl/produkt/ebben-afrikaans/"
+  },
+  {
+   "title": "Sonowood: densified wood for string instruments",
+   "url": "https://sonowood.swisswoodsolutions.ch/en/products/violin-making"
+  },
+  {
+   "title": "The Wood Database: Ebony, dark outlook for dark woods?",
+   "url": "https://www.wood-database.com/ebony-dark-outlook-dark-woods/"
+  },
+  {
+   "title": "Commercial timbers (Hamburg): Dalbergia melanoxylon",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/papdamel.htm"
+  },
+  {
+   "title": "The Wood Database: African blackwood",
+   "url": "https://www.wood-database.com/african-blackwood/"
+  },
+  {
+   "title": "IUCN category of Diospyros crassiflora (GBIF)",
+   "url": "https://api.gbif.org/v1/species/4070878/iucnRedListCategory"
+  },
+  {
+   "title": "West Penn Hardwoods (dealer): Ebony, opened 23 December 2026",
+   "url": "https://wphardwoods.com/species/ebony"
+  },
+  {
+   "title": "UK Integrated Online Tariff: headings 4407 and 4408, opened 23 December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "UK tariff, chapter 44 with its legal notes",
+   "url": "https://www.trade-tariff.service.gov.uk/chapters/44"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

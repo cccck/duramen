@@ -1,0 +1,97 @@
+{
+ "id": "zitan",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "red sanders",
+  "red sandalwood",
+  "rakta chandana",
+  "yerra chandanam",
+  "tzu-t'an",
+  "Kaliaturholz",
+  "sándalo rojo",
+  "saunderswood",
+  "shitan"
+ ],
+ "countries": [
+  "IN"
+ ],
+ "plantations": [
+  "IN"
+ ],
+ "density": {
+  "min": 770,
+  "max": 1200,
+  "typical": 1010
+ },
+ "janka": 13080,
+ "durability": null,
+ "stability": null,
+ "workability": null,
+ "shrinkage": null,
+ "uses": [
+  "furniture",
+  "carving",
+  "musical-instruments",
+  "small-objects",
+  "medicinal",
+  "heritage"
+ ],
+ "hex": [
+  "#5a1a1c",
+  "#2a1012",
+  "#9c3a22",
+  "#7a2230"
+ ],
+ "related": [
+  "huanghuali",
+  "siamese-rosewood",
+  "sandalwood",
+  "padauk"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": null,
+  "usdKg": [
+   43,
+   86
+  ]
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "EN",
+  "iucnYear": 2021,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Zitan",
+   "url": "https://www.wood-database.com/zitan/"
+  },
+  {
+   "title": "CITESwoodID: Pterocarpus santalinus",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabptsa.htm"
+  },
+  {
+   "title": "Commercial timbers: Pterocarpus santalinus",
+   "url": "https://www.delta-intkey.com/wood/en/www/papptsan.htm"
+  },
+  {
+   "title": "The Wood Database: China's hongmu species",
+   "url": "https://www.wood-database.com/chinas-hongmu-species/"
+  },
+  {
+   "title": "Forest Trends: China's hongmu consumption",
+   "url": "https://www.forest-trends.org/wp-content/uploads/2015/12/doc_5057.pdf"
+  },
+  {
+   "title": "Wikipedia: Santalin",
+   "url": "https://en.wikipedia.org/wiki/Santalin"
+  },
+  {
+   "title": "The Forme of Cury, about 1390 (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/cache/epub/8102/pg8102.txt"
+  }
+ ]
+}

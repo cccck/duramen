@@ -1,0 +1,232 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.89,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 130.9,
+   "s": [
+    2
+   ]
+  },
+  "crushing_mpa": {
+   "v": 70.0,
+   "s": [
+    2
+   ]
+  },
+  "shear_mpa": {
+   "v": 17.7,
+   "s": [
+    2
+   ]
+  },
+  "janka_n": {
+   "v": 8840,
+   "s": [
+    2
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 6.9,
+   "s": [
+    2
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 9.3,
+   "s": [
+    2
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 16.5,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1,
+   3
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": null,
+  "risks": [
+   "checks"
+  ],
+  "schedule": null,
+  "s": [
+   2,
+   3,
+   4,
+   5,
+   9,
+   22
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "difficult",
+  "s": [
+   1,
+   3,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Dalbergia cearensis entró en la lista de maderas tropicales del SA con la edición de 2026.",
+   "en": "Dalbergia cearensis joined the HS list of tropical woods only in the 2026 edition.",
+   "cs": "Dalbergia cearensis je na seznamu tropických dřevin HS až od vydání z roku 2026."
+  },
+  "s": [
+   26,
+   27,
+   28
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Kingwood",
+   "url": "https://www.wood-database.com/kingwood/"
+  },
+  {
+   "title": "Lima, Serpa, Sá, Mendonça, Duarte, 1996: physical and mechanical tests of ten woods of the Brazilian semi-arid region, Embrapa Comunicado Técnico 63 (Portuguese)",
+   "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/127568/1/COT63.pdf"
+  },
+  {
+   "title": "Rare Woods USA: Kingwood",
+   "url": "https://www.rarewoodsusa.com/species/kingwood/"
+  },
+  {
+   "title": "CIRAD/ITTO Tropical Timber Atlas, 2017: Rosewood Para and drying schedules",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "Kepma Guitars: the wood process",
+   "url": "https://kepmaguitarco.squarespace.com/the-kepma-wood-process"
+  },
+  {
+   "title": "CITESwoodID (Richter, Gembruch, Koch): Dalbergia cearensis",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdace.htm"
+  },
+  {
+   "title": "The Wood Database: Gluing Oily Tropical Hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Preventing Color Changes in Exotic Woods",
+   "url": "https://www.wood-database.com/preventing-color-changes-in-exotic-woods/"
+  },
+  {
+   "title": "ATIBT: technical guide for the trade in tropical veneers (French)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/ATIBT-GUIDE-TECHNIQUE-COMMERCIALISATION-PLACAGES-TROPICAUX-FR.pdf"
+  },
+  {
+   "title": "Rare Woods USA: kingwood turning squares, sizes and prices",
+   "url": "https://www.rarewoodsusa.com/product/turning-squares-kingwood/"
+  },
+  {
+   "title": "Veneer Supplies (USA): kingwood veneer in stock",
+   "url": "https://www.veneersupplies.com/categories/Raw__Wood__Veneer/Wood__Veneer__H__-__M/Kingwood__Veneer"
+  },
+  {
+   "title": "Timberline (UK): catalogue and price list, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Fine Woodworking 203 (J. Jewitt): Finishing oily woods",
+   "url": "https://www.finewoodworking.com/project-guides/finishing/finishing-oily-woods"
+  },
+  {
+   "title": "Rare Woods USA: grading system",
+   "url": "https://www.rarewoodsusa.com/grading-system/"
+  },
+  {
+   "title": "Hearne Hardwoods: price list, December 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia congestiflora (camatillo)",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabfacon.htm"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia louvelii and D. maritima (bois de rose)",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdamar.htm"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia nigra",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdani.htm"
+  },
+  {
+   "title": "The Wood Database: East Indian Rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "TRAFFIC: China's Rosewood Market Survey, 2022 (fieldwork 2018-2019)",
+   "url": "https://www.traffic.org/site/assets/files/19229/rosewood_market_full_report_final.pdf"
+  },
+  {
+   "title": "Species+: Dalbergia cearensis",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/68110/legal"
+  },
+  {
+   "title": "Bell Forest Products: Kingwood, blanks and prices",
+   "url": "https://www.bellforestproducts.com/kingwood/"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia decipularis (Brazilian tulipwood)",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdadec.htm"
+  },
+  {
+   "title": "ACSA, Campina Grande: basic density of Dalbergia cearensis from Piauí (Portuguese)",
+   "url": "https://acsa.revistas.ufcg.edu.br/acsa/index.php/ACSA/article/viewFile/1188/pdf"
+  },
+  {
+   "title": "Veneer Supplies (USA): East Indian rosewood veneer in stock",
+   "url": "https://www.veneersupplies.com/categories/Raw__Wood__Veneer/Wood__Veneer__N__-__Z/East__Indian__Rosewood__Wood__Veneer/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

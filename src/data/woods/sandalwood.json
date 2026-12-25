@@ -1,0 +1,97 @@
+{
+ "id": "sandalwood",
+ "family": "Santalaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "East Indian sandalwood",
+  "Mysore sandalwood",
+  "chandan",
+  "cendana",
+  "Australian sandalwood",
+  "waang",
+  "sándalo blanco",
+  "santal blanc",
+  "santalové dřevo",
+  "byakudan"
+ ],
+ "countries": [
+  "IN",
+  "ID",
+  "TL",
+  "AU",
+  "LK"
+ ],
+ "plantations": [
+  "AU"
+ ],
+ "density": {
+  "min": 860,
+  "max": 910,
+  "typical": 870
+ },
+ "janka": null,
+ "durability": null,
+ "stability": null,
+ "workability": 5,
+ "shrinkage": null,
+ "uses": [
+  "incense-perfume",
+  "carving",
+  "small-objects",
+  "medicinal",
+  "inlay",
+  "heritage"
+ ],
+ "hex": [
+  "#c59a62",
+  "#9a6b3c",
+  "#e6d3ae"
+ ],
+ "related": [
+  "agarwood",
+  "zitan",
+  "spanish-cedar",
+  "huanghuali"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": null,
+  "usdKg": [
+   106,
+   242
+  ]
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "VU",
+  "iucnYear": 2019,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "IWST Bangalore: Sandalwood Information System",
+   "url": "https://iwst.icfre.gov.in/database/SIS/properties.html"
+  },
+  {
+   "title": "World Agroforestry: Santalum album",
+   "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Santalum_album.PDF"
+  },
+  {
+   "title": "Wikipedia: Santalum spicatum",
+   "url": "https://en.wikipedia.org/wiki/Santalum_spicatum"
+  },
+  {
+   "title": "Science History Institute: The soapy origins of a sandalwood smuggler",
+   "url": "https://www.sciencehistory.org/stories/magazine/the-soapy-origins-of-a-sandalwood-smuggler/"
+  },
+  {
+   "title": "Wikipedia: Sandalwood",
+   "url": "https://en.wikipedia.org/wiki/Sandalwood"
+  },
+  {
+   "title": "Star of Mysore, 13 July 2026: seized sandalwood auctions, 2022 to 2026",
+   "url": "https://starofmysore.com/seized-sandalwood-auction-earns-over-rs-7-crore/"
+  }
+ ]
+}

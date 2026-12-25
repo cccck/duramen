@@ -1,0 +1,253 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.9,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 138.1,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 15.12,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 80.2,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 14370,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.2,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.1,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks"
+  ],
+  "schedule": null,
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": null,
+  "s": [
+   1,
+   2,
+   3,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Berchemia zeyheri entró en la lista de maderas tropicales del SA con la edición de 2026.",
+   "en": "Berchemia zeyheri joined the HS list of tropical woods only in the 2026 edition.",
+   "cs": "Berchemia zeyheri je na seznamu tropických dřevin HS až od vydání z roku 2026."
+  },
+  "s": [
+   32,
+   33,
+   34
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Pink ivory",
+   "url": "https://www.wood-database.com/pink-ivory/"
+  },
+  {
+   "title": "ProSono Hardwoods (South African sawmill): Red or pink ivory",
+   "url": "https://www.prosono-hardwoods.com/hardwood-species/red-or-pink-ivory/"
+  },
+  {
+   "title": "Rare Woods USA: Pink ivory, stock and prices (2026)",
+   "url": "https://www.rarewoodsusa.com/species/pink-ivory/"
+  },
+  {
+   "title": "ExoticScales: Wood drying guide for knife handles and stabilizing",
+   "url": "https://exoticscales.com/drying-guide/"
+  },
+  {
+   "title": "International Association of Penturners: Woods most prone to cracking over time",
+   "url": "https://www.penturners.org/goto/post?id=2254211"
+  },
+  {
+   "title": "Heat-treated pink ivory wood: surface properties (conference paper in Turkish, Rize, March 2023)",
+   "url": "https://avesis.yyu.edu.tr/publication/details/1cfd0bf2-54ea-4239-8bcd-43d678ce2869/oai/document.pdf"
+  },
+  {
+   "title": "Tree SA: Phyllogeiton zeyheri",
+   "url": "https://treesa.org/phyllogeiton-zeyheri/"
+  },
+  {
+   "title": "The Wood Database: Gluing oily tropical hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Preventing color changes in exotic woods",
+   "url": "https://www.wood-database.com/wood-articles/preventing-color-changes-in-exotic-woods/"
+  },
+  {
+   "title": "The Wood Database: Finishing exotic and tropical hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Hard maple",
+   "url": "https://www.wood-database.com/hard-maple/"
+  },
+  {
+   "title": "The Wood Database: Gaboon ebony",
+   "url": "https://www.wood-database.com/gaboon-ebony/"
+  },
+  {
+   "title": "Rare Woods USA: Gabon ebony, prices",
+   "url": "https://www.rarewoodsusa.com/species/ebony-gabon/"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383: annexes of the EU wildlife trade regulation (CITES lists)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2025/1093: EUDR country risk list",
+   "url": "https://www.boe.es/doue/2025/1093/L00001-00003.pdf"
+  },
+  {
+   "title": "Rare Woods USA: Pink ivory, B-grade squares",
+   "url": "https://www.rarewoodsusa.com/product/pink-ivory-b-squares-9/"
+  },
+  {
+   "title": "South African Government: Four species added to the protected trees list (March 2022)",
+   "url": "https://www.gov.za/news/media-statements/minister-barbara-creecy-updated-annual-list-tree-species-south-africa-29-mar"
+  },
+  {
+   "title": "South Africa, Government Gazette 47927: List of protected tree species (27 January 2023)",
+   "url": "https://faolex.fao.org/docs/pdf/saf216406.pdf"
+  },
+  {
+   "title": "Forest Trends: Timber legality dashboard for Mozambique (December 2024)",
+   "url": "https://forest-trends.org/wp-content/uploads/2024/12/Dashboard-Mozambique_Dec-2024_v3.pdf"
+  },
+  {
+   "title": "South Africa, Government Gazette 30183: Exemptions for protected trees and their products (24 August 2007)",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201409/30183a.pdf"
+  },
+  {
+   "title": "Rare Woods USA: Price list, June 2021",
+   "url": "https://www.rarewoodsusa.com/wp-content/uploads/2021/06/wood_06_02_2021.pdf"
+  },
+  {
+   "title": "Mozambique, Ministerial order 34/2019: Annual quotas for precious woods",
+   "url": "https://faolex.fao.org/docs/pdf/moz185285.pdf"
+  },
+  {
+   "title": "Mozambique, Order of 1 April 2016: Felling quotas for precious woods",
+   "url": "https://faolex.fao.org/docs/pdf/moz157278.pdf"
+  },
+  {
+   "title": "Mozambique, Decree 42/2017: Timber species, classes and minimum diameters",
+   "url": "https://faolex.fao.org/docs/pdf/moz213899.pdf"
+  },
+  {
+   "title": "The Wood Database: Bloodwood",
+   "url": "https://www.wood-database.com/bloodwood/"
+  },
+  {
+   "title": "Rare Woods USA: Bloodwood, prices",
+   "url": "https://www.rarewoodsusa.com/species/bloodwood/"
+  },
+  {
+   "title": "The Wood Database: Brazilian tulipwood",
+   "url": "https://www.wood-database.com/brazilian-tulipwood/"
+  },
+  {
+   "title": "Rare Woods USA: Tulipwood, prices",
+   "url": "https://www.rarewoodsusa.com/species/tulipwood/"
+  },
+  {
+   "title": "SANBI: Trees of the Year 2026, Phyllogeiton zeyheri",
+   "url": "https://www.sanbi.org/wp-content/uploads/2026/08/2026-Trees-of-the-year-Phyllogeiton-zeyheri-1.pdf"
+  },
+  {
+   "title": "UK Integrated Online Tariff, headings 4403 and 4407 (December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "TurnTex: Using Cactus Juice stabilizing resin",
+   "url": "https://turntex.com/help-center/cactus-juice-stabilizing-resources/60-using-cactus-juice"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

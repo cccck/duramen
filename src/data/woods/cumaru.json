@@ -1,0 +1,107 @@
+{
+ "id": "cumaru",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Tonka",
+  "Brazilian teak",
+  "Gaïac de Cayenne"
+ ],
+ "countries": [
+  "BR",
+  "PE",
+  "BO",
+  "CO",
+  "VE",
+  "GY",
+  "SR",
+  "GF"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 1020,
+  "max": 1120,
+  "typical": 1080
+ },
+ "janka": 14800,
+ "durability": 1,
+ "stability": 3,
+ "workability": 2,
+ "shrinkage": {
+  "radial": 5.3,
+  "tangential": 7.7
+ },
+ "uses": [
+  "decking",
+  "flooring",
+  "construction",
+  "railway-sleepers",
+  "furniture",
+  "tool-handles",
+  "turning"
+ ],
+ "hex": [
+  "#8a5a35",
+  "#a9784a",
+  "#64402a"
+ ],
+ "related": [
+  "ipe",
+  "jatoba",
+  "merbau",
+  "purpleheart"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": [
+   1850,
+   2195
+  ],
+  "retailUsdBf": [
+   8,
+   9.75
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "DD",
+  "iucnYear": 2017,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Cumaru",
+   "url": "https://www.wood-database.com/cumaru/"
+  },
+  {
+   "title": "CIRAD Tropix 5.0 sheet: Cumaru",
+   "url": "https://ecochoice.co.uk/wp-content/uploads/2023/07/Cumaru-Brazilian.pdf"
+  },
+  {
+   "title": "ATIBT/ITTO Tropical Timber Atlas",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, February 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8725&no=1"
+  },
+  {
+   "title": "Mongabay Latam: Peru's shihuahuaco exports",
+   "url": "https://es.mongabay.com/2021/06/peru-shihuahuaco-exportaciones-madera-bosques-amazonia/"
+  },
+  {
+   "title": "Ibama: non-detriment finding on cumaru (Dipteryx) in Brazil, June 2026 (large PDF)",
+   "url": "https://www.gov.br/ibama/pt-br/assuntos/biodiversidade/cites-e-comercio-exterior/arquivos/publicacoes/20260609_dipteryx_spp_defeso.pdf",
+   "lang": "pt"
+  },
+  {
+   "title": "Rare Woods USA: Cumaru, prices",
+   "url": "https://www.rarewoodsusa.com/species/cumaru/"
+  },
+  {
+   "title": "AdvantageLumber: cumaru decking and lumber, prices",
+   "url": "https://www.advantagelumber.com/cumaru.htm"
+  }
+ ]
+}

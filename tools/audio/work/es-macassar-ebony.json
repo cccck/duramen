@@ -1,0 +1,60 @@
+{
+ "key": "694227995663ba6f",
+ "seconds": 120.2,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.007,
+   "seed": 11,
+   "pace": 16.3,
+   "gap": 0.82,
+   "text": "Si alguien le ofrece un tablón de ébano de Macasar de seis centímetros de grueso, recién llegado de Indonesia, desconfíe de lo de recién llegado. De allí las tablas de este ébano salen ya cepilladas, y en sección no pasan de cuarenta centímetros cuadrados, diez por cuatro, por ejemplo. El tablón puede ser estupendo y llevar muchos años en un almacén de Europa. Entonces habrá un papel con la fecha, y usted querrá verlo antes que la madera.",
+   "heard": "Si alguien le ofrece un tablón de ébano de Macassar de 6 centímetros de grueso, recién llegado de Indonesia, desconfíe de lo de recién llegado. De allí las tablas de este ébano salen ya cepilladas y en sección no pasan de 40 centímetros cuadrados, 10 por 4, por ejemplo. El tablón puede ser estupendo y llevar muchos años en un almacén de Europa. Entonces habrá un papel con la fecha y usted querrá verlo antes que la madera."
+  },
+  {
+   "part": 1,
+   "score": 0.007,
+   "seed": 11,
+   "pace": 16.1,
+   "gap": 0.8,
+   "text": "La queja de siempre es la de los paneles que no casan. El árbol engorda poco y encima lleva mucha albura, de modo que un tronco bueno viste una habitación. Con dos troncos se visten dos habitaciones que no se parecen. Venda hojas numeradas de un solo tronco, y que el cliente le firme la foto. Si quiere forrar un hotel, hay chapa teñida de chopo que repite el dibujo hasta el último pasillo, y no pasa nada mientras en la factura ponga lo que es.",
+   "heard": "La queja de siempre es la de los paneles que no cazan. El árbol engorda poco y encima lleva mucha albura, de modo que un tronco bueno viste una habitación. Con dos troncos se visten dos habitaciones que no se parecen. Venda hojas numeradas de un solo tronco y que el cliente le firme la foto. Si quiere forrar un hotel, hay chapa teñida de chopo que repite el dibujo hasta el último pasillo. Y no pasa nada mientras en la factura ponga lo que es."
+  },
+  {
+   "part": 2,
+   "score": 0.051,
+   "seed": 11,
+   "pace": 14.5,
+   "gap": 0.8,
+   "text": "En Brno, en la República Checa, hay una pared de este ébano que hizo Mies van der Rohe para el comedor de una familia, los Tugendhat. En la guerra acabó de adorno en el bar de la Gestapo, y después hubo estudiantes de Derecho que almorzaban a su lado sin saberlo. Un historiador la vio en dos mil tres y pasó de largo. Cuenta que años más tarde soñó con ella, y que por eso volvió.",
+   "heard": "En Brenno, en la República Checa, hay una pared de este ébano que hizo Miss Van der Rohe para el comedor de una familia. Los tuvo en DAT. En la guerra, acabó de adorno en el bar de la Gestapo, y después hubo estudiantes de derecho que almorzaban a su lado sin saberlo. Un historiador la vio en 2003 y pasó de largo. Cuenta que años más tarde soñó con ella, y que por eso volvió."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.0,
+   "gap": 0.5,
+   "text": "Con el precio, un aviso. El mismo árbol da a veces una madera parda, sin negro, que se vende como Amara. Un distribuidor de Estados Unidos pide por ella cuarenta dólares el pie tablar, y setenta y cinco por la rayada. Casi la mitad de lo que se paga es, por tanto, el negro.",
+   "heard": "Con el precio, un aviso. El mismo árbol da a veces una madera parda, sin negro, que se vende como amara. Un distribuidor de Estados Unidos pide por ella 40 dólares el pie tablar y 75 por la rayada. Casi la mitad de lo que se paga es, por tanto, el negro."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.0,
+   "gap": 0.68,
+   "text": "Y dígale al carpintero que esta madera es dura y se parte como un barquillo. Taladro para cada tornillo, y los clavos, en casa.",
+   "heard": "Y dígale al carpintero que esta madera es dura y se parte como un barquillo. Taladro para cada tornillo y los clavos en casa."
+  },
+  {
+   "part": 5,
+   "score": 0.057,
+   "seed": 23,
+   "pace": 16.8,
+   "gap": 0.44,
+   "text": "Ruhlmann, el gran mueblista del art déco, se hizo un escritorio de Macasar con apoyo para el teléfono. Se ve que a él también lo llamaban los clientes a todas horas.",
+   "heard": "Ruhlman, el gran mueblista del Art Deco, se hizo un escritorio de Macassar con apoyo para el teléfono. Se ve que a él también lo llamaban los clientes a todas horas."
+  }
+ ]
+}

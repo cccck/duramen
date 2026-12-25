@@ -1,0 +1,106 @@
+{
+ "id": "bubinga",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Kevazingo",
+  "Kévazingo",
+  "Essingang",
+  "Ovang",
+  "Waka",
+  "African rosewood"
+ ],
+ "countries": [
+  "CM",
+  "GA",
+  "GQ",
+  "CG",
+  "CD",
+  "CF"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 830,
+  "max": 960,
+  "typical": 890
+ },
+ "janka": 10720,
+ "durability": 2,
+ "stability": 3,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 6.0,
+  "tangential": 8.2
+ },
+ "uses": [
+  "furniture",
+  "veneer",
+  "musical-instruments",
+  "turning",
+  "inlay",
+  "interior-panelling",
+  "knife-handles",
+  "flooring",
+  "joinery"
+ ],
+ "hex": [
+  "#8c4a3c",
+  "#6e3530",
+  "#a8675a"
+ ],
+ "related": [
+  "wenge",
+  "padauk",
+  "zebrano",
+  "indian-rosewood"
+ ],
+ "price": {
+  "band": 3,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   10.3,
+   26
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "EN",
+  "iucnYear": 2021,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database",
+   "url": "https://www.wood-database.com/bubinga/"
+  },
+  {
+   "title": "CIRAD Tropix 2026 technical sheet",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Africa/BUBINGA%202026_EN.PDF"
+  },
+  {
+   "title": "PROTA (Plant Resources of Tropical Africa): Guibourtia tessmannii",
+   "url": "https://plantuse.plantnet.org/en/Guibourtia_tessmannii_(PROTA)"
+  },
+  {
+   "title": "ISS Africa, Gabon's biggest wood scandal",
+   "url": "https://issafrica.org/enactafrica/enact-observer/can-gabons-biggest-wood-scandal-save-its-logging-sector"
+  },
+  {
+   "title": "ATIBT on kevazingo, 2024",
+   "url": "https://www.atibt.org/en/news/13551/gabon-the-exploitation-of-kevazingo-wood-is-once-again-authorized"
+  },
+  {
+   "title": "Wood Store: price list of exotic timber, valid from 1 November 2024 (Czech)",
+   "url": "https://www.palubky-rezivo.eu/exoticke-rezivo/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Timberline: timber catalogue, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  }
+ ]
+}

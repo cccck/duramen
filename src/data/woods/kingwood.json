@@ -1,0 +1,87 @@
+{
+ "id": "kingwood",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Královské dřevo",
+  "violet wood",
+  "violetta",
+  "violete",
+  "bois de violette",
+  "jacarandá-violeta",
+  "Königsholz",
+  "Veilchenholz"
+ ],
+ "countries": [
+  "BR"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 900,
+  "max": 1200,
+  "typical": 1045
+ },
+ "janka": 8840,
+ "durability": 1,
+ "stability": 2,
+ "workability": 2,
+ "shrinkage": {
+  "radial": 6.9,
+  "tangential": 9.3
+ },
+ "uses": [
+  "inlay",
+  "veneer",
+  "furniture",
+  "turning",
+  "small-objects",
+  "heritage"
+ ],
+ "hex": [
+  "#4b2436",
+  "#2a141f",
+  "#7a4652"
+ ],
+ "related": [
+  "brazilian-rosewood",
+  "purpleheart",
+  "snakewood",
+  "cocobolo"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   95,
+   110
+  ],
+  "usdKg": [
+   7.9,
+   10
+  ]
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "NT",
+  "iucnYear": 2021,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Kingwood",
+   "url": "https://www.wood-database.com/kingwood/"
+  },
+  {
+   "title": "Getty, French Rococo Ebenisterie, cat. 8",
+   "url": "https://www.getty.edu/publications/rococo/catalogue/8/"
+  },
+  {
+   "title": "Getty, French Rococo Ebenisterie, cat. 21",
+   "url": "https://www.getty.edu/publications/rococo/catalogue/21/"
+  },
+  {
+   "title": "Wikipedia: Kingwood",
+   "url": "https://en.wikipedia.org/wiki/Kingwood_(wood)"
+  }
+ ]
+}

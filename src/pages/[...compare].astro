@@ -1,0 +1,169 @@
+---
+import Page from '../layouts/Page.astro';
+import { num, t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { asset, href, pathsFor } from '../lib/routes.ts';
+import { PROPERTIES, getWoods, sortWoods, valueOf, type Property, type Wood } from '../lib/data.ts';
+import { durabilityIsEstimate, getTech, type FigureKey } from '../lib/tech.ts';
+
+export const getStaticPaths = () => pathsFor('compare', 'compare');
+const { lang } = Astro.props as { lang: Lang };
+const woods = getWoods();
+const first: Property = 'janka';
+const top = { density: Math.max(...woods.map((w) => w.density.typical ?? 0)), janka: Math.max(...woods.map((w) => w.janka ?? 0)) };
+const unit = { density: 'kg/m³', janka: 'N' } as Partial<Record<Property, string>>;
+
+/** Longer bar = more of the property. EN 350 counts down, so class 1 gets the longest bar. */
+function bar(w: Wood, p: Property): { size: number; text: string; sort: number | '' } {
+  const v = valueOf(w, p);
+  if (v === null) return { size: 0, text: t(lang, 'prop.unknown'), sort: '' };
+  if (p === 'density' || p === 'janka') return { size: v / top[p], text: `${num(lang, v)} ${unit[p]}`, sort: v };
+  if (p === 'durability') return { size: (6 - v) / 5, text: t(lang, `durability.${Math.round(v)}` as UiKey) + (durabilityIsEstimate(w) ? ` ${t(lang, 'durability.estimate.short')}` : ''), sort: 6 - v };
+  return { size: v / 5, text: t(lang, `${p === 'price' ? 'price' : 'rating'}.${v}` as UiKey), sort: v };
+}
+const attributes = (w: Wood) => Object.fromEntries(PROPERTIES.flatMap((p) => { const b = bar(w, p); return [[`data-${p}`, b.sort], [`data-${p}-size`, (b.size * 100).toFixed(1)], [`data-${p}-text`, b.text]]; }));
+const rows = sortWoods(woods, first, 'desc');
+
+/** The table: every column belongs to one of three groups, shown one group at a time. */
+interface Cell { text: string; sort: number | string }
+interface Column { group: 'basic' | 'strength' | 'process'; key: string; label: string; unit?: string; cell: (w: Wood) => Cell }
+const none: Cell = { text: '–', sort: '' };
+const sheets = new Map(woods.map((w) => [w.id, getTech(w.id)]));
+const figure = (key: FigureKey, label: UiKey, unit: string, digits = 0): Column => ({
+  group: 'strength', key, label: t(lang, label), unit,
+  cell: (w) => { const f = sheets.get(w.id)?.figures[key]; return f ? { text: num(lang, f.v, digits, true), sort: f.v } : none; },
+});
+const worded = (key: string, label: UiKey, order: string[], prefix: string, read: (w: Wood) => string | number | null | undefined): Column => ({
+  group: 'process', key, label: t(lang, label),
+  cell: (w) => { const v = read(w); return v === null || v === undefined ? none : { text: t(lang, `${prefix}.${v}` as UiKey), sort: order.indexOf(String(v)) + 1 }; },
+});
+const columns: Column[] = [
+  ...PROPERTIES.map((p): Column => ({ group: 'basic', key: p, label: t(lang, `prop.${p}`), cell: (w) => bar(w, p) })),
+  { group: 'basic', key: 'cites', label: 'CITES', cell: (w) => ({ text: w.legal.cites ?? '–', sort: w.legal.cites ? 4 - w.legal.cites.length : 0 }) },
+  figure('mor_mpa', 'compare.mor', 'MPa'),
+  figure('moe_gpa', 'compare.moe', 'GPa', 1),
+  figure('crushing_mpa', 'compare.crushing', 'MPa'),
+  figure('brinell_nmm2', 'compare.brinell', 'N/mm²'),
+  figure('shrink_r_pct', 'compare.shrink.r', '%', 1),
+  figure('shrink_t_pct', 'compare.shrink.t', '%', 1),
+  { group: 'strength', key: 'ratio', label: t(lang, 'tech.ratio'), cell: (w) => { const f = sheets.get(w.id)?.figures; const [r, x] = [f?.shrink_r_pct?.v, f?.shrink_t_pct?.v]; return r && x ? { text: num(lang, x / r, 1, true), sort: x / r } : none; } },
+  worded('speed', 'tech.speed', ['very-slow', 'slow', 'medium', 'fast'], 'tech.speed', (w) => sheets.get(w.id)?.drying.speed),
+  worded('blunting', 'tech.blunting', ['low', 'moderate', 'high', 'severe'], 'tech.blunting', (w) => sheets.get(w.id)?.machining.blunting),
+  worded('gluing', 'tech.gluing', ['difficult', 'care', 'good'], 'tech.gluing', (w) => sheets.get(w.id)?.machining.gluing),
+  worded('bending', 'tech.bending', ['unsuitable', 'poor', 'moderate', 'good', 'very-good'], 'tech.bending', (w) => sheets.get(w.id)?.machining.bending),
+  worded('treat', 'compare.treat', ['4', '3', '2', '1'], 'tech.treat', (w) => sheets.get(w.id)?.durability.treatHeart),
+  worded('use', 'compare.use', ['1', '2', '3', '4', '5'], 'tech.use', (w) => sheets.get(w.id)?.durability.useClass),
+  { group: 'process', key: 'hs', label: t(lang, 'compare.hs'), cell: (w) => { const code = sheets.get(w.id)?.hs.sawn; return code ? { text: code, sort: Number(code.replace(/\D/g, '').padEnd(6, '0').slice(0, 6)) } : none; } },
+];
+const GROUPS = ['basic', 'strength', 'process'] as const;
+const byName = [...woods].sort((a, b) => a.names[lang].localeCompare(b.names[lang], lang));
+---
+<Page lang={lang} view="compare" title={t(lang, 'compare.title')} description={t(lang, 'compare.lead')}>
+  <div class="wrap head">
+    <h1>{t(lang, 'compare.title')}</h1>
+    <p class="lead">{t(lang, 'compare.lead')}</p>
+  </div>
+  <div class="wrap" data-compare style={`--sink-share:${(1000 / top.density).toFixed(4)}`}>
+    <fieldset class="tabs filters" hidden>
+      <legend class="visually-hidden">{t(lang, 'compare.property')}</legend>
+      {PROPERTIES.map((p) => <label><input type="radio" name="property" value={p} checked={p === first} /><span>{t(lang, `prop.${p}`)}</span></label>)}
+    </fieldset>
+    {PROPERTIES.map((p) => <p class="help" data-help={p} hidden={p !== first}>{t(lang, `prop.${p}.help`)}</p>)}
+    <ol class="bars" data-bars data-show={first}>
+      {rows.map((w) => {
+        const b = bar(w, first);
+        return (
+          <li data-tier={w.tier} data-id={w.id} {...attributes(w)}>
+            <a href={href(lang, 'wood', w.id)}>
+              <span class="name">{w.names[lang]}</span>
+              <span class="track"><span class="bar" style={`width:${(b.size * 100).toFixed(1)}%;background-color:${w.hex[0]};${w.photos.grain ? `background-image:url(${asset(`/photos/${w.id}/bar.webp`)})` : ''}`}></span></span>
+              <span class="value">{b.text}</span>
+            </a>
+          </li>
+        );
+      })}
+      <li class="sink" aria-hidden="true"><span>{t(lang, 'compare.sink')}</span></li>
+    </ol>
+  </div>
+  <section class="table-band">
+    <div class="wrap section">
+      <h2>{t(lang, 'compare.table')}</h2>
+      <div class="choose">
+        <fieldset class="tabs groups" hidden>
+          <legend class="visually-hidden">{t(lang, 'compare.group')}</legend>
+          {GROUPS.map((g, i) => <label><input type="radio" name="group" value={g} checked={i === 0} /><span>{t(lang, `compare.group.${g}`)}</span></label>)}
+        </fieldset>
+        <p class="small hint" hidden>{t(lang, 'compare.table.hint')}</p>
+      </div>
+      <div class="scroll" tabindex="0" role="region" aria-label={t(lang, 'compare.table')}>
+        <table data-table>
+          <thead><tr>
+            <th scope="col" data-key="name" aria-sort="ascending"><span>{t(lang, 'prop.name')}</span></th>
+            {columns.map((c) => <th scope="col" data-key={c.key} data-group={c.group}><span>{c.label}</span>{c.unit && <small>{c.unit}</small>}</th>)}
+          </tr></thead>
+          <tbody>
+            {byName.map((w) => (
+              <tr data-tier={w.tier}>
+                <th scope="row" data-value={w.names[lang]}><a href={href(lang, 'wood', w.id)}>{w.names[lang]}</a></th>
+                {columns.map((c) => { const { text, sort } = c.cell(w); return <td data-group={c.group} data-value={sort} class={sort === '' ? 'unknown' : undefined}>{text}</td>; })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</Page>
+<style>
+  .head { padding-block: clamp(2rem, 5vw, 3.5rem) 1.75rem; display: grid; gap: 1rem; }
+  .tabs { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .tabs:not([hidden]) { display: flex; }
+  .tabs input { position: absolute; opacity: 0; }
+  .tabs span { display: grid; place-items: center; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 3px; background: var(--sheet); box-shadow: inset 0 0 0 1px var(--ink-3); font-weight: 600; cursor: pointer; }
+  .tabs input:checked + span { background: var(--ink); color: var(--sheet); }
+  .tabs input:focus-visible + span { outline: 3px solid var(--precious); outline-offset: 2px; }
+  .help { padding-block: 1rem 1.25rem; max-width: 46rem; color: var(--ink-2); }
+  .bars { list-style: none; position: relative; padding-bottom: 4rem; --name: 13rem; --value: 9.5rem; }
+  .bars a { display: grid; grid-template-columns: var(--name) minmax(0, 1fr) var(--value); gap: 1rem; align-items: center; min-height: 1.75rem; text-decoration: none; }
+  .bars a:hover { background: var(--sheet); }
+  .bars a:hover .name { text-decoration: underline; }
+  .name { font-size: 0.9375rem; font-weight: 600; line-height: 1.15; }
+  .track { display: block; }
+  .bar { display: block; height: 1.25rem; min-width: 2px; border-radius: 0 3px 3px 0; background-size: auto 100%; transition: width 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); box-shadow: 0 0 0 1px rgb(0 0 0 / 0.12); }
+  .value { font-size: 0.875rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sink { display: none; position: absolute; top: 0; bottom: 4rem; left: calc(var(--name) + 1rem + (100% - var(--name) - var(--value) - 2rem) * var(--sink-share)); border-left: 2px dashed var(--ink); pointer-events: none; }
+  .bars[data-show='density'] .sink { display: block; }
+  .sink span { position: absolute; top: 100%; left: 0; width: max-content; max-width: 10rem; padding-top: 0.3rem; font-size: 0.8125rem; font-weight: 600; line-height: 1.2; }
+  .table-band { background: var(--sheet); }
+  .choose { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; margin-top: 1.25rem; }
+  .scroll { overflow-x: auto; margin-top: 1.25rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 60rem; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+  table[data-show='basic'] [data-group]:not([data-group='basic']), table[data-show='strength'] [data-group]:not([data-group='strength']), table[data-show='process'] [data-group]:not([data-group='process']) { display: none; }
+  thead th { text-align: left; border-bottom: 2px solid var(--ink); padding: 0.5rem 1rem 0.5rem 0; vertical-align: bottom; line-height: 1.25; }
+  thead small { display: block; font-weight: 400; color: var(--ink-2); }
+  tbody th { text-align: left; font-weight: 600; }
+  tbody th, td { padding: 0.5rem 1rem 0.5rem 0; border-bottom: 1px solid var(--line-soft); }
+  tbody tr:hover { background: var(--paper); }
+  tbody th, thead th:first-child { position: sticky; left: 0; background: var(--sheet); }
+  tbody tr:hover th { background: var(--paper); }
+  .unknown { color: var(--ink-3); }
+  thead :global(button) { all: unset; cursor: pointer; font-weight: 700; }
+  thead :global(button:hover) { text-decoration: underline; }
+  thead :global(button:focus-visible) { outline: 3px solid var(--precious); }
+  thead th[aria-sort='ascending'] :global(button)::after { content: ' ↑'; }
+  thead th[aria-sort='descending'] :global(button)::after { content: ' ↓'; }
+  @media (forced-colors: active) { .tabs input:checked + span { border: 3px solid Highlight; } .bar { forced-color-adjust: none; } }
+  @media print { .choose { display: none; } .scroll { overflow: visible; } table { min-width: 0; font-size: 8pt; } tbody th { position: static; } thead :global(button) { display: contents; } }
+  @media (max-width: 44rem) {
+    .bars { --name: 0rem; --value: 0rem; }
+    thead th:first-child { width: 8rem; min-width: 8rem; }
+    .bars a { grid-template-columns: minmax(0, 1fr) auto; gap: 0.15rem 1rem; padding: 0.45rem 0; }
+    .track { grid-column: 1 / -1; grid-row: 2; }
+    .sink { left: calc(100% * var(--sink-share)); }
+    .sink span { left: auto; right: 0; }
+    .value { position: relative; z-index: 1; padding-left: 0.5rem; background: var(--paper); }
+    .bars a:hover .value { background: var(--sheet); }
+  }
+</style>
+<script>
+  import '../client/compare.ts';
+</script>

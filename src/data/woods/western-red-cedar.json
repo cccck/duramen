@@ -1,0 +1,116 @@
+{
+ "id": "western-red-cedar",
+ "family": "Cupressaceae",
+ "kind": "softwood",
+ "tradeNames": [
+  "WRC",
+  "cedro rojo occidental",
+  "cedro rojo del oeste",
+  "cedro rojo de Canadá",
+  "tuya gigante",
+  "Red Cedar",
+  "Rotzeder",
+  "Riesenlebensbaum",
+  "cèdre rouge de l'Ouest",
+  "giant arborvitae",
+  "zerav obrovský"
+ ],
+ "countries": [
+  "CA",
+  "US"
+ ],
+ "plantations": [
+  "GB",
+  "IE",
+  "NZ",
+  "FR"
+ ],
+ "density": {
+  "min": 360,
+  "max": 390,
+  "typical": 370
+ },
+ "janka": 1560,
+ "durability": 2,
+ "stability": 5,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 2.4,
+  "tangential": 5.0
+ },
+ "uses": [
+  "cladding",
+  "decking",
+  "joinery",
+  "construction",
+  "interior-panelling",
+  "boatbuilding",
+  "musical-instruments",
+  "carving",
+  "heritage",
+  "small-objects"
+ ],
+ "hex": [
+  "#a8623d",
+  "#c98d63",
+  "#74402a"
+ ],
+ "related": [
+  "hinoki",
+  "european-larch",
+  "spanish-cedar",
+  "ipe"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": [
+   544,
+   1240
+  ],
+  "retailUsdBf": [
+   7,
+   11
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2013,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Western Red Cedar",
+   "url": "https://www.wood-database.com/western-red-cedar/"
+  },
+  {
+   "title": "Teknos technical sheet: Western red cedar",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/brochures/wood-brochures/wood-tds/western-red-cedar_02_en.pdf"
+  },
+  {
+   "title": "Forintek Canada and Western Red Cedar Lumber Association: Growth, properties and uses of western red cedar (2004)",
+   "url": "https://cdn.esi.info/Docs/88963_1614869462725.pdf"
+  },
+  {
+   "title": "NBS Source: carbon-neutral British western red cedar cladding",
+   "url": "https://source.thenbs.com/product/western-red-cedar-carbon-neutral-timber-cladding/uEtZ5R9jejvcC2ykVUqX5n"
+  },
+  {
+   "title": "USFS fact sheet on redcedar dieback, December 2025",
+   "url": "https://research.fs.usda.gov/sites/default/files/2025-12/pnw-western_redcedar_fact_sheet_-_update_2.pdf"
+  },
+  {
+   "title": "Government of British Columbia: softwood lumber trade with the US",
+   "url": "https://www2.gov.bc.ca/gov/content/industry/forestry/competitive-forest-industry/softwood-lumber-trade-with-the-u-s"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Rare Woods USA: Western red cedar, prices",
+   "url": "https://www.rarewoodsusa.com/species/cedar-western-red/"
+  }
+ ]
+}

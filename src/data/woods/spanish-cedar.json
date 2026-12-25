@@ -1,0 +1,120 @@
+{
+ "id": "spanish-cedar",
+ "family": "Meliaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Cedrela vonná",
+  "Cedro",
+  "Cedro español",
+  "Cedro rosa",
+  "Cedro amargo",
+  "Cedro colorado",
+  "Cigar-box cedar"
+ ],
+ "countries": [
+  "MX",
+  "GT",
+  "HN",
+  "NI",
+  "CR",
+  "CO",
+  "EC",
+  "PE",
+  "BO",
+  "BR",
+  "CU",
+  "GY"
+ ],
+ "plantations": [
+  "GH"
+ ],
+ "density": {
+  "min": 450,
+  "max": 600,
+  "typical": 470
+ },
+ "janka": 2670,
+ "durability": 2,
+ "stability": 4,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 4.1,
+  "tangential": 6.2
+ },
+ "uses": [
+  "cigar-boxes",
+  "furniture",
+  "doors-windows",
+  "joinery",
+  "musical-instruments",
+  "boatbuilding",
+  "veneer",
+  "interior-panelling",
+  "carving",
+  "cladding"
+ ],
+ "hex": [
+  "#b57650",
+  "#cf9a72",
+  "#8d5336"
+ ],
+ "related": [
+  "mahogany",
+  "western-red-cedar",
+  "sapele",
+  "sandalwood"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   9,
+   12
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "VU",
+  "iucnYear": 2017,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Spanish Cedar",
+   "url": "https://www.wood-database.com/spanish-cedar/"
+  },
+  {
+   "title": "CIRAD Tropix 5.0 sheet: Cedro",
+   "url": "https://ecochoice.co.uk/wp-content/uploads/2023/07/Cedro-Brazilian.pdf"
+  },
+  {
+   "title": "ATIBT/ITTO Tropical Timber Atlas",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "Wikipedia: Cedrela odorata",
+   "url": "https://en.wikipedia.org/wiki/Cedrela_odorata"
+  },
+  {
+   "title": "PNAS 2012: oxygen isotopes in Cedrela tree rings",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479466/"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Timberline: timber catalogue, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Rare Woods USA: Spanish cedar, prices",
+   "url": "https://www.rarewoodsusa.com/species/cedar-spanish/"
+  }
+ ]
+}

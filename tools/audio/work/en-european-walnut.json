@@ -1,0 +1,51 @@
+{
+ "key": "8e3d205e2a9bf3b6",
+ "seconds": 127.2,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.047,
+   "seed": 11,
+   "pace": 15.1,
+   "gap": 0.64,
+   "text": "The phone rings in January. The table was perfect when it left in October, and now there's a gap down the middle you could post a letter through. Nobody lied to anybody. The boards were sold as kiln dried, and so they were, to fourteen per cent. In a heated house they want to be nearer eight, and on the way down a board five inches wide loses about two millimetres. Lay six of those side by side and you have your letter box.",
+   "heard": "The phone rings in January. The table was perfect when it left in October, and now there's a gap down the middle you could post a letter through. Nobody lied to anybody. The boards were sold as kiln-dried, and so they were to 14%. In a heated house, they want to be nearer 8, and on the way down a board 5 inches wide loses about 2mm. Lay six of those side by side, and you have your letterbox."
+  },
+  {
+   "part": 1,
+   "score": 0.007,
+   "seed": 11,
+   "pace": 14.7,
+   "gap": 0.82,
+   "text": "European walnut catches people out like that. French walnut, Turkish walnut, Circassian walnut, they're all the same species, and the name is mostly a weather forecast for the colour. Turkish does tell you something extra. Turkey stopped letting walnut logs and boards out of the country back in nineteen seventy-four, and Ukraine followed. So whoever offers you Turkish boards has a story to tell. Hear it before you pay.",
+   "heard": "European walnut catches people out like that. French walnut, Turkish walnut, Circassian walnut. They're all the same species, and the name is mostly a weather forecast for the color. Turkish does tell you something extra. Turkey stopped letting walnut logs and boards out of the country back in 1974, and Ukraine followed. So whoever offers you Turkish boards has a story to tell. Hear it before you pay."
+  },
+  {
+   "part": 2,
+   "score": 0.061,
+   "seed": 11,
+   "pace": 14.5,
+   "gap": 0.48,
+   "text": "Prices are just as jumpy. At one Austrian sale in January twenty twenty-six the best walnut log made more than two thousand two hundred euros a cubic metre. The worst made sixty. A tree that grew up beside a farmhouse may well have had something hammered into it.",
+   "heard": "Prices are just as jumpy. At one Austrian sale in January 2026, the best walnut log made more than 2,200 euros a cubic metre. The worst made 60. A tree that grew up beside a farmhouse may well have had something hammered into it."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.0,
+   "gap": 0.84,
+   "text": "And the dearest part of all, you never see growing. Those clouds on the dashboard of a very expensive English car come from the root, and the tree may be half American. They dig it out, soak the stump for days and peel it like a potato. One of the car makers says it sometimes refuses seven sheets out of ten. Remember that the next time somebody sends a pack back to you.",
+   "heard": "And the dearest part of all, you never see growing. Those clouds on the dashboard of a very expensive English car come from the root, and the tree may be half American. They dig it out, soak the stump for days, and peel it like a potato. One of the car makers says it sometimes refuses seven sheets out of ten. Remember that the next time somebody sends a pack back to you."
+  },
+  {
+   "part": 4,
+   "score": 0.014,
+   "seed": 11,
+   "pace": 14.9,
+   "gap": 1.06,
+   "text": "In the mountains of Kyrgyzstan there's a village with a walnut forest around it, and they'll tell you that Churchill sent guns to Stalin and got walnut in return, for the insides of Rolls-Royces. It's a lovely story with no paper behind it. The nuts are real enough. One trader up there used to take in as much as fifteen tonnes a day. Now it's three or four.",
+   "heard": "In the mountains of Kyrgyzstan, there's a village with a walnut forest around it, and they'll tell you that Churchill sent guns to Stalin and got walnut in return, for the insides of Rolls Royces. It's a lovely story with no paper behind it, the nuts are real enough, one trader up there used to take in as much as 15 tons a day. Now it's three or four."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "key": "acf4594f23d99a96",
+ "seconds": 134.6,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.01,
+   "seed": 11,
+   "pace": 14.1,
+   "gap": 0.62,
+   "text": "Ve střední Africe se k sapeli chodí asi tak, jako se u nás chodí na houby. Na listech tam žijí housenky, jsou prý výborné a vzrostlý strom jich dá za rok kolem jedenácti kilogramů. Potíž je, že vzrostlý strom se líbí i dřevařům. V Kamerunu už mají skoro tři čtvrtiny stromů, ke kterým lidé chodí pro jídlo, velikost na pokácení.",
+   "heard": "Ve střední Africe se k sapeli chodí asi tak, jako se u nás chodí na houby. Na listech tam žijí hausenky. Jsou prý výborné a vzrostlý strom jich dá za rok kolem jedenácti kilogramů. Potíž je, že vzrostlý strom se líbí i dřevařům. V Kamerunu už mají skoro tři čtvrtiny stromů, ke kterým lidé chodí pro jídlo, velikost na pokácení."
+  },
+  {
+   "part": 1,
+   "score": 0.045,
+   "seed": 11,
+   "pace": 13.8,
+   "gap": 0.56,
+   "text": "K vám pak takový strom dorazí jako prkno a za měsíc volá truhlář, že se mu kroutí dveřní vlysy. Než padne slovo reklamace, zeptejte se na řez. Prkno řezané na čtvrť je užší, v sušárně leží mnohem déle a potom zůstane rovné. To druhé je široké, levnější a má vlastní hlavu. A zeptejte se, kolik mají v dílně stupňů. Dřevo s patnácti procenty vlhkosti se ve vytopené místnosti začne hýbat, i kdyby na něm bylo zlaté razítko.",
+   "heard": "Ka vám pak takový strom dorazí jako prkno. A za měsíc volá truhlář, že se mu kroutí dveřní vlisy. Než padne slovo reklamace. Zeptejte se na řez. Prkno řezané na čtvrt je užší. Sušárně leží mnohem déle a potom zůstane rovné. To druhé je široké, levnější a má vlastní hlavu. A zeptejte se, kolik mají v dílně stupňů. Dřevo z 15% vlhkosti se ve vytopené místnosti začne hýbat, I kdyby na něm bylo zlaté razítko."
+  },
+  {
+   "part": 2,
+   "score": 0.03,
+   "seed": 11,
+   "pace": 12.9,
+   "gap": 1.02,
+   "text": "Zákazníka možná napadne, že to vůbec není sapeli. Může mít pravdu. Sipo vypadá úplně stejně. Seřízněte čelo žiletkou a pod lupou spočítejte póry ve čtverečku o straně půl centimetru. Když jich je přes dvě stě, sipo to není. Když jich není ani sto padesát, nemáte v ruce sapeli a první podezřelý je právě sipo.",
+   "heard": "Zákazníka možná napadne, že to vůbec není sapely. Může mít pravdu. Sipo vypadá úplně stejně. Seřízněte čelo žiletkou a pod lupou spočítejte půry ve čtverečku o straně půl centimetru. Když jich je přes dvěstě, sipo to není. Když jich není ani 150, nemáte v ruce sapely a první podezřelý je právě sipo."
+  },
+  {
+   "part": 3,
+   "score": 0.095,
+   "seed": 11,
+   "pace": 14.0,
+   "gap": 0.56,
+   "text": "Zlobit se kvůli tomu nemusí, sipo se kroutí méně a v prosinci dva tisíce dvacet šest bylo o pár eur levnější. V jednom muzeu u Bruselu mají kánoi dlouhou asi dvaadvacet metrů, ke které znalec napsal sapeli, a dnešní katalog tvrdí sipo.",
+   "heard": "Zlobit se kvůli tomu nemusí, Sipo se kroutí méně a v prosinci 2026 bylo o pár eur levnější. V jednom muzeu u Bruselu mají kánoji dlouhou asi 22 metrů, ke které znalec napsal sapely, a dnešní katalog tvrdí Sipo."
+  },
+  {
+   "part": 4,
+   "score": 0.054,
+   "seed": 23,
+   "pace": 14.7,
+   "gap": 0.62,
+   "text": "S termíny opatrně. Ten prosinec čekali britští dovozci na dřevo objednané před půl rokem a to ještě nebylo ani v přístavu Douala. Slibujte roční období, den nechte na lodi.",
+   "heard": "Z termíny opatrně. Ten prosinec čekali bryští dovozci na dřevo objednané před půl rokem, a to ještě nebylo ani v přístavu Douala. Slibujte roční období. Den nechte na lodi."
+  },
+  {
+   "part": 5,
+   "score": 0.009,
+   "seed": 11,
+   "pace": 13.9,
+   "gap": 0.72,
+   "text": "A kdyby se řeč stočila k penězům, koncem toho roku stál kubík kulatiny v Africe do dvou set padesáti eur, dobrá prkna pět set padesát a dýha z Ghany skoro čtrnáct set. Jednou za čas je kláda uvnitř samý puchýřek, říká se tomu pommele a prodává se za násobek. Proč zrovna tahle a ne jiná, to jsme nikde vysvětlené nenašli. Třeba to vědí ty housenky.",
+   "heard": "A kdyby se řeč stočila k penězům, koncem toho roku stál kubík kulatiny v Africe do 250 eur. Dobrá prkna 550 a dýha zgany skoro 1400. Jednou za čas je kláda uvnitř samý puchýřek, říká se tomu pommele a prodává se za násobek. Proč zrovna tahle a ne jiná? To jsme nikde vysvětlené nenašli. Třeba to vědí ty housenky."
+  }
+ ]
+}

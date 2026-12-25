@@ -1,0 +1,93 @@
+---
+/** Figures and codes of a wood with their sources, then what they mean for drying, machining and ordering. */
+import { t, type Lang, type UiKey } from '../lib/i18n.ts';
+import type { Wood, WoodText } from '../lib/data.ts';
+import { host } from '../lib/format.ts';
+import { getTech, techRows } from '../lib/tech.ts';
+
+interface Props { lang: Lang; wood: Wood; text: WoodText }
+const { lang, wood, text } = Astro.props;
+const tech = getTech(wood.id);
+const groups = tech ? techRows(lang, tech, wood.density) : [];
+/** Three columns of about the same height. */
+const columns = [['tech.physical', 'tech.durability'], ['tech.mechanical', 'tech.trade'], ['tech.process']].map((titles) => groups.filter((g) => titles.includes(g.title))).filter((c) => c.length);
+const paragraphs = (['drying', 'machining', 'finishing', 'service', 'grading'] as const).filter((k) => text[k]);
+---
+{tech && (
+  <section class="tech" id="tech">
+    <div class="wrap section">
+      <h2>{t(lang, 'tech.title')}</h2>
+      <p class="small note">{t(lang, groups.some((g) => g.title === 'tech.mechanical') ? 'tech.note' : 'tech.note.plain')}</p>
+      <div class="groups">
+        {columns.map((column) => <div>{column.map((g) => (
+          <div class="group">
+            <h3>{t(lang, g.title)}</h3>
+            <dl>
+              {g.rows.map((r) => (
+                <div>
+                  <dt>{t(lang, r.label)}</dt>
+                  <dd><span class={r.code ? 'code' : undefined}>{Array.isArray(r.value) ? r.value.map((v) => <span class="line">{v}</span>) : r.value}</span>{r.s.length > 0 && <sup class={r.s.length > 1 ? 'many' : undefined}>{r.s.map((n) => <a href={`#tech-${n}`} aria-label={`${t(lang, 'wood.sources')} ${n}`}>{n}</a>)}</sup>}</dd>
+                </div>
+              ))}
+            </dl>
+            {g.note && <p class="hint">{g.note}</p>}
+            {g.s.length > 0 && <p class="from">{t(lang, 'wood.sources')}: {g.s.map((n) => <a href={`#tech-${n}`} aria-label={`${t(lang, 'wood.sources')} ${n}`}>{n}</a>)}</p>}
+          </div>
+        ))}</div>)}
+      </div>
+      <div class="advice">
+        {paragraphs.map((k) => <div><h3>{t(lang, `tech.text.${k}` as UiKey)}</h3><p>{text[k]}</p></div>)}
+        {text.order && <div class="order"><h3>{t(lang, 'tech.text.order')}</h3><p class="code">{text.order}</p></div>}
+      </div>
+      <details class="refs">
+        <summary>{t(lang, 'tech.sources')}</summary>
+        <ol>{tech.sources.map((s: { title: string; url: string; lang?: string }, i) => <li id={`tech-${i + 1}`}><a href={s.url} rel="noopener external" lang={s.lang ?? 'en'}>{s.title}</a> <span>{host(s.url)}</span></li>)}</ol>
+      </details>
+    </div>
+  </section>
+)}
+<style>
+  .tech { background: var(--sheet); border-top: 1px solid var(--line); }
+  .note { max-width: 46rem; margin-top: 0.75rem; }
+  .groups { display: flex; flex-wrap: wrap; column-gap: 3rem; margin-top: 2rem; }
+  .groups > * { flex: 1 1 19rem; min-width: 0; }
+  .group dl { columns: 19rem; column-gap: 3rem; }
+  .group dl > div { break-inside: avoid; }
+  .group { padding-bottom: 2rem; }
+  h3 { font: 700 1.0625rem/1.25 var(--sans); letter-spacing: 0; }
+  .group h3 { padding-bottom: 0.5rem; border-bottom: 2px solid var(--ink); }
+  dl > div { display: grid; grid-template-columns: minmax(min-content, 1fr) minmax(0, max-content); gap: 0.25rem 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--line); font-size: 0.9375rem; line-height: 1.35; }
+  dt { color: var(--ink-2); }
+  dd { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; max-width: 13rem; }
+  .line { display: block; }
+  .hint { margin-top: 0.625rem; font-size: 0.875rem; line-height: 1.45; color: var(--ink-2); }
+  .from a { display: inline-block; min-width: 1.5rem; line-height: 1.5rem; text-align: center; }
+  .from { margin-top: 0.5rem; font-size: 0.8125rem; color: var(--ink-3); }
+  .code { font-family: var(--mono); font-weight: 400; font-size: 0.875rem; }
+  /* One source number stands in a margin of its own, several go on a line below the figure. */
+  .group:has(sup) dd { position: relative; padding-right: 1.125rem; }
+  sup { position: absolute; top: -0.2rem; right: 0; font-size: 0.6875rem; font-weight: 400; }
+  sup.many { position: static; display: block; margin: 0 -1.125rem -0.25rem 0; line-height: 1; }
+  sup a { display: inline-block; min-width: 0.875rem; line-height: 1.5rem; text-align: right; text-decoration: none; color: var(--ink-3); }
+  .many a { min-width: 1.5rem; }
+  sup a:hover { text-decoration: underline; }
+  .advice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1.75rem 3rem; margin-top: 0.75rem; }
+  .advice p { margin-top: 0.35rem; font: 400 1.0625rem/1.5 var(--serif); text-wrap: pretty; }
+  .order:nth-child(odd) { grid-column: 1 / -1; }
+  .order { background: var(--paper); padding: 1rem 1.25rem 1.1rem; }
+  .order .code { font: 400 0.9375rem/1.55 var(--mono); }
+  .refs { margin-top: 2rem; font-size: 0.875rem; }
+  .refs summary { cursor: pointer; font-weight: 600; min-height: 2.75rem; display: flex; align-items: center; gap: 0.5rem; width: fit-content; }
+  .refs summary::after { content: ''; width: 0.45rem; height: 0.45rem; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .refs[open] summary::after { transform: rotate(225deg); }
+  .refs ol { padding-left: 1.6rem; columns: 2 22rem; column-gap: 3rem; }
+  .refs li { break-inside: avoid; padding: 0.25rem 0; }
+  .refs li:target { background: var(--line-soft); }
+  .refs span { color: var(--ink-3); }
+  @media print { .refs::details-content { content-visibility: visible; block-size: auto; } }
+</style>
+<script>
+  // A source number opens the folded list it points into.
+  const refs = document.querySelector<HTMLDetailsElement>('.refs');
+  document.querySelectorAll('.tech a[href^="#tech-"]').forEach((a) => a.addEventListener('click', () => { refs!.open = true; }));
+</script>

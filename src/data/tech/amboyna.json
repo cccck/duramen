@@ -1,0 +1,267 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.54,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 96.3,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 11.89,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 57.0,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 10,
+   "s": [
+    3
+   ]
+  },
+  "janka_n": {
+   "v": 5620,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 2.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 4.0,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 6.9,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.19,
+   "s": [
+    2
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.32,
+   "s": [
+    2
+   ]
+  },
+  "fsp_pct": {
+   "v": 20,
+   "s": [
+    25
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   1
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 3,
+  "treatSap": 1,
+  "useClass": null,
+  "s": [
+   3,
+   25
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "F17",
+   "grade": "No. 1",
+   "s": [
+    2
+   ]
+  },
+  {
+   "class": "F14",
+   "grade": "No. 2",
+   "s": [
+    2
+   ]
+  },
+  {
+   "class": "F11",
+   "grade": "No. 3",
+   "s": [
+    2
+   ]
+  }
+ ],
+ "drying": {
+  "speed": null,
+  "risks": [
+   "checks",
+   "warp"
+  ],
+  "schedule": null,
+  "s": [
+   1,
+   3,
+   9,
+   10
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": 0.3,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   7,
+   8,
+   22,
+   24
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Lupias, tocones y raíces enteros para chapa: 4403.49.",
+   "en": "Whole burls, stumps and roots for veneer: 4403.49.",
+   "cs": "Celé kořenice, pařezy a kořeny na dýhu: 4403.49."
+  },
+  "s": [
+   26,
+   27
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Narra",
+   "url": "https://www.wood-database.com/narra/"
+  },
+  {
+   "title": "WoodSolutions: Rosewood (Pterocarpus indicus)",
+   "url": "https://www.woodsolutions.com.au/wood-species/hardwood/rosewood"
+  },
+  {
+   "title": "PROSEA: Pterocarpus",
+   "url": "https://plantuse.plantnet.org/en/Pterocarpus_(PROSEA)"
+  },
+  {
+   "title": "The Wood Database: Amboyna",
+   "url": "https://www.wood-database.com/amboyna/"
+  },
+  {
+   "title": "VeneerSupplies: amboyna burl veneer, stock and prices, December 2026",
+   "url": "https://www.veneersupplies.com/categories/Raw__Wood__Veneer/Wood__Veneer__A__-__G/Amboyna__Burl__Wood__Veneer/"
+  },
+  {
+   "title": "VeneerSupplies: how veneer is graded, measured and shipped",
+   "url": "https://www.veneersupplies.com/pages/Veneer__Information.html"
+  },
+  {
+   "title": "VeneerSupplies: How to Flatten Wood Veneer",
+   "url": "https://www.veneersupplies.com/pages/How__to__Flatten__Wood__Veneer.html"
+  },
+  {
+   "title": "VeneerSupplies: questions about veneer adhesives",
+   "url": "https://www.veneersupplies.com/pages/Veneer__Glue__FAQ.html"
+  },
+  {
+   "title": "Bell Forest Products: amboyna burl, blanks and prices, December 2026",
+   "url": "https://www.bellforestproducts.com/amboyna-burl/"
+  },
+  {
+   "title": "K&G Stabilizing: sending in wood, moisture limits and prices",
+   "url": "https://www.kandgstabilizing.com/sending-in-wood.html"
+  },
+  {
+   "title": "Commercial Timbers (Richter and Dallwitz): Pterocarpus indicus",
+   "url": "https://www.delta-intkey.com/wood/en/www/papptind.htm"
+  },
+  {
+   "title": "CITESwoodID: Pterocarpus macrocarpus",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabptma.htm"
+  },
+  {
+   "title": "The Wood Database: Burma Padauk",
+   "url": "https://www.wood-database.com/burma-padauk/"
+  },
+  {
+   "title": "Timberline (UK): Decorative and Specialist Timbers, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383 (CITES annexes: African Pterocarpus in B, P. macrocarpus in D)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Forest Trends: Laos log and sawnwood export ban",
+   "url": "https://www.forest-trends.org/publications/laos-log-and-sawnwood-export-ban/"
+  },
+  {
+   "title": "The Wood Database: China's Hongmu Species (minimum densities of GB/T 18107-2017)",
+   "url": "https://www.wood-database.com/chinas-hongmu-species/"
+  },
+  {
+   "title": "Britton Timbers: Rosewood data sheet",
+   "url": "https://brittontimbers.com.au/wp-content/uploads/rosewood-112.pdf"
+  },
+  {
+   "title": "The Wood Database: African Padauk",
+   "url": "https://www.wood-database.com/african-padauk/"
+  },
+  {
+   "title": "The Wood Database: Thuya (burl)",
+   "url": "https://www.wood-database.com/thuya/"
+  },
+  {
+   "title": "Hearne Hardwoods: Amboyna",
+   "url": "https://www.hearnehardwoods.com/amboyna-lumber/"
+  },
+  {
+   "title": "The Wood Database: Finishing Exotic and Tropical Hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "VeneerSupplies: European walnut burl and maple burl, prices, December 2026",
+   "url": "https://www.veneersupplies.com/categories/Raw__Wood__Veneer/Wood__Veneer__N__-__Z/European__Walnut__Burl__Wood__Veneer/"
+  },
+  {
+   "title": "VeneerSupplies: Balance Veneer",
+   "url": "https://www.veneersupplies.com/pages/Balance__Veneer.html"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ITTO, ATIBT, 2017): Padauk Amboina; movement worked out by us from total shrinkage and fibre saturation point",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  }
+ ]
+}

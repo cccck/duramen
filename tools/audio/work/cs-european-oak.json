@@ -1,0 +1,51 @@
+{
+ "key": "f09fb0ef9abd9369",
+ "seconds": 126.0,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.036,
+   "seed": 11,
+   "pace": 14.0,
+   "gap": 0.74,
+   "text": "Až vám příště bude zákazník vyčítat tři týdny zpoždění, vyprávějte mu o švédském námořnictvu. V roce osmnáct set třicet jedna začalo na ostrově Visingsö vysazovat duby na budoucí válečné lodě a dalo jich do země přes tři sta tisíc. Kolem roku devatenáct set sedmdesát pět, jak to vyprávějí sami vojáci, ohlásili lesníci, že objednávka je hotová. Dodací lhůta skoro půldruhého století, a flotila mezitím přešla na ocel.",
+   "heard": "Až vám příště bude zákazník vyčítat tři týdny spoždění, vyprávejte mu o švédském námožnictvu. V roce 1831 začalo na ostrově Vizingso vysazovat duby na budoucí válečné lodě a dalo jich do země přes 300 tisíc. Kolem roku 1975, jak to vyprávějí sami vojáci, ohlásili lesníci, že objednávka je hotová. Dodací lhůta skoro půl druhého století a flotila mezitím přešla na ocel."
+  },
+  {
+   "part": 1,
+   "score": 0.033,
+   "seed": 11,
+   "pace": 14.2,
+   "gap": 0.68,
+   "text": "O evropském dubu uslyšíte každý týden dvě zprávy a obě bývají pravdivé. Zlevnil. Stromy ve francouzských lesích ztratily za tři roky skoro třetinu ceny, zrovna v letech, kdy vinaři kupovali méně sudů. A zdražil. Vybrané kmeny na jedné německé aukci překonaly v březnu dva tisíce dvacet šest její vlastní rekord. Prkno, které prodáváte vy, není ani jedno, ani druhé. Ptejte se tedy, o jakém dubu je řeč, a koukněte do kalendáře, protože Čína nakupuje na jaře a v srpnu ztichne.",
+   "heard": "U Evropském dubu uslyšíte každý týden dvě zprávy a obě bývají pravdivé. Zlevnil. Stromy ve francouzských lesích ztratili za tři roky skoro třetinu ceny, zrovna v letech, kdy vinaři kupovali méně sudů. A zdražil. Vybrané kmény na jedné německé aukci překonali v březnu 2026 její vlastní rekord. Prkno, které prodáváte vy, není ani jedno, ani druhé. Ptejte se tedy, o jakém dubu je řeč a koukněte do kalendáře, protože Čína nakupuje na jaře a v srpnu stichne."
+  },
+  {
+   "part": 2,
+   "score": 0.046,
+   "seed": 37,
+   "pace": 13.5,
+   "gap": 0.52,
+   "text": "Jedno písmeno umí stát peníze, a to je iks. Francouzi ho píšou za třídu a znamená běl na jedné ploše. Dvě iksa, běl na obou. Když o ní smlouva nemluví, dřív nebo později se kvůli ní pohádáte. A nečekejte, že kmen rozřezaný na fošny bude celý v té třídě, která stojí na faktuře. Norma dovolí části klesnout o stupeň a menší části i o dva.",
+   "heard": "Jedno písmeno umí stát peníze, a to je X. Frankouzi ho píšou za třídu a znamená běl na jedné ploše. Dvě Xa. Běl na obou. Když o ní smlouva nemluví, dřív nebo později se kvůli ní pohádáte. A nečekejte, že kmen rozřezaný na fošny bude celý v té třídě, která stojí na faktuře. Norma dovolí části klesnout o stupeň a menší části i o dva."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.0,
+   "gap": 0.7,
+   "text": "Do důchodu by měla jít věta, že dub má třídu dvě. Dnes se mu přiznává dvě až čtyři a v zemi dopadá ještě hůř. Dveře nebo vrata, ze kterých voda steče, klidně. Plotové sloupky se zárukou na deset let ať prodá konkurence.",
+   "heard": "Do důchodu by měla jít věta, že dub má třídu dvě. Dnes se mu přiznává dvě až čtyři a v zemi dopadá ještě hůř. Dveře nebo vrata, ze kterých voda steče, klidně. Plotové sloupky se zárukou na deset let, ať prodá konkurence."
+  },
+  {
+   "part": 4,
+   "score": 0.012,
+   "seed": 11,
+   "pace": 14.3,
+   "gap": 0.62,
+   "text": "A pak telefonát, který jednou přijde každému. Na nových oknech naskákaly černé pihy. Dřevo je v tom nevinně. Někdo vedle nich řezal železo flexou, prach si sedl na vlhký dub a z třísloviny byl inkoust. Kyselina šťavelová ho vytáhne. Horší bude zjistit, čí byla ta flexa.",
+   "heard": "A pak telefonát, který jednou přijde každému. Na nových oknech naskákaly černé pyhy. Dřevo je v tom nevinně. Někdo vedle nich řezal železo flexou, prach si sedl na vlhký dub a z třísloviny byl inkoust. Kyselina šťavelová ho vytáhne. Horší bude zjistit, čí byla ta flexa."
+  }
+ ]
+}

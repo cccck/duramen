@@ -1,0 +1,382 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.31,
+   "s": [
+    1,
+    2,
+    3
+   ]
+  },
+  "mor_mpa": {
+   "v": 51.7,
+   "s": [
+    1,
+    2,
+    3
+   ]
+  },
+  "moe_gpa": {
+   "v": 7.7,
+   "s": [
+    1,
+    2,
+    3
+   ]
+  },
+  "crushing_mpa": {
+   "v": 31.4,
+   "s": [
+    1,
+    2,
+    3
+   ]
+  },
+  "shear_mpa": {
+   "v": 6.8,
+   "s": [
+    2,
+    3
+   ]
+  },
+  "janka_n": {
+   "v": 1560,
+   "s": [
+    1,
+    2
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 9,
+   "s": [
+    5,
+    7
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 2.4,
+   "s": [
+    1,
+    2,
+    3
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 5.0,
+   "s": [
+    1,
+    2,
+    3
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 6.8,
+   "s": [
+    1,
+    2,
+    3
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.09,
+   "s": [
+    8
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.24,
+   "s": [
+    8
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   2,
+   2
+  ],
+  "termites": "S",
+  "borers": "D",
+  "treatHeart": 3,
+  "treatSap": 3,
+  "useClass": 3,
+  "s": [
+   2,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   27
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "F8",
+   "grade": "AS 2858 No. 1",
+   "s": [
+    28,
+    29
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "collapse",
+   "honeycomb",
+   "checks"
+  ],
+  "schedule": "US T10-B5 (4/4–5/4), T10-B3 (8/4), T7-A2 (10/4–12/4) · UK J",
+  "s": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   12,
+   14,
+   21,
+   22,
+   23
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": "unsuitable",
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   11,
+   15,
+   18,
+   23,
+   25,
+   28,
+   29,
+   39,
+   43,
+   44
+  ]
+ },
+ "hs": {
+  "logs": "4403.25 (≥ 15 cm) / 4403.26",
+  "sawn": "4407.19",
+  "veneer": "4408.10",
+  "note": {
+   "es": "Tejuela, hendida o aserrada: 4418.50.",
+   "en": "Shingles and shakes: 4418.50.",
+   "cs": "Šindele, štípané i řezané: 4418.50."
+  },
+  "s": [
+   45,
+   46,
+   47
+  ],
+  "euDuty": [
+   0,
+   0,
+   0
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Western Red Cedar",
+   "url": "https://www.wood-database.com/western-red-cedar/"
+  },
+  {
+   "title": "Virginia Tech, Dendrology / Woodtech: Thuja plicata (properties, kiln schedules, working)",
+   "url": "https://dendro.cnre.vt.edu/DENDROLOGY/woodtech/thuja_plicata.pdf"
+  },
+  {
+   "title": "USDA Forest Products Laboratory: Wood Handbook, Wood as an Engineering Material (2010)",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "J. S. Gonzalez, Growth, Properties and Uses of Western Red Cedar (Forintek Canada, SP-37R)",
+   "url": "https://cdn.esi.info/Docs/88963_1614869462725.pdf"
+  },
+  {
+   "title": "Teknos / Thünen-Institut: data sheet western red cedar (EN 350:2016)",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_western-red-cedar_03_en.pdf"
+  },
+  {
+   "title": "Teknos UK: Common timber types (coating advice)",
+   "url": "https://www.teknos.com/globalassets/teknos.uk/common-timber-types---gbi.pdf"
+  },
+  {
+   "title": "GD Holz, Holz-ABC: Western Red Cedar",
+   "url": "https://www.holzvomfach.de/fachwissen-holz/holz-abc/western-red-cedar/",
+   "lang": "de"
+  },
+  {
+   "title": "Houtvademecum (Centrum Hout / houtdatabase.nl): Western red cedar",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/308"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (EN 350 table, 2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "Codifab / FCBA: Comprendre et maîtriser la durabilité du bois dans la construction (extracts of EN 350 and FD P20-651)",
+   "url": "https://codifab.fr/uploads/media/61af7e6b41d04/comprendre-et-maitriser-la-durabilite-du-bois-dans-la-construction-web-v2.pdf",
+   "lang": "fr"
+  },
+  {
+   "title": "NLGA Standard Grading Rules for Canadian Lumber, 2025 edition (paragraphs 200 to 211)",
+   "url": "https://nlga.org/wp-content/uploads/2025/11/NLGA-ENG-Grading-Rules-2025-small.pdf"
+  },
+  {
+   "title": "Real Cedar (WRCLA): Timbers, grades and specifications",
+   "url": "https://realcedar.com/timbers/grades-specifications"
+  },
+  {
+   "title": "Real Cedar (WRCLA): Engineering data (US design values, coverage factors)",
+   "url": "https://www.realcedar.com/architects-builders/engineering-data"
+  },
+  {
+   "title": "WRCLA / CE Center: Growing Bolder, specifying western red cedar (decking grades)",
+   "url": "https://continuingeducation.bnpmedia.com/courses/wrcla-western-red-cedar-lumber-association/growing-bolder-specifying-western-red-cedar-for-architectural-applications/2"
+  },
+  {
+   "title": "WRCLA / CE Center: Best practices, installation and finishing options for western red cedar",
+   "url": "https://continuingeducation.bnpmedia.com/courses/wrcla-western-red-cedar-lumber-association/best-practices-installation-and-finishing-options-for-western-red-cedar/2"
+  },
+  {
+   "title": "Cedar Shake and Shingle Bureau: 18 in Perfections shingles",
+   "url": "https://www.cedarbureau.org/cms-assets/documents/20292-373637.18in-perfections.pdf"
+  },
+  {
+   "title": "Cedar Shake and Shingle Bureau: Handsplit and resawn shakes",
+   "url": "https://www.cedarbureau.org/cms-assets/documents/20289-946236.handsplit-resawn-shakes.pdf"
+  },
+  {
+   "title": "Vastern Timber: Canadian western red cedar cladding",
+   "url": "https://www.vastern.co.uk/timber-cladding/canadian-western-red-cedar-cladding/"
+  },
+  {
+   "title": "Vastern Timber: British western red cedar cladding",
+   "url": "https://www.vastern.co.uk/timber-cladding/british-western-red-cedar-cladding/"
+  },
+  {
+   "title": "Vastern Timber: Cedar cladding (grades, prices, weathering)",
+   "url": "https://www.vastern.co.uk/timber-cladding/cedar-cladding/"
+  },
+  {
+   "title": "Greenspec: Timber cladding (service life, moisture, detailing)",
+   "url": "https://www.greenspec.co.uk/building-design/timber-cladding"
+  },
+  {
+   "title": "International Timber: Western red cedar",
+   "url": "https://internationaltimber.com/product/western-red-cedar/"
+  },
+  {
+   "title": "International Timber: Western red cedar cladding sheet",
+   "url": "https://internationaltimber.com/wp-json/productToPDF/v1/output?id=8215"
+  },
+  {
+   "title": "Silva Timber: Useful guidelines for buying timber",
+   "url": "https://www.specifiedby.com/silva-timber/western-red-cedar-shingles-blue-label/Silva-Timber_Western-Red-Cedar-Shingles-Blue-Label_Brochures_Timber-Guidance.pdf"
+  },
+  {
+   "title": "Silva Timber: Channel cladding, product data sheet (R List 401)",
+   "url": "https://www.specifiedby.com/silva-timber/western-red-cedar-microline-channel-cladding-20-x-144mm/Silva-Timber_Western-Red-Cedar-Microline-Channel-Cladding-19x144mm_Technical_PDS_No2.pdf"
+  },
+  {
+   "title": "Real Cedar (WRCLA): Siding grades and rule paragraphs",
+   "url": "https://www.realcedar.com/siding/grades"
+  },
+  {
+   "title": "Bendrey Bros: Western red cedar, Select and Primary grade",
+   "url": "https://www.bendreybros.co.uk/images/uploaded/Product-Downloads/Bendrey-Bros-Western-Red-Cedar-Specification.pdf"
+  },
+  {
+   "title": "Queensland Government: Western red cedar",
+   "url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/forests-wood/properties-timbers/western-red-cedar"
+  },
+  {
+   "title": "WoodSolutions: Cedar, western red",
+   "url": "https://www.woodsolutions.com.au/wood-species/softwood/cedar-western-red"
+  },
+  {
+   "title": "Forest Research FCRN026: Timber properties of noble fir, Norway spruce, western red cedar and western hemlock grown in Great Britain (2016)",
+   "url": "https://cdn.forestresearch.gov.uk/2016/12/FCRN026.pdf"
+  },
+  {
+   "title": "Government of British Columbia: Forest product prices, 18 December 2026",
+   "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-industry-economics/weekly-prices/forest_product_prices-2026-12-18.pdf"
+  },
+  {
+   "title": "Government of British Columbia: Domestic log values effective 1 December 2026",
+   "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/log-exports/monthly-log-values/domestic_log_values_effective_dec_1_2026.pdf"
+  },
+  {
+   "title": "Western Forest Products: Third quarter 2026 results (5 November 2026)",
+   "url": "https://www.morningstar.com/news/globe-newswire/9871818/western-announces-third-quarter-2026-results"
+  },
+  {
+   "title": "Government of British Columbia: Softwood lumber trade with the U.S. (duty rates)",
+   "url": "https://www2.gov.bc.ca/gov/content/industry/forestry/competitive-forest-industry/softwood-lumber-trade-with-the-u-s"
+  },
+  {
+   "title": "T&H Forest Industries: Market digest, 3 December 2026",
+   "url": "https://tandhforest.com/wp/?p=850"
+  },
+  {
+   "title": "Government of British Columbia: Old growth deferral areas",
+   "url": "https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/old-growth-forests/deferral-areas"
+  },
+  {
+   "title": "T&H Forest Industries: Western red cedar 7/4 trim ends (23 October 2026)",
+   "url": "https://tandhforest.com/wp/?p=811"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1 to 15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "Health and Safety Executive (UK): Woodworkers and asthma, case study",
+   "url": "https://www.hse.gov.uk/asthma/woodworkerasthma.htm"
+  },
+  {
+   "title": "EdCo Fine Woods Canada: Grading of tonewoods",
+   "url": "https://www.edcofinewoods.ca/pages/grading"
+  },
+  {
+   "title": "Government of British Columbia: Log export permit report 2021 to 2025",
+   "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/log-exports/bc_log_export_permit_report_2021-2025.pdf"
+  },
+  {
+   "title": "Western Forest Products: Western Red Cedar Timbers, sizes and grades (August 2025)",
+   "url": "https://www.westernforest.com/wp-content/uploads/2025/08/Western-Red-Cedar-Timbers-August-2025-1.pdf"
+  },
+  {
+   "title": "TRADA wood species database: Cedar, western red (imported)",
+   "url": "https://trada.co.uk/wood-species/cedar-western-red-imported/"
+  },
+  {
+   "title": "Hokkaido Forest Products Research Institute (1991): imported and local softwoods compared, classes for shrinkage, strength and working",
+   "url": "https://www.hro.or.jp/upload/9930/25257023001.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

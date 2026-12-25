@@ -1,0 +1,89 @@
+name: Build and publish
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      ready: ${{ steps.address.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check the texts, data, photos and recordings
+        run: npm test
+
+      # The address decides every link on the site, so it comes from GitHub and not from a setting in the code.
+      - name: Find the site's address
+        id: address
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq 'select(.build_type == "workflow") | .html_url' 2>/dev/null) || url=""
+          if [ -n "$url" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            owner="${GITHUB_REPOSITORY_OWNER,,}"
+            repo="${GITHUB_REPOSITORY#*/}"
+            if [ "${repo,,}" = "$owner.github.io" ]; then url="https://$owner.github.io/"; else url="https://$owner.github.io/$repo/"; fi
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=The site is built but not published::Open Settings, Pages and choose GitHub Actions as the source. Then run this workflow again."
+          fi
+          origin=$(sed -E 's|^(https?://[^/]+).*|\1|' <<< "$url")
+          base="${url#"$origin"}"
+          {
+            echo "site=$origin"
+            echo "base=${base:-/}"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Build
+        run: npm run build
+        env:
+          SITE: ${{ steps.address.outputs.site }}
+          BASE_PATH: ${{ steps.address.outputs.base }}
+
+      - name: Check every link, photo and recording in the finished site
+        run: npm run check
+        env:
+          BASE_PATH: ${{ steps.address.outputs.base }}
+
+      - uses: actions/upload-pages-artifact@v5.0.1
+        if: steps.address.outputs.ready == 'true' && github.event_name != 'pull_request'
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.ready == 'true' && github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5.0.1

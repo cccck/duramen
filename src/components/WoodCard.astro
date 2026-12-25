@@ -1,0 +1,34 @@
+---
+import { t, type Lang } from '../lib/i18n.ts';
+import type { Wood } from '../lib/data.ts';
+import { asset, href } from '../lib/routes.ts';
+
+interface Props { lang: Lang; wood: Wood; text?: string; heading?: 'h2' | 'h3' }
+const { lang, wood, text, heading: H = 'h3' } = Astro.props;
+const pictured = Object.keys(wood.photos).length > 0;
+---
+<a class="card" href={href(lang, 'wood', wood.id)} data-tier={wood.tier}>
+  <span class="swatch" style={`background:${wood.hex[0]}`}>
+    {pictured && <img src={asset(`/photos/${wood.id}/tile.webp`)} width="480" height="360" alt="" loading="lazy" decoding="async" />}
+  </span>
+  <div class="body">
+    <H>{wood.names[lang]}</H>
+    <span class="latin small" lang="la">{wood.latin.slice(0, 2).join(', ')}</span>
+    {text && <span class="text">{text}</span>}
+    <span class="tier">{t(lang, `tier.${wood.tier}`)}</span>
+    <slot />
+  </div>
+</a>
+<style>
+  .card { display: grid; grid-template-rows: auto 1fr; text-decoration: none; background: var(--sheet); position: relative; height: 100%; }
+  .swatch { display: block; aspect-ratio: 4 / 3; overflow: hidden; }
+  .swatch img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .card:hover img { transform: scale(1.04); }
+  .body { display: grid; align-content: start; gap: 0.35rem; padding: 0.9rem 1rem 1.1rem 1.35rem; position: relative; }
+  .body::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 0.5rem; background: var(--tier); clip-path: var(--brush); }
+  .card:hover :is(h2, h3) { text-decoration: underline; text-decoration-thickness: 2px; }
+  .card, .body { grid-template-columns: minmax(0, 1fr); }
+  :is(h2, h3) { font-size: 1.3125rem; hyphens: auto; hyphenate-limit-chars: 12 4 4; overflow-wrap: anywhere; text-wrap: wrap; }
+  .text { font: 400 1rem/1.4 var(--serif); }
+  .tier { margin-top: 0.25rem; font-size: 0.8125rem; }
+</style>

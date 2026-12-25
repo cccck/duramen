@@ -1,0 +1,51 @@
+{
+ "key": "1b40677488e8893a",
+ "seconds": 122.9,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.01,
+   "seed": 23,
+   "pace": 14.6,
+   "gap": 0.6,
+   "text": "If you deal in African mahogany, get yourself a decent pair of scales. Four different trees go out under that name. Two are light and pink and easy to live with, and that’s what your customer thinks he’s buying. One of the others is a brute from the dry country. A three-metre board, two inches thick and nine wide, should weigh about nineteen kilos. If it weighs twenty-seven, you most likely have the brute. A lens won’t tell you, and one importer in America finds three or four kinds in a single load.",
+   "heard": "If you deal in African mahogany, get yourself a decent pair of scales. Four different trees go out under that name. Two are light and pink and easy to live with, and that's what your customer thinks he's buying. One of the others is a brute from the dry country. A three-metre board, two inches thick and knucks nine wide, should weigh about 19 kilos. If it weighs 27, you most likely have the brute. a lens won't tell you, and one importer in America finds three or four kinds in a single load."
+  },
+  {
+   "part": 1,
+   "score": 0.029,
+   "seed": 11,
+   "pace": 15.9,
+   "gap": 0.6,
+   "text": "The next check is free. When a price looks kinder than it should, say three letters. I T Q. It’s an old grade, invented for this wood and no other, and it lets through boards with a face like an old blanket. It’s an honest grade, only some people forget to mention it, and your customer finds out when his stain comes out in patches.",
+   "heard": "The next check is free, when a price looks kinder than it should say three letters, ITQ. It's an old grade, invented for this wood and no other, and it lets through boards with a face like an old blanket. It's an honest grade, only some people forget to mention it, and your customer finds that when his stain comes out in patches,"
+  },
+  {
+   "part": 2,
+   "score": 0.033,
+   "seed": 11,
+   "pace": 15.5,
+   "gap": 0.9,
+   "text": "Then ask which forest it was cut in, and do that before you ask the price. There are two in the Congo and one next door that Europe’s scientists have turned down, and wood from there can carry a beautiful export permit and still get stuck at the border. The quantities shift as well. For twenty twenty-six the Congo was allowed a good third less than the year before, and Cameroon rather more. Cameroon’s figure came out in late July, when half the trade was on the beach.",
+   "heard": "Then ask which forest it was cut in, and do that before you ask the price. There are two in the Congo, and one next door, that Europe's scientists have turned down, and wood from there can carry a beautiful export permit and still get stuck at the border. The quantities shift as well. For 2026 the Congo was allowed a good third less than the year before, and Cameroon rather more. Cameroon's figure came out in late July, when half the trade was on the beach."
+  },
+  {
+   "part": 3,
+   "score": 0.023,
+   "seed": 11,
+   "pace": 15.0,
+   "gap": 0.64,
+   "text": "Some of those trees were enormous. Albert Schweitzer, the doctor in Gabon, had a picture in his book of a mahogany stump four metres high. The foot was so thick that the men built a scaffold and began sawing where it got sensible.",
+   "heard": "Some of those trees were enormous. Albert Schweitzer, the doctor in Gabon, had a picture in his book of a mahogany stump four meters high. The foot was so thick that the men built a scaffold and began sawing where it got sensible."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.8,
+   "gap": 0.6,
+   "text": "And if a man rings up with African mahogany from Australia, don’t put the phone down. They’ve planted fourteen thousand hectares of it over there, and since it never saw Africa it needs no CITES permit. Have him prove it. Then ask what it weighs, because the one they planted is the brute.",
+   "heard": "And if a man rings up with African mahogany from Australia, don't put the phone down. They've planted 14,000 hectares of it over there, and since it never saw Africa, it needs no CITES permit. Have him prove it. Then ask what it weighs, because the one they planted is the brute."
+  }
+ ]
+}

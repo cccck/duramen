@@ -1,0 +1,205 @@
+{
+ "figures": {
+  "shrink_r_pct": {
+   "v": 4.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 5.1,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.9,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": null,
+  "risks": [
+   "checks",
+   "warp"
+  ],
+  "schedule": null,
+  "s": [
+   1,
+   2,
+   4,
+   7,
+   8,
+   17
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   8,
+   9,
+   17,
+   19
+  ]
+ },
+ "hs": {
+  "logs": "4403.25 (≥ 15 cm) / 4403.26",
+  "sawn": "4407.19",
+  "veneer": "4408.10",
+  "note": {
+   "es": "Tetraclinis es una conífera: lleva códigos de conífera aunque se venda junto a las lupias de frondosas.",
+   "en": "Tetraclinis is a conifer: softwood codes, although the trade sells it with the hardwood burls.",
+   "cs": "Tetraclinis je jehličnan: má kódy jehličnanů, i když se prodává mezi kořenicemi listnáčů."
+  },
+  "s": [
+   27,
+   28,
+   29
+  ],
+  "euDuty": [
+   0,
+   0,
+   0
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Thuya",
+   "url": "https://www.wood-database.com/thuya/"
+  },
+  {
+   "title": "Shukla & Kamdem: Physical properties of thuja burl wood (Maderas. Ciencia y tecnologia, 2018)",
+   "url": "https://www.redalyc.org/journal/485/48557615007/48557615007.pdf"
+  },
+  {
+   "title": "Fritz Kohl (veneer maker, Germany): Thuya Maser",
+   "url": "https://fritz-kohl.de/furnier/thuya-maser/"
+  },
+  {
+   "title": "Kaleta: The cultural significance of thuya, the craft and trade of Essaouira (PhD thesis, University of Kent, 2008)",
+   "url": "https://kar.kent.ac.uk/94452/1/500534.pdf"
+  },
+  {
+   "title": "Royal Botanic Garden Edinburgh, Threatened Conifers of the World: Tetraclinis articulata",
+   "url": "https://threatenedconifers.rbge.org.uk/conifers/tetraclinis-articulata"
+  },
+  {
+   "title": "FTFI (France): Whole thuya burl, 10.8 kg, and other blanks",
+   "url": "https://www.ftfi.fr/fr/p/bois-d-amourette-en-grume-au-kg-brosimum-guianense--amourette"
+  },
+  {
+   "title": "Rare Woods USA: Thuya burl, single pieces and prices (December 2026)",
+   "url": "https://www.rarewoodsusa.com/species/thuya-burl/"
+  },
+  {
+   "title": "Exotic Woods USA: Thuya burl, grades and prices (December 2026)",
+   "url": "https://www.exoticwoodsusa.com/order_thuya_burl.htm"
+  },
+  {
+   "title": "Gilmer Wood Company: Thuya burl stock",
+   "url": "https://www.gilmerwood.com/search/results?q=thuya"
+  },
+  {
+   "title": "WoodTurningz: Wood pen blanks",
+   "url": "https://www.woodturningz.com/Wood_Pen_Blanks.html?showall=1"
+  },
+  {
+   "title": "Penn Museum, Expedition Magazine: Scutella, Patella, Paterna, Patina",
+   "url": "https://www.penn.museum/sites/expedition/scutella-patella-paterna-patina/"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383: annexes of the EU wildlife trade regulation (CITES lists)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Rivolta (Italy): Woodworking catalogue 2023",
+   "url": "https://riwoods.com/img/cms/Cataloghi/hobby-ing2023.pdf"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2025/1093: EUDR country risk list",
+   "url": "https://www.boe.es/doue/2025/1093/L00001-00003.pdf"
+  },
+  {
+   "title": "Woodwise UK: Thuya burr blanks (December 2026)",
+   "url": "https://www.woodwiseuk.co.uk/product-category/turning-blanks/thuya-burr-turning-blanks/"
+  },
+  {
+   "title": "Rare Woods USA: Price list, June 2021",
+   "url": "https://www.rarewoodsusa.com/wp-content/uploads/2021/06/wood_06_02_2021.pdf"
+  },
+  {
+   "title": "El Mouridi and others: Material symmetries in the burr wood of thuja (Maderas. Ciencia y tecnologia, 2011)",
+   "url": "https://revistas.ubiobio.cl/index.php/MCT/article/download/1308/1257"
+  },
+  {
+   "title": "Le360: Le thuya doit devenir une grande cause nationale (January 2024)",
+   "url": "https://fr.le360.ma/societe/le-thuya-doit-devenir-une-grande-cause-nationale_RURNYTDZ4BD3DKW46F2WFQU6LI/",
+   "lang": "fr"
+  },
+  {
+   "title": "TurnTex: Using Cactus Juice stabilising resin",
+   "url": "https://turntex.com/help-center/cactus-juice-stabilizing-resources/60-using-cactus-juice"
+  },
+  {
+   "title": "Eurotechni (France): Wood for knife handles, burl blocks",
+   "url": "https://www.eurotechni.com/fr/76--bois?resultsPerPage=99"
+  },
+  {
+   "title": "The Wood Database: Olive",
+   "url": "https://www.wood-database.com/olive/"
+  },
+  {
+   "title": "The Wood Database: Narra (amboyna burl)",
+   "url": "https://www.wood-database.com/narra/"
+  },
+  {
+   "title": "The Wood Database: East Indian rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "Fritz Kohl (veneer maker, Germany): Nussbaum Maser (walnut burl)",
+   "url": "https://fritz-kohl.de/furnier/nussbaum-maser/"
+  },
+  {
+   "title": "Fritz Kohl (veneer maker, Germany): Amboina Maser",
+   "url": "https://fritz-kohl.de/furnier/amboina-maser/"
+  },
+  {
+   "title": "UK Integrated Online Tariff, heading 4407 (December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

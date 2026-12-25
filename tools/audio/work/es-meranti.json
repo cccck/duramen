@@ -1,0 +1,60 @@
+{
+ "key": "79d14c52980c42fd",
+ "seconds": 116.9,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.8,
+   "gap": 0.6,
+   "text": "El Banco Mundial mira todos los meses cinco precios de la madera, y tres son de meranti. Una troza, un tablero y una tabla. O sea que, cuando su cliente le diga que ha leído en internet que la madera tropical está a setecientos dólares el metro cúbico, lo que ha leído es el precio de esa tabla, puesta en un puerto británico. No se altere. Explíquele lo que hay del puerto a su almacén.",
+   "heard": "El Banco Mundial mira todos los meses cinco precios de la madera y tres son de Meranti. Una troza, un tablero y una tabla. O sea que, cuando su cliente le diga que ha leído en internet que la madera tropical está a 700 dólares el metro cúbico, lo que ha leído es el precio de esa tabla, puesta en un puerto británico. No se altere. Explíquele lo que hay del puerto a su almacén."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.2,
+   "gap": 0.66,
+   "text": "Lo que no va a encontrar en internet es qué meranti le están vendiendo a usted. El nombre es el mismo para una madera seria y para otra que casi flota en la mano. Hágame caso y llévese al almacén la báscula del baño. Una pieza de tres metros, con ciento cincuenta y cinco milímetros de ancho y cincuenta y dos de grueso, tiene que pesar algo más de trece kilos si la ventana va para Bélgica.",
+   "heard": "Lo que no va a encontrar en internet es qué meranti le están vendiendo a usted. El nombre es el mismo para una madera seria y para otra que casi flota en la mano. Hágame caso y llévese al almacén la báscula del baño. Una pieza de 3 metros, con 155 milímetros de ancho y 52 de grueso, tiene que pesar algo más de 13 kilos si la ventana va para Bélgica."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 17.3,
+   "gap": 0.56,
+   "text": "Con once le basta para Holanda o para Alemania. Si se queda en nueve, los alemanes no la admiten en una ventana, y yo tampoco la pondría.",
+   "heard": "Con 11 le basta para Holanda, o para Alemania. Si se queda en 9, los alemanes no la admiten en una ventana, y yo tampoco la pondría."
+  },
+  {
+   "part": 3,
+   "score": 0.011,
+   "seed": 11,
+   "pace": 14.7,
+   "gap": 0.82,
+   "text": "Y la ventana, ¿dura? En Australia fueron a mirar ciento ochenta y siete. Había nueve podridas, por abajo, en las juntas, y a casi todas hacía quince años que nadie les daba una mano de pintura. Con ese dato se puede vender, siempre que el cliente se lleve apuntado cuándo le toca pintar.",
+   "heard": "¿Y la ventana, dura? En Australia fueron a mirar 187. Había nueve podridas, por abajo, en las juntas. Y a casi todas hacía 15 años que nadie les daba una mano de pintura. Con ese dato, se puede vender. Siempre que el cliente se lleve apuntado cuando le toca pintar."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.2,
+   "gap": 0.92,
+   "text": "En Estados Unidos, por cierto, la vendieron como caoba de Filipinas. Los de la caoba de verdad fueron a quejarse en mil novecientos veinticinco, y aquello se resolvió unos treinta años después. Se puede decir caoba, sentenciaron, pero sin quitarle nunca lo de Filipinas.",
+   "heard": "En Estados Unidos, por cierto, la vendieron como caoba de Filipinas. Los de la caoba de verdad fueron a quejarse en 1925, y aquello se resolvió unos 30 años después. Se puede decir caoba, sentenciaron, pero sin quitarle nunca lo de Filipinas."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.9,
+   "gap": 0.78,
+   "text": "Hoy el lío es otro. Las paredes de las casas rodantes de allí son de este tablero, que venía de Indonesia, y ahora, salvo que la fábrica tenga tarifa propia, le cargan casi un cincuenta y nueve por ciento de derechos. Se han ido a comprar a Malasia. Si usted compra allí, ya sabe por qué le tardan en contestar.",
+   "heard": "Hoy el lío es otro. Las paredes de las casas rodantes de allí son de este tablero, que venía de Indonesia, y ahora, salvo que la fábrica tenga tarifa propia, le cargan casi un 59% de derechos. Se han ido a comprar a Malasia. Si usted compra allí, ya sabe por qué le tardan en contestar."
+  }
+ ]
+}

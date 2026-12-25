@@ -1,0 +1,141 @@
+{
+ "id": "black-walnut",
+ "family": "Juglandaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Nogal negro",
+  "Nogal negro americano",
+  "American walnut",
+  "American black walnut",
+  "Ořešák černý",
+  "Noyer noir",
+  "Schwarznuss"
+ ],
+ "countries": [
+  "US",
+  "CA"
+ ],
+ "plantations": [
+  "CZ",
+  "SK",
+  "HU",
+  "RO",
+  "DE"
+ ],
+ "density": {
+  "min": 550,
+  "max": 660,
+  "typical": 610
+ },
+ "janka": 4490,
+ "durability": 3,
+ "stability": 4,
+ "workability": 5,
+ "shrinkage": {
+  "radial": 5.5,
+  "tangential": 7.8
+ },
+ "uses": [
+  "furniture",
+  "veneer",
+  "interior-panelling",
+  "joinery",
+  "flooring",
+  "turning",
+  "carving",
+  "musical-instruments",
+  "small-objects",
+  "knife-handles"
+ ],
+ "hex": [
+  "#6b4a35",
+  "#4a3226",
+  "#8a6a50"
+ ],
+ "related": [
+  "european-walnut",
+  "black-cherry",
+  "white-oak",
+  "koa"
+ ],
+ "price": {
+  "band": 3,
+  "tradeEurM3": [
+   1894,
+   2131
+  ],
+  "retailUsdBf": [
+   10.1,
+   18
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2018,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: black walnut",
+   "url": "https://www.wood-database.com/black-walnut/"
+  },
+  {
+   "title": "Latham Timber: American black walnut",
+   "url": "https://www.lathamtimber.co.uk/products/hardwoods/north-american/black-walnut"
+  },
+  {
+   "title": "Illinois DNR: national and regional markets",
+   "url": "https://dnr.illinois.gov/conservation/forestry/wooden-dollars/national-and-regional-markets.html"
+  },
+  {
+   "title": "Missouri Department of Conservation: timber prices, April to June 2026",
+   "url": "https://research.mdc.mo.gov/project-updates/timber-price-trends-apr-june-2026"
+  },
+  {
+   "title": "Global Wood: China market, March 2026",
+   "url": "https://globalwood.org/news/2026/news_20260316a.htm"
+  },
+  {
+   "title": "Purdue Extension: black walnut FNR-278-W",
+   "url": "https://www.extension.purdue.edu/extmedia/FNR/FNR-278-W.pdf"
+  },
+  {
+   "title": "Global Times: China resumes US log imports",
+   "url": "https://www.globaltimes.cn/page/202511/1347624.shtml"
+  },
+  {
+   "title": "Wikipedia: Juglans nigra",
+   "url": "https://en.wikipedia.org/wiki/Juglans_nigra"
+  },
+  {
+   "title": "US Proclamation 11048 of 20 July 2026: additional duties on goods of Canada",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-23/html/2026-14997.htm"
+  },
+  {
+   "title": "Fijnhout Drenthe: price list, 10 April 2026 (Dutch)",
+   "url": "https://fijnhoutdrenthe.nl/wp-content/uploads/2026/04/Prijslijst-10-april-2026-NL.pdf"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Timberline: timber catalogue, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Rare Woods USA: American walnut, prices",
+   "url": "https://www.rarewoodsusa.com/species/walnut-american/"
+  }
+ ]
+}

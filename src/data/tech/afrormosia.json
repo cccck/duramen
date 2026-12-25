@@ -1,0 +1,256 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.57,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 100.9,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 11.83,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 66,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 6980,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.2,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.2,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 9.9,
+   "s": [
+    1
+   ]
+  },
+  "fsp_pct": {
+   "v": 20,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   2
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 1,
+  "useClass": 4,
+  "s": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks"
+  ],
+  "schedule": "CIRAD 4 (55 °C / 82 % → 65 °C / 24 %)",
+  "s": [
+   1,
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": "moderate",
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   4,
+   5,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   30,
+   31,
+   32
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Afrormosia",
+   "url": "https://www.wood-database.com/afrormosia/"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ATIBT, ITTO; Quae 2017)",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (June 2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "PROTA: Pericopsis elata",
+   "url": "https://plantuse.plantnet.org/en/Pericopsis_elata_(PROTA)"
+  },
+  {
+   "title": "Vandecasteele: Afrormosia",
+   "url": "https://vandecasteele.be/en/afrormosia-wood"
+  },
+  {
+   "title": "Teknos UK: Moisture content and machining tolerances (joinery)",
+   "url": "https://www.teknos.com/globalassets/teknos.uk/industry/industrial-wood/technical-manual/application-guidelines/moisture-content--machining-tolerances.pdf"
+  },
+  {
+   "title": "iTeh Standards: SIST EN 13226:2025, solid parquet (summary page)",
+   "url": "https://standards.iteh.ai/catalog/standards/sist/e81be43b-4efc-4cb4-8f33-78af7d8be0a4/sist-en-13226-2025"
+  },
+  {
+   "title": "J. Gibson McIlvain: Sapele",
+   "url": "https://www.mcilvain.com/sapele/"
+  },
+  {
+   "title": "Sika Marine Application Guide: Teak Decking",
+   "url": "https://nor.sika.com/dam/dms/no01/e/SikaTeakDecking_WEB.pdf"
+  },
+  {
+   "title": "ATIBT Pamphlet 5: Measurement, dimensions and allowances of sawn tropical timber (November 2023)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/Contrats-et-usages-Bois-tropicaux/PAMPHLET-5-MEASUREMENT-DIMENSIONS-AND-ALLOWANCES-OF-SAWN-TROPICAL-TIMBER.pdf"
+  },
+  {
+   "title": "Hausjournal: Afrormosia, properties and use (in German)",
+   "url": "https://www.hausjournal.net/afrormosia"
+  },
+  {
+   "title": "J. Gibson McIlvain: Afrormosia",
+   "url": "https://www.mcilvain.com/afrormosia/"
+  },
+  {
+   "title": "ATIBT technical sheet 12: Gluing tropical timber",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/12-GLUING-TROPICAL-TIMBER.pdf"
+  },
+  {
+   "title": "VeneerWorld (JAF): available veneers",
+   "url": "https://veneer-world.com/en/Veneers"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Pericopsis elata",
+   "url": "https://www.delta-intkey.com/wood/en/www/pappeela.htm"
+  },
+  {
+   "title": "ATIBT: Grading rules of African sawn timber (April 1999, French and English)",
+   "url": "https://www.atibt.org/wp-content/uploads/2018/09/R%C3%A8gles-ATIBT-aviv%C3%A9s-afrique-FR-EN-.pdf"
+  },
+  {
+   "title": "NHLA rulebook 2019, as handed out by the US distributor HDI (now ADENTRA)",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "The Wood Database: Teak",
+   "url": "https://www.wood-database.com/teak/"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Milicia excelsa",
+   "url": "https://www.delta-intkey.com/wood/en/www/mormiexc.htm"
+  },
+  {
+   "title": "Species+: Pericopsis elata, listings and quotas",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/18339/legal"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, EU wildlife trade annexes",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:23, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 29:23, 1-15 December 2025",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8662&no=1"
+  },
+  {
+   "title": "Fijnhout Drenthe: Afrormosia (in Dutch, price list)",
+   "url": "https://fijnhoutdrenthe.nl/produkt/afrormosia/"
+  },
+  {
+   "title": "ADENTRA Imports: stock list, May 2026",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1706719823/ADENTRA_Imports/Documents/Stock_Lists/ADENTRA_Imports_Current_Stock_List.pdf"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Tectona grandis",
+   "url": "https://www.delta-intkey.com/wood/en/www/vertegra.htm"
+  },
+  {
+   "title": "UK Integrated Online Tariff: heading 4407, sawn wood",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "The Wood Database: Iroko",
+   "url": "https://www.wood-database.com/iroko/"
+  },
+  {
+   "title": "The Wood Database: Merbau",
+   "url": "https://www.wood-database.com/merbau/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff (TARIC data) for heading 4407, as published by HMRC for Northern Ireland, read 23 December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

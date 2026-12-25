@@ -1,0 +1,125 @@
+{
+ "id": "european-larch",
+ "family": "Pinaceae",
+ "kind": "softwood",
+ "tradeNames": [
+  "Modřín opadavý",
+  "alerce",
+  "mélèze",
+  "Lärche",
+  "larice",
+  "modřín",
+  "modřín evropský",
+  "modrzew",
+  "lariks",
+  "Sudeten larch",
+  "Alpine larch"
+ ],
+ "countries": [
+  "AT",
+  "CH",
+  "IT",
+  "FR",
+  "DE",
+  "CZ",
+  "SK",
+  "PL",
+  "SI",
+  "RO"
+ ],
+ "plantations": [
+  "GB",
+  "SE",
+  "DK",
+  "BE"
+ ],
+ "density": {
+  "min": 440,
+  "max": 850,
+  "typical": 580
+ },
+ "janka": 3290,
+ "durability": 3,
+ "stability": 3,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 4.2,
+  "tangential": 8.2
+ },
+ "uses": [
+  "cladding",
+  "construction",
+  "decking",
+  "doors-windows",
+  "flooring",
+  "joinery",
+  "furniture",
+  "boatbuilding",
+  "interior-panelling",
+  "heritage"
+ ],
+ "hex": [
+  "#bd7a48",
+  "#d6a273",
+  "#94562f"
+ ],
+ "related": [
+  "douglas-fir",
+  "western-red-cedar",
+  "scots-pine",
+  "european-oak"
+ ],
+ "price": {
+  "band": 1,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   2.2,
+   6.6
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2026,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: European Larch",
+   "url": "https://www.wood-database.com/european-larch/"
+  },
+  {
+   "title": "LWF Wissen 69: Wood of the larch (German)",
+   "url": "https://lfl.bayern.de/mam/cms04/waldschutz/dateien/das_holz_der_laerche_w69.pdf"
+  },
+  {
+   "title": "LWF Wissen 57: comparative table of softwoods (German)",
+   "url": "https://lwf.bayern.de/mam/cms04/waldschutz/dateien/lwf-wissen_57-12.pdf"
+  },
+  {
+   "title": "Long-term field test of larch durability",
+   "url": "https://agris.fao.org/search/en/records/65df460263b8185d9cabee9b"
+  },
+  {
+   "title": "Threatened Conifers: Fitzroya cupressoides (alerce of Chile)",
+   "url": "https://threatenedconifers.rbge.org.uk/conifers/fitzroya-cupressoides"
+  },
+  {
+   "title": "MercoPress: Siberian larch supply overview, August 2026",
+   "url": "https://en.mercopress.com/2026/08/03/why-europe-still-buys-siberian-larch-properties-supply-overview"
+  },
+  {
+   "title": "Pila Cigna: dried larch boards, prices, December 2026 (Czech)",
+   "url": "https://suche-rezivo.cz/modrin-evropsky/"
+  },
+  {
+   "title": "Kloboucká lesní: dried 50 mm larch, price by the pack, December 2026 (Czech)",
+   "url": "https://eshopklobouckalesni.cz/modrin-50/truhlarske-rezivo-susene-modrin-50-mm-ab-5599/produkt"
+  },
+  {
+   "title": "Scottish Wood: price guide, June 2026",
+   "url": "https://scottishwood.co.uk/pricing-guide/"
+  }
+ ]
+}

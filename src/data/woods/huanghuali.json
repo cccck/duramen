@@ -1,0 +1,86 @@
+{
+ "id": "huanghuali",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Chuang-chua-li",
+  "Hainan huanghuali",
+  "fragrant rosewood",
+  "scented rosewood",
+  "huali"
+ ],
+ "countries": [
+  "CN"
+ ],
+ "plantations": [
+  "CN"
+ ],
+ "density": {
+  "min": 700,
+  "max": 970,
+  "typical": 950
+ },
+ "janka": null,
+ "durability": null,
+ "stability": null,
+ "workability": null,
+ "shrinkage": null,
+ "uses": [
+  "furniture",
+  "carving",
+  "small-objects",
+  "medicinal",
+  "incense-perfume",
+  "inlay",
+  "heritage"
+ ],
+ "hex": [
+  "#b0703a",
+  "#7c3f22",
+  "#d39a55",
+  "#4d2a1c"
+ ],
+ "related": [
+  "zitan",
+  "siamese-rosewood",
+  "agarwood",
+  "indian-rosewood"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": null,
+  "usdKg": [
+   286,
+   1000
+  ]
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "VU",
+  "iucnYear": 1998,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "CITESwoodID: Dalbergia odorifera",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabfaodo.htm"
+  },
+  {
+   "title": "The Wood Database: China's hongmu species",
+   "url": "https://www.wood-database.com/chinas-hongmu-species/"
+  },
+  {
+   "title": "Apollo: Huanghuali furniture",
+   "url": "https://apollo-magazine.com/huanghuali-classical-chinese-furniture/"
+  },
+  {
+   "title": "BMC Plant Biology 2023: telling D. odorifera from D. tonkinensis",
+   "url": "https://bmcplantbiol.biomedcentral.com/articles/10.1186/s12870-023-04513-3"
+  },
+  {
+   "title": "TRAFFIC: China's rosewood market",
+   "url": "https://www.traffic.org/site/assets/files/19229/rosewood_market_full_report_final.pdf"
+  }
+ ]
+}

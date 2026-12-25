@@ -1,0 +1,135 @@
+---
+/** Three drawings for the guide. Shapes are computed so rings and pores look grown, not ruled; the seed is fixed so builds match. */
+import { t, type Lang, type UiKey } from '../lib/i18n.ts';
+
+interface Props { lang: Lang; name: string }
+const { lang, name } = Astro.props;
+let seed = 20261223;
+const rnd = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
+const label = (key: string) => t(lang, `diagram.${key}` as UiKey);
+
+/** A slightly lopsided ring of radius r. */
+function ring(cx: number, cy: number, r: number): string {
+  const points = Array.from({ length: 48 }, (_, i) => {
+    const a = (i / 48) * Math.PI * 2;
+    const k = r * (1 + 0.022 * Math.sin(a * 2 + 0.6) + 0.014 * Math.sin(a * 3 + 1.9) + 0.006 * Math.sin(a * 7));
+    return `${(cx + k * Math.cos(a)).toFixed(1)} ${(cy + k * Math.sin(a)).toFixed(1)}`;
+  });
+  return `M${points.join('L')}Z`;
+}
+const widths = Array.from({ length: 26 }, () => 0.7 + rnd() * 0.9);
+const total = widths.reduce((a, b) => a + b, 0);
+const radii = widths.map((_, i) => (widths.slice(0, i + 1).reduce((a, b) => a + b, 0) / total));
+
+const trunkLabels = [
+  { key: 'bark', x: 214, y: 34, tx: 420, ty: 30 }, { key: 'sapwood', x: 283, y: 92, tx: 420, ty: 92 },
+  { key: 'heartwood', x: 246, y: 168, tx: 420, ty: 160 }, { key: 'ring', x: 270, y: 205, tx: 420, ty: 228 }, { key: 'pith', x: 180, y: 182, tx: 420, ty: 296 },
+];
+
+const cuts = ['flat', 'rift', 'quarter'] as const;
+const plank = (kind: (typeof cuts)[number]) => {
+  if (kind === 'flat') return Array.from({ length: 9 }, (_, i) => { const w = 12 + i * 11; const h = 40 + i * 26; return `M${80 - w} 250C${80 - w * 0.9} ${250 - h * 0.7} ${80 - w * 0.35} ${250 - h} 80 ${250 - h}S${80 + w * 0.9} ${250 - h * 0.7} ${80 + w} 250`; });
+  const n = kind === 'quarter' ? 15 : 10;
+  return Array.from({ length: n }, (_, i) => { const x = 6 + (i * 148) / (n - 1); const bend = kind === 'rift' ? 5 : 1.5; return `M${x.toFixed(1)} 0C${(x + bend).toFixed(1)} 80 ${(x - bend).toFixed(1)} 170 ${x.toFixed(1)} 250`; });
+};
+const flecks = Array.from({ length: 34 }, () => ({ x: 8 + rnd() * 132, y: 8 + rnd() * 232, w: 6 + rnd() * 16 }));
+
+/** Pores on a 150 by 150 window of end grain: three growth rings, pore size by position within the ring. */
+function pores(kind: string) {
+  const out: { x: number; y: number; r: number }[] = [];
+  if (kind === 'none') return out;
+  const tries = kind === 'diffuse' ? 420 : 620;
+  for (let i = 0; i < tries; i++) {
+    const [x, y] = [rnd() * 150, rnd() * 150];
+    const within = (y % 50) / 50;
+    const r = kind === 'ring' ? (within < 0.24 ? 3.4 + rnd() * 1.3 : 0.8 + rnd() * 0.4) : kind === 'semi' ? 3.4 - within * 2.5 + rnd() * 0.4 : 1.3 + rnd() * 0.5;
+    if (y - r < 0 || y + r > 150 || out.some((o) => Math.hypot(o.x - x, o.y - y) < (o.r + r) * (kind === 'ring' && within >= 0.24 ? 2.6 : 1.45))) continue;
+    out.push({ x, y, r });
+  }
+  return out;
+}
+const grains = [
+  { key: 'softwood', kind: 'none', fill: '#e8c89a', late: '#b0713a' }, { key: 'ringporous', kind: 'ring', fill: '#d8b483', late: '#c39a63' },
+  { key: 'semiporous', kind: 'semi', fill: '#8c6143', late: '#6d4830' }, { key: 'diffuse', kind: 'diffuse', fill: '#dfb892', late: '#c99b73' },
+];
+---
+{name === 'trunk' && (
+  <figure class="diagram">
+    <svg viewBox="0 0 720 360" role="img" aria-label={label('trunk.alt')}>
+      <path d={ring(180, 182, 168)} fill="#5a4433" />
+      <path d={ring(180, 182, 157)} fill="#e9d3a8" />
+      <path d={ring(180, 182, 157 * 0.7)} fill="#9a5230" />
+      {radii.slice(0, -1).map((k) => <path d={ring(180, 182, 157 * k)} fill="none" stroke={k < 0.7 ? '#6d3318' : '#c9a566'} stroke-width="1.5" />)}
+      <circle cx="180" cy="182" r="4.5" fill="#3b1c0d" />
+      {trunkLabels.map((l) => (
+        <g>
+          <path d={`M${l.x} ${l.y}L${l.tx - 12} ${l.ty}`} stroke="#15201a" stroke-width="1.5" fill="none" />
+          <circle cx={l.x} cy={l.y} r="3.5" fill="#15201a" stroke="#f7faf6" />
+          <text x={l.tx} y={l.ty} class="strong">{label(l.key)}</text>
+          <text x={l.tx} y={l.ty + 20}>{label(`${l.key}.text`)}</text>
+        </g>
+      ))}
+    </svg>
+    <dl class="terms">{trunkLabels.map((l) => <div><dt>{label(l.key)}</dt><dd>{label(`${l.key}.text`)}</dd></div>)}</dl>
+    <figcaption>{label('trunk.caption')}</figcaption>
+  </figure>
+)}
+{name === 'cuts' && (
+  <figure class="diagram three">
+    {cuts.map((kind) => (
+      <div>
+        <svg viewBox="0 0 160 360" role="img" aria-label={`${label(kind)}: ${label(`${kind}.text`)}`}>
+          <rect width="160" height="250" fill="#d9a873" />
+          {plank(kind).map((d) => <path d={d} fill="none" stroke="#8d5429" stroke-width="1.6" />)}
+          {kind === 'quarter' && flecks.map((f) => <rect x={f.x} y={f.y} width={f.w} height="1.6" fill="#f0d3a8" />)}
+          <g transform="translate(80 308)">
+            <clipPath id={`cut-${kind}`}><circle r="44" /></clipPath>
+            <circle r="44" fill="#e9d3a8" stroke="#5a4433" stroke-width="3" />
+            {[8, 14, 20, 26, 32, 38].map((r) => <circle r={r} fill="none" stroke="#b98a55" stroke-width="1" />)}
+            <g clip-path={`url(#cut-${kind})`}><rect x="-26" y="-5" width="52" height="10" transform={kind === 'flat' ? 'translate(0 -24)' : kind === 'rift' ? 'rotate(-90) translate(-13 -22)' : 'translate(0 0)'} fill="#c2321d" /></g>
+          </g>
+        </svg>
+        <p><strong>{label(kind)}</strong>{label(`${kind}.text`)}</p>
+      </div>
+    ))}
+    <figcaption>{label('cuts.caption')}</figcaption>
+  </figure>
+)}
+{name === 'pores' && (
+  <figure class="diagram four">
+    {grains.map((g) => (
+      <div>
+        <svg viewBox="0 0 150 150" role="img" aria-label={`${label(g.key)}: ${label(`${g.key}.text`)}`}>
+          <rect width="150" height="150" fill={g.fill} />
+          {[0, 1, 2].map((i) => <rect y={i * 50 + (g.kind === 'none' ? 30 : 44)} width="150" height={g.kind === 'none' ? 20 : 6} fill={g.late} opacity={g.kind === 'none' ? 0.85 : 0.6} />)}
+          {Array.from({ length: 12 }, (_, i) => <path d={`M${6 + i * 12.5} 0v150`} stroke={g.late} stroke-width="0.8" opacity="0.7" />)}
+          {pores(g.kind).map((p) => <circle cx={p.x.toFixed(1)} cy={p.y.toFixed(1)} r={p.r.toFixed(1)} fill="#2b1a10" />)}
+        </svg>
+        <p><strong>{label(g.key)}</strong>{label(`${g.key}.text`)}</p>
+      </div>
+    ))}
+    <figcaption>{label('pores.caption')}</figcaption>
+  </figure>
+)}
+<style>
+  .diagram { background: var(--sheet); padding: clamp(1rem, 3vw, 2rem); font-family: var(--sans); }
+  svg { display: block; width: 100%; height: auto; }
+  text { font: 400 15px var(--sans); fill: var(--ink-2); }
+  .strong { font-weight: 700; font-size: 18px; fill: var(--ink); }
+  .three, .four { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+  .four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .three p, .four p { font-size: 0.875rem; line-height: 1.4; margin-top: 0.75rem; color: var(--ink-2); }
+  .three strong, .four strong { display: block; color: var(--ink); font-size: 1rem; }
+  figcaption { grid-column: 1 / -1; font-size: 0.875rem; color: var(--ink-2); margin-top: 0.75rem; }
+  .terms { display: none; }
+  @media (max-width: 40rem) {
+    .four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .three { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; }
+    .three > div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; }
+    text { display: none; }
+    .strong { display: inline; font-size: 30px; }
+    .terms { display: grid; gap: 0.4rem; margin-top: 1rem; font-size: 0.875rem; }
+    .terms dt { font-weight: 700; }
+  }
+  @media (forced-colors: active) { text, .strong { fill: CanvasText; } g > path { stroke: CanvasText; } }
+</style>

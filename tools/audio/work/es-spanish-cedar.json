@@ -1,0 +1,51 @@
+{
+ "key": "c1d989d93f997dac",
+ "seconds": 118.4,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.1,
+   "gap": 0.76,
+   "text": "Si alguien le ofrece cedro americano a trescientos cuarenta dólares el metro cúbico, no se ría, que ese precio existe. Lo que pasa es que existe dentro del Perú, y el dato es de mayo de dos mil veintiséis. Entre aquel aserradero y una tienda de Estados Unidos hay una cámara, unos permisos, un barco y unas cuantas tablas que no pasan la selección, y el mismo metro acaba costando más de tres mil ochocientos. El que se lo ofrezca como precio de barco, o es nuevo o piensa que el nuevo es usted.",
+   "heard": "Si alguien le ofrece cedro americano a 340 dólares el metro cúbico, no se ría que ese precio existe. Lo que pasa es que existe dentro del Perú y el dato es de mayo de 2026. Entre aquel aserradero y una tienda de Estados Unidos hay una cámara, unos permisos, un barco y unas cuantas tablas que no pasan la selección y el mismo metro acaba costando más de 3,800. El que se lo ofrezca como precio de barco, o es nuevo, o piensa que el nuevo es usted."
+  },
+  {
+   "part": 1,
+   "score": 0.007,
+   "seed": 11,
+   "pace": 15.9,
+   "gap": 0.84,
+   "text": "El cliente paga por el olor. Corte una esquina, acérquesela y cállese un momento, que eso es media venta. La otra media es que la tabla no llore. Esta madera lleva una goma pegajosa, y si en la cámara no la fijaron sigue saliendo, encima de los puros o de las camisas, hasta que alguien cambia el forro. Por eso al aserradero se le pregunta una cosa que casi nadie pregunta, cómo fijaron la resina. Si le dan una temperatura, siga hablando. Si le dicen que no se preocupe, preocúpese.",
+   "heard": "El cliente paga por el olor. Corte una esquina, acérquesela y cállese un momento, que eso es media venta. La otra media es que la tabla no llore. Esta madera lleva una goma pegajosa y si en la cámara no la fijaron sigue saliendo, encima de los puros o de las camisas, hasta que alguien cambie el forro. Por eso al aserradero se le pregunta una cosa que casi nadie pregunta, cómo fijaron la resina. Si le dan una temperatura, siga hablando. Si le dicen que no se preocupe, preocúpese."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.6,
+   "gap": 1.02,
+   "text": "Pregunte también dónde creció. Cada vez se ofrece más cedro plantado en África, que es el mismo árbol, y el más joven pesa poco más de la mitad. Para forrar un cajón va de maravilla, y viaja sin permiso CITES. Para una contraventana que se moja, no. Ponga en el pedido un peso mínimo y se ahorrará la visita.",
+   "heard": "Pregunte también dónde creció. Cada vez se ofrece más cedro plantado en África, que es el mismo árbol, y el más joven pesa poco más de la mitad. Para forrar un cajón, va de maravilla, y viaja sin permiso CITES. Para una contraventana que se moja, no, ponga en el pedido un peso mínimo y se ahorrará la visita."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.1,
+   "gap": 0.78,
+   "text": "Y las piezas mejores guárdeselas al guitarrero. El mástil de una guitarra flamenca, si se hizo como manda la costumbre, es de cedro, y para eso hacen falta listones rectos, al cuarto y sin una gota de goma. Compra poco y paga bien.",
+   "heard": "y las piezas mejores guárdeselas al guitarrero. El mástil de una guitarra flamenca, si se hizo como manda la costumbre, es de cedro, y para eso hacen falta listones rectos, al cuarto y sin una gota de goma. Compra poco y paga bien."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.0,
+   "gap": 0.86,
+   "text": "Por cierto, que los puros vengan de veinticinco en veinticinco es cosa de Hacienda, o eso cuentan los coleccionistas. En la Guerra Civil americana les pusieron un impuesto y mandaron meterlos en cajas de cantidad fija. Así el inspector miraba la pila, multiplicaba y se iba a comer.",
+   "heard": "Por cierto, que los puros vengan de 25 en 25 es cosa de hacienda, o eso cuentan los coleccionistas. En la guerra civil americana les pusieron un impuesto y mandaron meterlos en cajas de cantidad fija. Así el inspector miraba la pila, multiplicaba y se iba a comer."
+  }
+ ]
+}

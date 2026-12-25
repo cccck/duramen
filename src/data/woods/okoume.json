@@ -1,0 +1,108 @@
+{
+ "id": "okoume",
+ "family": "Burseraceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Gaboon",
+  "Gabun",
+  "Angouma",
+  "Mfumu",
+  "N'kumi",
+  "N'goumi",
+  "Gaboon mahogany"
+ ],
+ "countries": [
+  "GA",
+  "GQ",
+  "CG",
+  "CM"
+ ],
+ "plantations": [
+  "GA"
+ ],
+ "density": {
+  "min": 350,
+  "max": 580,
+  "typical": 430
+ },
+ "janka": 1790,
+ "durability": 4,
+ "stability": 3,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 4.6,
+  "tangential": 7.1
+ },
+ "uses": [
+  "plywood",
+  "veneer",
+  "boatbuilding",
+  "interior-panelling",
+  "furniture",
+  "cigar-boxes",
+  "packaging"
+ ],
+ "hex": [
+  "#c99a80",
+  "#b57f62",
+  "#ddb8a0"
+ ],
+ "related": [
+  "sapele",
+  "khaya",
+  "meranti",
+  "birch"
+ ],
+ "price": {
+  "band": 1,
+  "tradeEurM3": [
+   390,
+   430
+  ],
+  "retailUsdBf": [
+   2.8,
+   4.3
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "VU",
+  "iucnYear": 1998,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database",
+   "url": "https://www.wood-database.com/okoume/"
+  },
+  {
+   "title": "CIRAD Tropix 2026 technical sheet",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Africa/OKOUME%202026_EN.PDF"
+  },
+  {
+   "title": "PROTA (Plant Resources of Tropical Africa): Aucoumea klaineana",
+   "url": "https://plantuse.plantnet.org/en/Aucoumea_klaineana_(PROTA)"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 February 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_February_2026.pdf"
+  },
+  {
+   "title": "Guidosse et al. 2022, review of okoumé ecology",
+   "url": "https://popups.uliege.be/1780-4507/index.php?id=19458"
+  },
+  {
+   "title": "Schweitzer, On the Edge of the Primeval Forest",
+   "url": "https://www.gutenberg.org/files/50015/50015-h/50015-h.htm"
+  },
+  {
+   "title": "Wood Store: price list of exotic timber, valid from 1 November 2024 (Czech)",
+   "url": "https://www.palubky-rezivo.eu/exoticke-rezivo/"
+  },
+  {
+   "title": "Wood Store: dried okoumé boards in stock, December 2026 (Czech)",
+   "url": "https://www.wood-shop.cz/kategorie-produktu/exoticke-fosny-a-prkna/okoume/"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "key": "db417c007a6e99ec",
+ "seconds": 117.3,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.056,
+   "seed": 11,
+   "pace": 13.0,
+   "gap": 0.64,
+   "text": "Na americkou třešeň chodí dvě reklamace a zákazník v obou prohraje. Radost z toho nemá nikdo, prodejce nejmíň.",
+   "heard": "Na americkou třešení chodí dvě reklamace a zákazník v obou prohraje. Radost z toho nemá nikdo, prodejce nejmíň."
+  },
+  {
+   "part": 1,
+   "score": 0.02,
+   "seed": 11,
+   "pace": 14.4,
+   "gap": 0.62,
+   "text": "První zní, že je prkno počmárané. Jsou na něm tenké černé čárky, jako když někdo zkouší propisku. To je klejotina, vyrobil si ji strom sám a americká pravidla ji trpí i v nejlepší třídě, ať je jí tam, kolik chce. Se žlutým okrajem je to stejné. Kdo si v nabídce přečetl první jakost a rozbalil tohle, ten zavolá, a vy mu budete do telefonu předčítat předpis. Fotka vyjde levněji. Najděte nejhorší prkno, jaké byste ještě vzali oba, vyfoťte ho a nechte si to podepsat.",
+   "heard": "První zní, že je pekno počmárané. Jsou na něm tenké černé čárky, jako když někdo zkouší propisku. To je klejotina. Vyrobil si ji strom sám a americká pravidla ji trpí i v nejlepší třídě. Ať je jí tam, kolik chce. Se žlutým okrajem je to stejné. Kdo si v nabídce přečetl první jakost a rozbalil tohle, ten zavolá. A vy mu budete do telefonu předčítat předpis. Fotka vyjde levněji. Najděte nejhorší prkno, jaké byste ještě vzali oba. Vyfotě ho a nechte si to podepsat."
+  },
+  {
+   "part": 2,
+   "score": 0.015,
+   "seed": 11,
+   "pace": 13.4,
+   "gap": 0.64,
+   "text": "Druhá reklamace přijde po létě. Z dílny odjel stůl růžový, u okna se za pár týdnů opálil a pod mísou s jablky zůstal bledý měsíc. Časem se to srovná samo. Jenom to musíte říct při podpisu, v září už to zní jako výmluva.",
+   "heard": "Druhá reklamace přijde po létě. Z dílny odjel stůl růžový, u okna se za pár týdnů opálil a pod mísou z jablky zůstal bledý měsíc. Časem se to srovná samo. Jenom to musíte říct při podpisu. V září už to zní jako výmluva."
+  },
+  {
+   "part": 3,
+   "score": 0.036,
+   "seed": 11,
+   "pace": 13.7,
+   "gap": 0.8,
+   "text": "A co cena? V Pensylvánii stála třešeň nastojato ještě v roce dva tisíce sedmnáct dvakrát tolik co bílý dub a dneska stojí míň než on. Lidi přestala bavit červená. Ze sedmi prken, která Američané pošlou za hranice, jich šest skončí v Číně, takže stačí, aby v Číně zaváhali, a najednou je z čeho vybírat. Mějte tou dobou někde rozjednanou poptávku.",
+   "heard": "A k co cena? V Pensylvánii stála třešeň na stojato ještě v roce 2017 dvakrát tolik co Bílý dub a dneska stojí méně než on. Lidi přestala bavit červená. Ze sedmi prken, která američané pošlou za hranice, jich šest skončí v Číně, takže stačí, aby v Číně zaváhali, a najednou je z čeho vybírat. Mějte tou dobou někde rozjednanou poptávku."
+  },
+  {
+   "part": 4,
+   "score": 0.034,
+   "seed": 11,
+   "pace": 13.6,
+   "gap": 0.66,
+   "text": "A než zavřou kontejner, chtějte papír. Úředníkům na hranici Evropské unie nestačí, že je dřevo suché. Potřebujete třeba potvrzení, že mělo půl hodiny padesát šest stupňů až uprostřed prkna.",
+   "heard": "A než zavřou kontejner, chtějte papír. Úředníkům na hranici Evropské unie nestačí, že je dřevo suché. Potřebujete třeba potvrzení, že mělo půl hodiny 56°C až uprostřed prkna."
+  },
+  {
+   "part": 5,
+   "score": 0.039,
+   "seed": 11,
+   "pace": 14.2,
+   "gap": 0.6,
+   "text": "Jen se s ní moc nechlubte před hajným. On tomu stromu říká střemcha a v evropských lesích na písku ho desítky let káceli, trhali ze země a natírali mu pařezy. Roste vesele dál. Někteří lesníci to už vzdali a čekají, že z něj jednou budou prkna.",
+   "heard": "Jen se s ní moc nechlupte před hajným. On tomu stromu říká střemcha a v evropských lesích na písku ho desítky let káceli, trhali ze země a natírali mu pařezy. Roste veselé dál. Někteří lesníci to už vzdali a čekají, že s něj jednou budou prkna."
+  }
+ ]
+}

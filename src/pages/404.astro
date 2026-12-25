@@ -1,0 +1,15 @@
+---
+import Page from '../layouts/Page.astro';
+import { LANGS, t } from '../lib/i18n.ts';
+import { href } from '../lib/routes.ts';
+---
+<Page lang="es" view="home" title={t('es', 'notfound.title')}>
+  <div class="wrap section">
+    <h1>{t('es', 'notfound.title')}</h1>
+    <ul>{LANGS.map((l) => <li lang={l}><p>{t(l, 'notfound.text')}</p><a class="button" href={href(l, 'home')}>{t(l, 'notfound.back')}</a></li>)}</ul>
+  </div>
+</Page>
+<style>
+  ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 2rem; margin-top: 2.5rem; }
+  li { display: grid; gap: 1rem; justify-items: start; align-content: space-between; }
+</style>

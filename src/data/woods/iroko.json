@@ -1,0 +1,113 @@
+{
+ "id": "iroko",
+ "family": "Moraceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Kambala",
+  "Odum",
+  "Mvule",
+  "Moreira",
+  "Intule",
+  "Oji",
+  "African teak"
+ ],
+ "countries": [
+  "CM",
+  "GH",
+  "CI",
+  "GA",
+  "CG",
+  "CD",
+  "NG",
+  "CF",
+  "BJ",
+  "GQ",
+  "AO",
+  "MZ"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 550,
+  "max": 750,
+  "typical": 660
+ },
+ "janka": 5310,
+ "durability": 1,
+ "stability": 4,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 3.3,
+  "tangential": 4.8
+ },
+ "uses": [
+  "joinery",
+  "boatbuilding",
+  "decking",
+  "doors-windows",
+  "flooring",
+  "furniture",
+  "cladding",
+  "construction",
+  "veneer",
+  "carving"
+ ],
+ "hex": [
+  "#9a6b36",
+  "#7d5429",
+  "#b98a4c"
+ ],
+ "related": [
+  "teak",
+  "afrormosia",
+  "merbau",
+  "khaya"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": [
+   870,
+   1198
+  ],
+  "retailUsdBf": [
+   5.2,
+   11
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "NT",
+  "iucnYear": 1998,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database",
+   "url": "https://www.wood-database.com/iroko/"
+  },
+  {
+   "title": "CIRAD Tropix 2026 technical sheet",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Africa/IROKO%202026_EN.PDF"
+  },
+  {
+   "title": "PROTA (Plant Resources of Tropical Africa): Milicia excelsa",
+   "url": "https://plantuse.plantnet.org/en/Milicia_excelsa_(PROTA)"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 February 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_February_2026.pdf"
+  },
+  {
+   "title": "Biogeosciences 2011, iroko and the oxalate-carbonate pathway",
+   "url": "https://bg.copernicus.org/articles/8/1755/2011/"
+  },
+  {
+   "title": "Wood Store: price list of exotic timber, valid from 1 November 2024 (Czech)",
+   "url": "https://www.palubky-rezivo.eu/exoticke-rezivo/"
+  },
+  {
+   "title": "Rare Woods USA: Iroko, prices",
+   "url": "https://www.rarewoodsusa.com/species/iroko/"
+  }
+ ]
+}

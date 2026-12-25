@@ -1,0 +1,109 @@
+.map-head { padding-block: clamp(1.75rem, 4vw, 3rem) 1.5rem; display: grid; gap: 0.9rem; }
+.map-filters { --fields: minmax(0, 1.3fr) minmax(0, 1.15fr) minmax(0, 1.1fr) minmax(0, 0.8fr); display: grid; grid-template-columns: var(--fields) auto; gap: 0.9rem; align-items: end; padding-bottom: 1rem; }
+.map-count { grid-column: 1 / -1; font-weight: 700; white-space: nowrap; }
+.map-none { grid-column: 1 / -1; max-width: 46rem; font-weight: 600; }
+.map-none:empty { position: absolute; }
+.atlas { background: var(--sheet); border-block: 1px solid var(--line); }
+.atlas .wrap { max-width: 112rem; display: grid; grid-template-columns: minmax(0, 1fr) 23rem; gap: 0 2rem; }
+.stage { position: relative; align-self: start; overflow: hidden; scroll-margin-top: -1.2rem; }
+.stage .world { cursor: grab; touch-action: pan-y; }
+.stage .world.panning { cursor: grabbing; }
+.stage .world[data-zoomed] { touch-action: none; }
+.stage .world circle { transition: opacity 0.2s; }
+.stage .world circle.off { display: none; }
+.stage .world circle.on { fill-opacity: 1; stroke: var(--ink); stroke-width: 2.5; }
+.zoom { position: absolute; right: 0; top: 1rem; display: grid; justify-items: end; gap: 0.35rem; pointer-events: none; }
+.zoom button { width: 2.75rem; height: 2.75rem; padding: 0; border: 1px solid var(--ink-3); background: var(--sheet); border-radius: 3px; display: grid; place-items: center; pointer-events: auto; outline-offset: -3px; }
+.zoom button:hover { background: var(--paper); border-color: var(--ink); }
+.zoom svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: var(--ink); stroke-width: 2; }
+.pan { display: grid; grid-template-columns: repeat(3, 2.25rem); gap: 0.25rem; margin-top: 0.35rem; }
+.pan button { width: 2.25rem; height: 2.25rem; }
+.pan [data-pan='up'] { grid-area: 1 / 2; }
+.pan > :not([data-pan='up']) { grid-row: 2; }
+.world:not([data-zoomed]) ~ .zoom .pan { display: none; }
+.tip { position: absolute; z-index: 2; pointer-events: none; background: var(--ink); color: var(--sheet); padding: 0.45rem 0.7rem; border-radius: 3px; font-size: 0.875rem; line-height: 1.3; max-width: 16rem; }
+.tip strong { display: block; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.6rem 2rem; padding-block: 0.75rem 1.25rem; font-size: 0.8125rem; }
+.legend ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.35rem 1.1rem; align-items: center; }
+.legend li { display: inline-flex; align-items: center; gap: 0.4rem; }
+.legend i, .seller i { flex: none; display: block; border-radius: 50%; background: var(--group, var(--ink-3)); }
+.legend i, .seller i, .top-sellers i { -webkit-print-color-adjust: exact; print-color-adjust: exact; forced-color-adjust: none; }
+.legend i { width: 0.8rem; height: 0.8rem; }
+.legend b { font-weight: 700; }
+.legend p { flex-basis: 100%; max-width: 46rem; color: var(--ink-2); }
+i[data-size='1'] { width: 0.5rem; height: 0.5rem; }
+i[data-size='2'] { width: 0.69rem; height: 0.69rem; }
+i[data-size='3'] { width: 0.95rem; height: 0.95rem; }
+i[data-size='4'] { width: 1.31rem; height: 1.31rem; }
+i[data-size='5'] { width: 1.8rem; height: 1.8rem; }
+/* The key is drawn to the scale of the map: the container is as wide as the map, --r is the radius on its 1200 units, 1.2px the pale rim that lies half inside each circle. */
+.atlas .wrap > div { container-type: inline-size; }
+.legend i[data-size] { width: calc(var(--r) / 600 * 100cqw * var(--grow, 1) - 1.2px); height: auto; aspect-ratio: 1; }
+.detail { border-left: 1px solid var(--line); padding: 1.5rem 0 1.5rem 2rem; min-height: 100%; position: relative; }
+.detail .hint { color: var(--ink-2); max-width: 18rem; }
+.top-sellers { margin-top: 1.5rem; }
+.top-sellers h2 { font: 700 1rem/1.3 var(--sans); letter-spacing: 0; padding-bottom: 0.6rem; border-bottom: 2px solid var(--ink); }
+.top-sellers ol { list-style: none; padding: 0; }
+.top-sellers button { width: 100%; display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 0 0.6rem; align-items: center; min-height: 3rem; padding: 0.55rem 0; border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left; font-size: 0.9375rem; line-height: 1.3; }
+.top-sellers button:hover strong { text-decoration: underline; }
+.top-sellers i { justify-self: center; border-radius: 50%; background: var(--group); }
+.top-sellers button span { grid-column: 2; color: var(--ink-2); font-size: 0.875rem; }
+.detail .close { position: absolute; right: 0; top: 1.1rem; width: 2.5rem; height: 2.5rem; border: 0; background: none; font-size: 1.5rem; line-height: 1; }
+
+.entry { display: grid; gap: 0.9rem; justify-items: start; }
+.entry h2 { justify-self: stretch; font-size: 1.625rem; line-height: 1.08; padding-right: 2.25rem; scroll-margin-block: 1.5rem; }
+.entry .where { font-size: 0.9375rem; color: var(--ink-2); }
+.entry .about { font: 400 1.0625rem/1.45 var(--serif); }
+.entry dl { display: grid; gap: 0.8rem; width: 100%; font-size: 0.9375rem; }
+.entry dl > div { border-top: 1px solid var(--line); padding-top: 0.6rem; }
+.entry dt { font-weight: 700; }
+.entry .more { display: block; color: var(--ink-2); }
+.entry .basis { display: inline-block; font-size: 0.75rem; padding: 0.05rem 0.45rem; border: 1px solid var(--ink-3); border-radius: 3px; margin-left: 0.3rem; }
+.entry dd ul { list-style: none; }
+.entry .links { display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; }
+.entry .host { font-weight: 400; opacity: 0.8; overflow-wrap: anywhere; }
+
+.sellers-list { padding-block: 2.5rem 5rem; }
+.sellers-list .top { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: end; margin-bottom: 1.25rem; }
+.sellers-list .field { width: min(20rem, 100%); }
+.seller { border-top: 1px solid var(--line); }
+.seller summary { display: grid; grid-template-columns: 2rem minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr) 1.5rem; gap: 0.1rem 1rem; align-items: center; min-height: 3rem; padding: 0.5rem 0; cursor: pointer; list-style: none; }
+.seller summary::-webkit-details-marker { display: none; }
+.seller summary::after { content: ''; grid-area: 1 / -2; justify-self: center; width: 0.55rem; height: 0.55rem; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.seller[open] summary::after { transform: rotate(225deg); }
+.seller summary:hover .name { text-decoration: underline; }
+.seller i { justify-self: center; }
+.seller .name { font-weight: 700; }
+.seller .place, .seller .kind { font-size: 0.9375rem; color: var(--ink-2); }
+.seller .entry { padding: 0.5rem 0 2rem 3rem; max-width: 46rem; }
+.seller .entry h2 { display: none; }
+
+@media (min-width: 64.01rem) { .atlas .wrap > div { position: sticky; top: 4.5rem; align-self: start; } }
+@media (max-width: 75rem) {
+  .map-filters { grid-template-columns: var(--fields); }
+  .map-count { grid-column: 2 / -1; padding-bottom: 0.7rem; }
+}
+@media (max-width: 64rem) {
+  .map-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .atlas .wrap { grid-template-columns: minmax(0, 1fr); container-type: inline-size; }
+  .atlas .wrap > div { display: contents; }
+  /* An open record stands directly under the map, the key below it. */
+  .atlas .wrap:has(.close:not([hidden])) .legend { order: 1; }
+  .detail { border-left: 0; border-top: 1px solid var(--line); padding: 1.25rem 0; min-height: 0; }
+}
+@media (max-width: 44rem) {
+  .map-filters .field:first-child, .map-count { grid-column: 1 / -1; }
+  .map-count { padding-bottom: 0; }
+  .seller summary { grid-template-columns: 2rem minmax(0, 1fr) 1.5rem; }
+  .seller .place, .seller .kind { grid-column: 2; }
+  .seller .entry { padding-left: 0; }
+  .atlas { container-type: inline-size; }
+  .atlas .wrap { container-type: normal; }
+  .stage { margin-inline: calc(-1 * var(--gutter)); }
+  .zoom { position: static; display: flex; padding: 0.5rem var(--gutter) 0.75rem; }
+  .pan { display: contents; }
+  .zoom .pan button { width: 2.75rem; height: 2.75rem; }
+  .pan [data-pan='left'] { margin-left: auto; }
+}
+@media (forced-colors: active) { .zoom svg { stroke: ButtonText; } }
+@media print { .zoom { display: none !important; } }

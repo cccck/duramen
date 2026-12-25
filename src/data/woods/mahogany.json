@@ -1,0 +1,129 @@
+{
+ "id": "mahogany",
+ "family": "Meliaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Genuine mahogany",
+  "Honduran mahogany",
+  "Big-leaf mahogany",
+  "Cuban mahogany",
+  "West Indian mahogany",
+  "Acajou d'Amérique",
+  "Fiji mahogany"
+ ],
+ "countries": [
+  "MX",
+  "GT",
+  "BZ",
+  "HN",
+  "NI",
+  "PA",
+  "PE",
+  "BO",
+  "BR",
+  "CU",
+  "DO",
+  "JM"
+ ],
+ "plantations": [
+  "FJ",
+  "PH",
+  "ID",
+  "IN",
+  "LK",
+  "BD"
+ ],
+ "density": {
+  "min": 510,
+  "max": 600,
+  "typical": 590
+ },
+ "janka": 4020,
+ "durability": 2,
+ "stability": 5,
+ "workability": 5,
+ "shrinkage": {
+  "radial": 2.9,
+  "tangential": 4.3
+ },
+ "uses": [
+  "furniture",
+  "musical-instruments",
+  "joinery",
+  "doors-windows",
+  "boatbuilding",
+  "veneer",
+  "interior-panelling",
+  "carving",
+  "turning",
+  "heritage"
+ ],
+ "hex": [
+  "#8f4a2f",
+  "#b56f4b",
+  "#6b321f"
+ ],
+ "related": [
+  "sapele",
+  "khaya",
+  "spanish-cedar",
+  "brazilian-rosewood"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   7.5,
+   15.25
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "EN",
+  "iucnYear": 2023,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Honduran Mahogany",
+   "url": "https://www.wood-database.com/honduran-mahogany/"
+  },
+  {
+   "title": "The Wood Database: Cuban Mahogany",
+   "url": "https://www.wood-database.com/cuban-mahogany/"
+  },
+  {
+   "title": "ATIBT/ITTO Tropical Timber Atlas",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "Wikipedia: Mahogany",
+   "url": "https://en.wikipedia.org/wiki/Mahogany"
+  },
+  {
+   "title": "FAO: mahogany plantations in Fiji",
+   "url": "https://www.fao.org/4/y7207e/y7207e06.htm"
+  },
+  {
+   "title": "Chipstone: review of Anderson, Mahogany: The Costs of Luxury in Early America",
+   "url": "https://chipstone.org/article.php/652/American-Furniture-2013/Mahogany:-The-Costs-of-Luxury-in-Early-America"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Timberline: timber catalogue, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Rare Woods USA: Brazilian mahogany, prices",
+   "url": "https://www.rarewoodsusa.com/species/mahogany-brazilian/"
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.56,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 109.0,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 12.62,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 54.0,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 16.1,
+   "s": [
+    2
+   ]
+  },
+  "janka_n": {
+   "v": 6450,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 9.9,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 14.7,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.17,
+   "s": [
+    2,
+    7
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.35,
+   "s": [
+    2,
+    7
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   5,
+   5
+  ],
+  "termites": "S",
+  "borers": "S",
+  "treatHeart": 3,
+  "treatSap": 1,
+  "useClass": 2,
+  "s": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "medium",
+  "risks": [
+   "stain",
+   "checks"
+  ],
+  "schedule": "US T8-C3 (4/4–6/4), T5-C2 (8/4), T3-B2 (10/4), T3-A1 (12/4–16/4)",
+  "s": [
+   2,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14,
+   19,
+   20,
+   31
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "hs": {
+  "logs": "4403.99",
+  "sawn": "4407.93",
+  "veneer": "4408.90",
+  "note": {
+   "es": "Todos los Acer comparten el 4407.93: el código no separa el arce duro del blando.",
+   "en": "All Acer share 4407.93: the code does not tell hard maple from soft.",
+   "cs": "Všechny javory mají kód 4407.93: tvrdý od měkkého kód nerozliší."
+  },
+  "s": [
+   47,
+   48,
+   49
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Hard Maple",
+   "url": "https://www.wood-database.com/hard-maple/"
+  },
+  {
+   "title": "USDA Forest Products Laboratory, Wood Handbook (2010), copy at the California Air Resources Board",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "GD Holz, Holz vom Fach: Ahorn (German)",
+   "url": "https://holzvomfach.de/fachwissen-holz/holz-abc/ahorn/"
+  },
+  {
+   "title": "Centrum Hout, houtinfo.nl: Esdoorn (Dutch)",
+   "url": "https://www.houtinfo.nl/node/276",
+   "lang": "nl"
+  },
+  {
+   "title": "American Hardwood Export Council: American hard maple",
+   "url": "https://americanhardwood.org/en/american-hardwood/american-hard-maple"
+  },
+  {
+   "title": "CODIFAB guide on the durability of wood in construction, table 26 after FD P 20-651 (French)",
+   "url": "https://www.codifab.fr/uploads/media/61af7e6b41d04/comprendre-et-maitriser-la-durabilite-du-bois-dans-la-construction-web-v2.pdf"
+  },
+  {
+   "title": "WoodSolutions (Forest and Wood Products Australia): Maple, American hard",
+   "url": "https://www.woodsolutions.com.au/wood-species/hardwood/maple-american-hard"
+  },
+  {
+   "title": "International Timber (UK): American Hard Maple, product sheet 2026",
+   "url": "https://internationaltimber.com/wp-json/productToPDF/v1/output?id=6489"
+  },
+  {
+   "title": "Latham Timber (UK): Maple",
+   "url": "https://www.lathamtimber.co.uk/products/hardwoods/north-american/maple"
+  },
+  {
+   "title": "USDA FPL-GTR-57: Dry kiln schedules for commercial woods",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "USDA Dry Kiln Operator's Manual, chapter 8: Drying defects, copy at WOODWEB",
+   "url": "https://www.woodweb.com/knowledge_base/fpl_pdfs/chapter08.pdf"
+  },
+  {
+   "title": "G. Wengert, 20 steps to drying hard white maple, WOODWEB 1998",
+   "url": "https://woodweb.com/knowledge_base/20_Steps_to_Drying_Hard_White_Maple.html"
+  },
+  {
+   "title": "Wisconsin DNR / S. Bowe, University of Wisconsin: Kiln drying in the Lake States, April 2022",
+   "url": "https://forestrynews.blogs.govdelivery.com/2022/04/06/kiln-drying-in-the-lake-states-what-happens-inside-a-lumber-dry-kiln/"
+  },
+  {
+   "title": "BioResources 14(2), 2019: Defects and grading after kiln drying hardwood lumber sawn from small-diameter logs",
+   "url": "https://bioresources.cnr.ncsu.edu/resources/defects-and-grading-after-kiln-drying-hardwood-lumber-sawn-from-small-diameter-logs/"
+  },
+  {
+   "title": "Purdue University Extension FNR-287-W: Hard or sugar maple",
+   "url": "https://www.extension.purdue.edu/extmedia/FNR/FNR-287-W.pdf"
+  },
+  {
+   "title": "National Wood Flooring Association: Wood species technical publication, 2023",
+   "url": "https://cdn.shopify.com/s/files/1/2953/2504/files/Wood_Species_6e91d10f-841c-4d6e-ac76-66a6dddc1816.pdf"
+  },
+  {
+   "title": "Maple Flooring Manufacturers Association: Physical properties and characteristics",
+   "url": "https://www.maplefloor.org/en/physical-properties-and-characteristics/"
+  },
+  {
+   "title": "Purdue University Extension FNR-239: Factors determining veneer log quality",
+   "url": "https://www.extension.purdue.edu/extmedia/FNR/FNR-239.pdf"
+  },
+  {
+   "title": "Purdue University Extension FNR-240: Hardwood veneer manufacture",
+   "url": "https://www.extension.purdue.edu/extmedia/FNR/FNR-240.pdf"
+  },
+  {
+   "title": "Danzer: Natural veneer, product specification, March 2026",
+   "url": "https://www.danzer.com/hubfs/DAN_Spec%20Sheet_NATURAL%20VENEER.pdf?hsLang=en"
+  },
+  {
+   "title": "National Hardwood Lumber Association: Rules for the measurement and inspection of hardwood and cypress, 2019",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "Maple Flooring Manufacturers Association: Grading rules, 2025",
+   "url": "https://www.maplefloor.org/uploads/photos/shares/PDF/691e28324a190.pdf"
+  },
+  {
+   "title": "Applied Sciences 9(18):3733, 2019: Slope of grain and wood baseball bat durability",
+   "url": "https://www.mdpi.com/2076-3417/9/18/3733"
+  },
+  {
+   "title": "Applied Sciences 12(7):3494, 2022: Wood baseball bat durability, bat profile and slope of grain",
+   "url": "https://www.mdpi.com/2076-3417/12/7/3494"
+  },
+  {
+   "title": "National Hardwood Lumber Association, species guide: Hard Maple",
+   "url": "https://www.nhla.com/species-guide/hard-maple"
+  },
+  {
+   "title": "Hull Forest Products (Connecticut): Hard maple lumber",
+   "url": "https://www.hullforest.com/lumber/hard-maple-regular-lumber/"
+  },
+  {
+   "title": "The Wood Database: English Oak",
+   "url": "https://www.wood-database.com/english-oak/"
+  },
+  {
+   "title": "Forests 11(8):878, 2020: The Brinell method for determining hardness of wood flooring materials",
+   "url": "https://www.mdpi.com/1999-4907/11/8/878"
+  },
+  {
+   "title": "Washington Administrative Code 246-215-04130: Wood, use limitation (FDA Food Code 4-101.17)",
+   "url": "https://lawfilesext.leg.wa.gov/Law/WACArchive/2024/htm/WAC%20246%20-215%20%20CHAPTER/WAC%20246%20-215%20-04130.htm"
+  },
+  {
+   "title": "Maple Flooring Manufacturers Association: Open letter on 33/32 inch flooring",
+   "url": "https://www.maplefloor.org/en/open-letter/"
+  },
+  {
+   "title": "Maple Flooring Manufacturers Association: Humidity and temperature guidelines, 2026",
+   "url": "https://www.maplefloor.org/en/humidity-and-temperature-guidelines/"
+  },
+  {
+   "title": "Maple Flooring Manufacturers Association: Flooring, questions and answers",
+   "url": "https://www.maplefloor.org/en/flooring/"
+  },
+  {
+   "title": "Maple Flooring Manufacturers Association: Hard maple and soft maple",
+   "url": "https://www.maplefloor.org/en/hard-maple-soft-maple/"
+  },
+  {
+   "title": "The Wood Database: Differences between hard maple and soft maple",
+   "url": "https://www.wood-database.com/wood-articles/differences-between-hard-maple-and-soft-maple/"
+  },
+  {
+   "title": "AHEC South-East Asia and Greater China, market report August 2026 (copy at the Appalachian Hardwood Manufacturers)",
+   "url": "https://appalachianhardwood.org/wp-content/uploads/2026/09/China-SEAsia-August-2026.pdf"
+  },
+  {
+   "title": "Penn State Extension: Pennsylvania timber market report, third quarter 2026",
+   "url": "https://extension.psu.edu/pennsylvania-timber-market-report-third-quarter-2026"
+  },
+  {
+   "title": "Illinois Department of Natural Resources: National and regional hardwood markets, 2026",
+   "url": "https://dnr.illinois.gov/conservation/forestry/wooden-dollars/national-and-regional-markets.html"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2019/2072, consolidated text of 15 October 2026, Annex VII points 85 and 86",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2072-20261015"
+  },
+  {
+   "title": "Hearne Hardwoods (Pennsylvania): lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "The Wood Database: Sycamore maple",
+   "url": "https://www.wood-database.com/sycamore-maple/"
+  },
+  {
+   "title": "The Wood Database: European Beech",
+   "url": "https://www.wood-database.com/european-beech/"
+  },
+  {
+   "title": "The Wood Database: European Ash",
+   "url": "https://www.wood-database.com/european-ash/"
+  },
+  {
+   "title": "The Wood Database: Silver Birch",
+   "url": "https://www.wood-database.com/silver-birch/"
+  },
+  {
+   "title": "H.G. Richter and M.J. Dallwitz, Commercial timbers: Acer spp.",
+   "url": "https://www.delta-intkey.com/wood/en/www/aceac-ma.htm"
+  },
+  {
+   "title": "Hernandez and Bizon, Wood and Fiber Science: Shrinkage of sugar maple below and above the fibre saturation point",
+   "url": "https://wfs.swst.org/index.php/wfs/article/view/1793"
+  },
+  {
+   "title": "Baulinks 2002: Brinell hardness of parquet woods (German)",
+   "url": "https://www.baulinks.de/webplugin/2002/0770.php4"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

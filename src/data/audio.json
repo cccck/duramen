@@ -1,0 +1,307 @@
+{
+ "guide": {
+  "es": 353,
+  "en": 352,
+  "cs": 324
+ },
+ "scots-pine": {
+  "es": 125,
+  "en": 123,
+  "cs": 133
+ },
+ "norway-spruce": {
+  "es": 125,
+  "en": 127,
+  "cs": 131
+ },
+ "douglas-fir": {
+  "es": 118,
+  "en": 121,
+  "cs": 116
+ },
+ "european-larch": {
+  "es": 119,
+  "en": 123,
+  "cs": 117
+ },
+ "western-red-cedar": {
+  "es": 126,
+  "en": 124,
+  "cs": 127
+ },
+ "european-oak": {
+  "es": 122,
+  "en": 129,
+  "cs": 126
+ },
+ "white-oak": {
+  "es": 119,
+  "en": 118,
+  "cs": 118
+ },
+ "european-beech": {
+  "es": 123,
+  "en": 125,
+  "cs": 128
+ },
+ "european-ash": {
+  "es": 118,
+  "en": 119,
+  "cs": 122
+ },
+ "hard-maple": {
+  "es": 124,
+  "en": 129,
+  "cs": 130
+ },
+ "birch": {
+  "es": 119,
+  "en": 127,
+  "cs": 133
+ },
+ "eucalyptus": {
+  "es": 127,
+  "en": 128,
+  "cs": 124
+ },
+ "rubberwood": {
+  "es": 117,
+  "en": 124,
+  "cs": 123
+ },
+ "okoume": {
+  "es": 115,
+  "en": 117,
+  "cs": 122
+ },
+ "meranti": {
+  "es": 117,
+  "en": 119,
+  "cs": 111
+ },
+ "balsa": {
+  "es": 118,
+  "en": 123,
+  "cs": 120
+ },
+ "black-walnut": {
+  "es": 127,
+  "en": 126,
+  "cs": 120
+ },
+ "european-walnut": {
+  "es": 123,
+  "en": 127,
+  "cs": 124
+ },
+ "black-cherry": {
+  "es": 111,
+  "en": 114,
+  "cs": 117
+ },
+ "teak": {
+  "es": 121,
+  "en": 125,
+  "cs": 135
+ },
+ "mahogany": {
+  "es": 131,
+  "en": 130,
+  "cs": 132
+ },
+ "sapele": {
+  "es": 128,
+  "en": 127,
+  "cs": 135
+ },
+ "khaya": {
+  "es": 127,
+  "en": 123,
+  "cs": 124
+ },
+ "iroko": {
+  "es": 116,
+  "en": 121,
+  "cs": 121
+ },
+ "afrormosia": {
+  "es": 126,
+  "en": 119,
+  "cs": 127
+ },
+ "ipe": {
+  "es": 132,
+  "en": 126,
+  "cs": 126
+ },
+ "cumaru": {
+  "es": 128,
+  "en": 127,
+  "cs": 123
+ },
+ "jatoba": {
+  "es": 108,
+  "en": 115,
+  "cs": 120
+ },
+ "merbau": {
+  "es": 124,
+  "en": 125,
+  "cs": 131
+ },
+ "wenge": {
+  "es": 125,
+  "en": 136,
+  "cs": 124
+ },
+ "padauk": {
+  "es": 114,
+  "en": 114,
+  "cs": 115
+ },
+ "zebrano": {
+  "es": 118,
+  "en": 111,
+  "cs": 116
+ },
+ "bubinga": {
+  "es": 125,
+  "en": 129,
+  "cs": 129
+ },
+ "purpleheart": {
+  "es": 118,
+  "en": 117,
+  "cs": 118
+ },
+ "spanish-cedar": {
+  "es": 118,
+  "en": 124,
+  "cs": 120
+ },
+ "koa": {
+  "es": 118,
+  "en": 126,
+  "cs": 121
+ },
+ "pau-ferro": {
+  "es": 125,
+  "en": 124,
+  "cs": 137
+ },
+ "olive": {
+  "es": 113,
+  "en": 119,
+  "cs": 133
+ },
+ "hinoki": {
+  "es": 116,
+  "en": 107,
+  "cs": 111
+ },
+ "gaboon-ebony": {
+  "es": 122,
+  "en": 124,
+  "cs": 131
+ },
+ "macassar-ebony": {
+  "es": 120,
+  "en": 126,
+  "cs": 131
+ },
+ "brazilian-rosewood": {
+  "es": 132,
+  "en": 126,
+  "cs": 132
+ },
+ "indian-rosewood": {
+  "es": 114,
+  "en": 118,
+  "cs": 112
+ },
+ "madagascar-rosewood": {
+  "es": 122,
+  "en": 114,
+  "cs": 124
+ },
+ "cocobolo": {
+  "es": 111,
+  "en": 115,
+  "cs": 112
+ },
+ "kingwood": {
+  "es": 116,
+  "en": 120,
+  "cs": 119
+ },
+ "african-blackwood": {
+  "es": 127,
+  "en": 133,
+  "cs": 132
+ },
+ "siamese-rosewood": {
+  "es": 123,
+  "en": 127,
+  "cs": 130
+ },
+ "huanghuali": {
+  "es": 119,
+  "en": 125,
+  "cs": 129
+ },
+ "zitan": {
+  "es": 125,
+  "en": 122,
+  "cs": 129
+ },
+ "sandalwood": {
+  "es": 113,
+  "en": 123,
+  "cs": 106
+ },
+ "agarwood": {
+  "es": 119,
+  "en": 128,
+  "cs": 126
+ },
+ "snakewood": {
+  "es": 119,
+  "en": 118,
+  "cs": 119
+ },
+ "lignum-vitae": {
+  "es": 126,
+  "en": 121,
+  "cs": 127
+ },
+ "pink-ivory": {
+  "es": 120,
+  "en": 122,
+  "cs": 132
+ },
+ "pernambuco": {
+  "es": 127,
+  "en": 129,
+  "cs": 122
+ },
+ "ziricote": {
+  "es": 118,
+  "en": 114,
+  "cs": 114
+ },
+ "amboyna": {
+  "es": 127,
+  "en": 125,
+  "cs": 119
+ },
+ "thuya-burl": {
+  "es": 131,
+  "en": 128,
+  "cs": 122
+ },
+ "bog-oak": {
+  "es": 118,
+  "en": 119,
+  "cs": 117
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "key": "b940dcdef0f3faa1",
+ "seconds": 133.2,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.027,
+   "seed": 11,
+   "pace": 14.1,
+   "gap": 0.7,
+   "text": "V ruském Novgorodu se od roku devatenáct set padesát jedna vykopává z bláta cizí pošta. Je napsaná na březové kůře, už jí je přes dvanáct set kusů a dočtete se v ní, kdo komu dluží, co se má koupit a kdo koho miluje. Při loňských vykopávkách se našel i soupis ovsa a žita uloženého v koších. Skladová evidence stará pět set let, a pořád se dá přečíst.",
+   "heard": "V ruském Novgorodu se od roku 1951 vykopává z bláta cizí pošta. Je napsaná na březové kůže, uší je přes dvanáct set kusů a dočtete se v ní, kdo komu dluží, co se má koupit a kdo koho miluje. Při loňských vykopávkách se našel i soupis ovsa a žita uloženého v koších. Skladová evidence stará pětset let a pořád se dá přečíst."
+  },
+  {
+   "part": 1,
+   "score": 0.045,
+   "seed": 11,
+   "pace": 14.2,
+   "gap": 0.64,
+   "text": "S dnešními papíry k bříze je to horší. Nizozemský dovozce dostal k čínské překližce doklady o těžbě, které na sebe krásně navazovaly, jenom byly falešné. Nic nepoznal, dokud se jeden člověk u dodavatele nepřeřekl. Soud se dovozce nakonec zastal, ale trvalo to skoro tři roky.",
+   "heard": "I s dnešními papíry k bříze je to horší. Mízozemský dovozce dostal k čínské překlišce doklady o těžbě, které na sebe krásně navazovaly, jenom byly falešné. Nic nepoznal, dokud se jeden člověk u dodavatele nepřeřekl. Soud se dovozce nakonec zastal, ale trvalo to skoro tři roky."
+  },
+  {
+   "part": 2,
+   "score": 0.152,
+   "seed": 59,
+   "pace": 13.7,
+   "gap": 0.7,
+   "text": "Místo papíru se radši zeptejte desky. Postavte ji na váhu. Osmnáctka v rozměru dvanáct dvacet na čtyřiadvacet čtyřicet má kolem třiceti šesti kilogramů, když je celá z břízy. Když váha ukáže třiatřicet, je uvnitř jehličnan. Závod to nijak netají a říká té desce combi, jenže to slovíčko se cestou vypaří a na faktuře zůstane březová překližka.",
+   "heard": "Místo papíru se radši zeptejte desky. Postavte ji na váhu. Osmnácka v rozměru 12-20 na 4-20-40 má kolem 36 kg, když je celá z břízy. Když váha ukáže 33, je uvnitř je hličnan. Závod to nijak netají a říká té desce kombi, jenže to slovíčko se cestou vypaří a na faktuře zůstane březová překliška."
+  },
+  {
+   "part": 3,
+   "score": 0.048,
+   "seed": 23,
+   "pace": 14.6,
+   "gap": 0.78,
+   "text": "Do objednávky si proto nechte napsat, že má být celobřezová, a když už u toho budete, i kterým směrem mají jít vlákna na líci. Jinak se police prohne a zákazník vám zavolá, že tloušťka přece sedí.",
+   "heard": "Do objednávky si proto nechte napsat, že má být celobřezová a když už u toho budete, i kterým směrem mají jít vlákna na líci. Jinak se polis prohne a zákazník vám zavolá, že tlouštka přece sedí."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 12.6,
+   "gap": 0.76,
+   "text": "U prken rozhoduje hoblík. Bříza umí přijet ze sušárny bílá jako ubrus, a když z ní seberete pár milimetrů, je pod tím hnědá. Slepená spárovka pak vypadá jako pyžamo. Jedno prkno tedy hned při vykládce obětujte, vyjde to levněji než reklamace.",
+   "heard": "U prken rozhoduje hoblík. Bříza umí přijet ze sušárny bílá jako u brus, a když z ní seberete pár milimetrů, je pod tím hnědá. Slepená spárovka pak vypadá jako pyžamo. Jedno prkno tedy hned při vykládce obětujte, vyjde to levněji než reklamace."
+  },
+  {
+   "part": 5,
+   "score": 0.041,
+   "seed": 11,
+   "pace": 13.9,
+   "gap": 0.8,
+   "text": "A kdyby vám někdo nabízel karelskou břízu, tu plnou hnědých čárek a vírů, nechte váhu stát, protože ta se prodává na kila. Fabergé z ní měl na Velikonoce sedmnáctého roku dodat vejce pro carovu matku. Car v březnu skončil a pro vejce nikdo nepřišel. S kusem, o kterém se dnes tvrdí, že je to ono, se prodal i dopis, ve kterém si prý Fabergé stěžuje, že mu nezaplatili. Zálohu si asi nevzal.",
+   "heard": "A kdyby vám někdo nabízel karelskou břízu, tu plnou hnědých čárek a vírů, nechte váhu stát, protože ta se prodává na kyla. Faberge z ní měl na velikonoce 17. roku dodat vejce pro Karovu matku. Kar v březnu skončil a pro vejce nikdo nepřišel. S kusem, o kterém se dnes tvrdí, že je to ono, se prodal i dopis, ve kterém si prý Faberge stěžuje, že mu nezaplatili. Zálohu si asi nevzal."
+  }
+ ]
+}

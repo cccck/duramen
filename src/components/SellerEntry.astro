@@ -1,0 +1,63 @@
+---
+/** One seller: a row that opens into the full entry. The map shows a copy of the entry beside itself. */
+import { num, t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { href } from '../lib/routes.ts';
+import { getWoods, sizedByValue, type Seller } from '../lib/data.ts';
+import { host } from '../lib/format.ts';
+import { placeName } from '../lib/cities.ts';
+import { plain } from '../lib/search.ts';
+
+interface Props { lang: Lang; seller: Seller }
+const { lang, seller: s } = Astro.props;
+const place = placeName(lang, s.city, s.country);
+const woods = getWoods().filter((w) => s.woods.includes(w.id));
+const money = (amount: number, currency: string) => new Intl.NumberFormat({ es: 'es-ES', en: 'en-GB', cs: 'cs-CZ' }[lang], { style: 'currency', currency, useGrouping: 'always', maximumFractionDigits: amount % 1 ? 2 : 0 }).format(amount);
+const name = (id: string) => woods.find((w) => w.id === id)?.names[lang] ?? id;
+---
+<details class="seller" id={s.id} data-group={s.group} data-type={s.type} data-region={s.region} data-woods={s.woods.join(' ')} data-forms={s.forms.join(' ')} data-weight={s.weight} data-name={s.name} data-words={plain(`${s.name} ${s.city} ${place}`)}>
+  <summary>
+    <i aria-hidden="true" data-size={s.weight}></i>
+    <span class="name">{s.name}</span>
+    <span class="place">{place}</span>
+    <span class="kind">{t(lang, `type.${s.type}`)}</span>
+  </summary>
+  <div class="entry">
+    <h2>{s.name}</h2>
+    <p class="where">{place}. {t(lang, `type.${s.type}`)}{s.since && `. ${t(lang, 'seller.since', { year: s.since })}`}.</p>
+    <p class="about">{s.summary[lang]}</p>
+    <dl>
+      <div>
+        <dt>{t(lang, 'seller.quantity')}</dt>
+        <dd>
+          {t(lang, `${sizedByValue(s) ? 'value' : 'weight'}.${s.weight}` as UiKey)} <span class="basis">{t(lang, s.weightBasis === 'published' ? 'seller.published' : 'seller.estimate')}</span>
+          {s.quantity ? <span class="more">{s.quantity.text[lang]} <a href={s.quantity.source} rel="noopener external">{t(lang, 'seller.source')}</a></span> : <span class="more">{s.weightWhy[lang]}</span>}
+        </dd>
+      </div>
+      <div>
+        <dt>{t(lang, 'seller.quality')}</dt>
+        <dd>
+          {s.quality.text && <span>{s.quality.text[lang]}</span>}
+          {s.quality.certs.length > 0 && <span class="more">{t(lang, 'seller.certs')}: {s.quality.certs.join(', ')}.</span>}
+          {!s.quality.text && !s.quality.certs.length && <span>{t(lang, 'seller.unpublished')}</span>}
+        </dd>
+      </div>
+      <div>
+        <dt>{t(lang, 'seller.price')}</dt>
+        <dd>
+          {s.price ? (
+            <Fragment>
+              <ul>{s.price.examples.map((e) => <li>{name(e.wood)}: <strong>{money(e.amount, e.currency)}</strong> / {t(lang, `unit.${e.unit}` as UiKey)}{e.note && <span class="more">{e.note[lang]}</span>}</li>)}</ul>
+              <a href={s.price.source} rel="noopener external">{t(lang, 'seller.source')}</a>
+            </Fragment>
+          ) : t(lang, s.priceOnline ? 'seller.online' : 'seller.request')}
+        </dd>
+      </div>
+      <div>
+        <dt>{t(lang, 'seller.woods')}</dt>
+        <dd class="links">{woods.map((w) => <a href={href(lang, 'wood', w.id)} data-tier={w.tier}>{w.names[lang]}</a>)}</dd>
+      </div>
+      {s.forms.length > 0 && <div><dt>{t(lang, 'seller.forms')}</dt><dd>{s.forms.map((f) => t(lang, `form.${f}` as UiKey)).join(', ')}</dd></div>}
+    </dl>
+    <a class="button" href={s.url} rel="noopener external">{t(lang, 'seller.visit')} <span class="host">{host(s.url)}</span></a>
+  </div>
+</details>

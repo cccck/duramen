@@ -1,0 +1,123 @@
+{
+ "id": "sapele",
+ "family": "Meliaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Sapelli",
+  "Sapelly",
+  "Aboudikro",
+  "Assié",
+  "Penkwa",
+  "Lifaki",
+  "Undianuno",
+  "Muyovu",
+  "M'boyo",
+  "Sapelli-Mahagoni"
+ ],
+ "countries": [
+  "CM",
+  "CG",
+  "CF",
+  "CD",
+  "GA",
+  "CI",
+  "GH",
+  "NG",
+  "UG",
+  "AO"
+ ],
+ "plantations": [],
+ "countriesMore": true,
+ "density": {
+  "min": 560,
+  "max": 750,
+  "typical": 665
+ },
+ "janka": 6060,
+ "durability": 3,
+ "stability": 3,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 5.2,
+  "tangential": 7.2
+ },
+ "uses": [
+  "doors-windows",
+  "veneer",
+  "joinery",
+  "furniture",
+  "musical-instruments",
+  "interior-panelling",
+  "flooring",
+  "boatbuilding",
+  "vehicles",
+  "turning"
+ ],
+ "hex": [
+  "#8a4b2f",
+  "#6e3622",
+  "#a8663f"
+ ],
+ "related": [
+  "khaya",
+  "mahogany",
+  "okoume",
+  "bubinga"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": [
+   550,
+   825
+  ],
+  "retailUsdBf": [
+   4.4,
+   13.5
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "VU",
+  "iucnYear": 1998,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database",
+   "url": "https://www.wood-database.com/sapele/"
+  },
+  {
+   "title": "CIRAD Tropix 2026 technical sheet",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Africa/SAPELLI_SAPELE%202026_EN.PDF"
+  },
+  {
+   "title": "PROTA (Plant Resources of Tropical Africa): Entandrophragma cylindricum",
+   "url": "https://plantuse.plantnet.org/en/Entandrophragma_cylindricum_(PROTA)"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 February 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_February_2026.pdf"
+  },
+  {
+   "title": "Royal Museum for Central Africa, the long dugout canoe",
+   "url": "https://www.africamuseum.be/en/learn/provenance/canoe"
+  },
+  {
+   "title": "Wood Store: price list of exotic timber, valid from 1 November 2024 (Czech)",
+   "url": "https://www.palubky-rezivo.eu/exoticke-rezivo/"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Rare Woods USA: Sapele, prices",
+   "url": "https://www.rarewoodsusa.com/species/sapele/"
+  }
+ ]
+}

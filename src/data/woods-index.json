@@ -1,0 +1,1097 @@
+[
+ {
+  "id": "scots-pine",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Pinus sylvestris"
+  ],
+  "names": {
+   "es": "Pino silvestre",
+   "en": "Scots pine",
+   "cs": "Borovice lesní"
+  },
+  "slugs": {
+   "es": "pino-silvestre",
+   "en": "scots-pine",
+   "cs": "borovice-lesni"
+  }
+ },
+ {
+  "id": "norway-spruce",
+  "tier": "common",
+  "featured": true,
+  "latin": [
+   "Picea abies"
+  ],
+  "names": {
+   "es": "Abeto rojo",
+   "en": "Norway spruce",
+   "cs": "Smrk ztepilý"
+  },
+  "slugs": {
+   "es": "abeto-rojo",
+   "en": "norway-spruce",
+   "cs": "smrk-ztepily"
+  }
+ },
+ {
+  "id": "douglas-fir",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Pseudotsuga menziesii"
+  ],
+  "names": {
+   "es": "Abeto Douglas",
+   "en": "Douglas fir",
+   "cs": "Douglaska"
+  },
+  "slugs": {
+   "es": "abeto-douglas",
+   "en": "douglas-fir",
+   "cs": "douglaska"
+  }
+ },
+ {
+  "id": "european-larch",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Larix decidua"
+  ],
+  "names": {
+   "es": "Alerce europeo",
+   "en": "European larch",
+   "cs": "Evropský modřín"
+  },
+  "slugs": {
+   "es": "alerce-europeo",
+   "en": "european-larch",
+   "cs": "evropsky-modrin"
+  }
+ },
+ {
+  "id": "western-red-cedar",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Thuja plicata"
+  ],
+  "names": {
+   "es": "Cedro rojo del Pacífico",
+   "en": "Western red cedar",
+   "cs": "Červený cedr"
+  },
+  "slugs": {
+   "es": "cedro-rojo-del-pacifico",
+   "en": "western-red-cedar",
+   "cs": "cerveny-cedr"
+  }
+ },
+ {
+  "id": "european-oak",
+  "tier": "common",
+  "featured": true,
+  "latin": [
+   "Quercus robur",
+   "Quercus petraea"
+  ],
+  "names": {
+   "es": "Roble europeo",
+   "en": "European oak",
+   "cs": "Evropský dub"
+  },
+  "slugs": {
+   "es": "roble-europeo",
+   "en": "european-oak",
+   "cs": "evropsky-dub"
+  }
+ },
+ {
+  "id": "white-oak",
+  "tier": "common",
+  "featured": true,
+  "latin": [
+   "Quercus alba"
+  ],
+  "names": {
+   "es": "Roble blanco americano",
+   "en": "American white oak",
+   "cs": "Americký bílý dub"
+  },
+  "slugs": {
+   "es": "roble-blanco-americano",
+   "en": "american-white-oak",
+   "cs": "americky-bily-dub"
+  }
+ },
+ {
+  "id": "european-beech",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Fagus sylvatica"
+  ],
+  "names": {
+   "es": "Haya",
+   "en": "European beech",
+   "cs": "Buk"
+  },
+  "slugs": {
+   "es": "haya",
+   "en": "european-beech",
+   "cs": "buk"
+  }
+ },
+ {
+  "id": "european-ash",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Fraxinus excelsior"
+  ],
+  "names": {
+   "es": "Fresno",
+   "en": "European ash",
+   "cs": "Jasan"
+  },
+  "slugs": {
+   "es": "fresno",
+   "en": "european-ash",
+   "cs": "jasan"
+  }
+ },
+ {
+  "id": "hard-maple",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Acer saccharum"
+  ],
+  "names": {
+   "es": "Arce duro",
+   "en": "Hard maple",
+   "cs": "Kanadský javor"
+  },
+  "slugs": {
+   "es": "arce-duro",
+   "en": "hard-maple",
+   "cs": "kanadsky-javor"
+  }
+ },
+ {
+  "id": "birch",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Betula pendula",
+   "Betula pubescens"
+  ],
+  "names": {
+   "es": "Abedul",
+   "en": "Birch",
+   "cs": "Bříza"
+  },
+  "slugs": {
+   "es": "abedul",
+   "en": "birch",
+   "cs": "briza"
+  }
+ },
+ {
+  "id": "eucalyptus",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Eucalyptus globulus",
+   "Eucalyptus grandis"
+  ],
+  "names": {
+   "es": "Eucalipto",
+   "en": "Eucalyptus",
+   "cs": "Eukalyptus"
+  },
+  "slugs": {
+   "es": "eucalipto",
+   "en": "eucalyptus",
+   "cs": "eukalyptus"
+  }
+ },
+ {
+  "id": "rubberwood",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Hevea brasiliensis"
+  ],
+  "names": {
+   "es": "Hevea",
+   "en": "Rubberwood",
+   "cs": "Kaučukovník"
+  },
+  "slugs": {
+   "es": "hevea",
+   "en": "rubberwood",
+   "cs": "kaucukovnik"
+  }
+ },
+ {
+  "id": "okoume",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Aucoumea klaineana"
+  ],
+  "names": {
+   "es": "Okume",
+   "en": "Okoumé",
+   "cs": "Okoumé"
+  },
+  "slugs": {
+   "es": "okume",
+   "en": "okoume",
+   "cs": "okoume"
+  }
+ },
+ {
+  "id": "meranti",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Shorea spp."
+  ],
+  "names": {
+   "es": "Meranti",
+   "en": "Meranti",
+   "cs": "Meranti"
+  },
+  "slugs": {
+   "es": "meranti",
+   "en": "meranti",
+   "cs": "meranti"
+  }
+ },
+ {
+  "id": "balsa",
+  "tier": "common",
+  "featured": false,
+  "latin": [
+   "Ochroma pyramidale"
+  ],
+  "names": {
+   "es": "Balsa",
+   "en": "Balsa",
+   "cs": "Balza"
+  },
+  "slugs": {
+   "es": "balsa",
+   "en": "balsa",
+   "cs": "balza"
+  }
+ },
+ {
+  "id": "black-walnut",
+  "tier": "precious",
+  "featured": true,
+  "latin": [
+   "Juglans nigra"
+  ],
+  "names": {
+   "es": "Nogal americano",
+   "en": "Black walnut",
+   "cs": "Americký ořech"
+  },
+  "slugs": {
+   "es": "nogal-americano",
+   "en": "black-walnut",
+   "cs": "americky-orech"
+  }
+ },
+ {
+  "id": "european-walnut",
+  "tier": "precious",
+  "featured": true,
+  "latin": [
+   "Juglans regia"
+  ],
+  "names": {
+   "es": "Nogal europeo",
+   "en": "European walnut",
+   "cs": "Evropský ořech"
+  },
+  "slugs": {
+   "es": "nogal-europeo",
+   "en": "european-walnut",
+   "cs": "evropsky-orech"
+  }
+ },
+ {
+  "id": "black-cherry",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Prunus serotina"
+  ],
+  "names": {
+   "es": "Cerezo americano",
+   "en": "Black cherry",
+   "cs": "Americká třešeň"
+  },
+  "slugs": {
+   "es": "cerezo-americano",
+   "en": "black-cherry",
+   "cs": "americka-tresen"
+  }
+ },
+ {
+  "id": "teak",
+  "tier": "precious",
+  "featured": true,
+  "latin": [
+   "Tectona grandis"
+  ],
+  "names": {
+   "es": "Teca",
+   "en": "Teak",
+   "cs": "Teak"
+  },
+  "slugs": {
+   "es": "teca",
+   "en": "teak",
+   "cs": "teak"
+  }
+ },
+ {
+  "id": "mahogany",
+  "tier": "precious",
+  "featured": true,
+  "latin": [
+   "Swietenia macrophylla",
+   "Swietenia mahagoni"
+  ],
+  "names": {
+   "es": "Caoba",
+   "en": "Mahogany",
+   "cs": "Mahagon"
+  },
+  "slugs": {
+   "es": "caoba",
+   "en": "mahogany",
+   "cs": "mahagon"
+  }
+ },
+ {
+  "id": "sapele",
+  "tier": "precious",
+  "featured": true,
+  "latin": [
+   "Entandrophragma cylindricum"
+  ],
+  "names": {
+   "es": "Sapeli",
+   "en": "Sapele",
+   "cs": "Sapeli"
+  },
+  "slugs": {
+   "es": "sapeli",
+   "en": "sapele",
+   "cs": "sapeli"
+  }
+ },
+ {
+  "id": "khaya",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Khaya ivorensis",
+   "Khaya anthotheca"
+  ],
+  "names": {
+   "es": "Caoba africana",
+   "en": "African mahogany",
+   "cs": "Africký mahagon"
+  },
+  "slugs": {
+   "es": "caoba-africana",
+   "en": "african-mahogany",
+   "cs": "africky-mahagon"
+  }
+ },
+ {
+  "id": "iroko",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Milicia excelsa",
+   "Milicia regia"
+  ],
+  "names": {
+   "es": "Iroko",
+   "en": "Iroko",
+   "cs": "Iroko"
+  },
+  "slugs": {
+   "es": "iroko",
+   "en": "iroko",
+   "cs": "iroko"
+  }
+ },
+ {
+  "id": "afrormosia",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Pericopsis elata"
+  ],
+  "names": {
+   "es": "Afrormosia",
+   "en": "Afrormosia",
+   "cs": "Afrormosia"
+  },
+  "slugs": {
+   "es": "afrormosia",
+   "en": "afrormosia",
+   "cs": "afrormosia"
+  }
+ },
+ {
+  "id": "ipe",
+  "tier": "precious",
+  "featured": true,
+  "latin": [
+   "Handroanthus spp."
+  ],
+  "names": {
+   "es": "Ipé",
+   "en": "Ipe",
+   "cs": "Ipé"
+  },
+  "slugs": {
+   "es": "ipe",
+   "en": "ipe",
+   "cs": "ipe"
+  }
+ },
+ {
+  "id": "cumaru",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Dipteryx odorata"
+  ],
+  "names": {
+   "es": "Cumarú",
+   "en": "Cumaru",
+   "cs": "Cumaru"
+  },
+  "slugs": {
+   "es": "cumaru",
+   "en": "cumaru",
+   "cs": "cumaru"
+  }
+ },
+ {
+  "id": "jatoba",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Hymenaea courbaril"
+  ],
+  "names": {
+   "es": "Jatobá",
+   "en": "Jatoba",
+   "cs": "Jatoba"
+  },
+  "slugs": {
+   "es": "jatoba",
+   "en": "jatoba",
+   "cs": "jatoba"
+  }
+ },
+ {
+  "id": "merbau",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Intsia bijuga",
+   "Intsia palembanica"
+  ],
+  "names": {
+   "es": "Merbau",
+   "en": "Merbau",
+   "cs": "Merbau"
+  },
+  "slugs": {
+   "es": "merbau",
+   "en": "merbau",
+   "cs": "merbau"
+  }
+ },
+ {
+  "id": "wenge",
+  "tier": "precious",
+  "featured": true,
+  "latin": [
+   "Millettia laurentii"
+  ],
+  "names": {
+   "es": "Wengué",
+   "en": "Wenge",
+   "cs": "Wenge"
+  },
+  "slugs": {
+   "es": "wengue",
+   "en": "wenge",
+   "cs": "wenge"
+  }
+ },
+ {
+  "id": "padauk",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Pterocarpus soyauxii"
+  ],
+  "names": {
+   "es": "Padouk africano",
+   "en": "African padauk",
+   "cs": "Africký padouk"
+  },
+  "slugs": {
+   "es": "padouk-africano",
+   "en": "african-padauk",
+   "cs": "africky-padouk"
+  }
+ },
+ {
+  "id": "zebrano",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Microberlinia brazzavillensis"
+  ],
+  "names": {
+   "es": "Cebrano",
+   "en": "Zebrawood",
+   "cs": "Zebrano"
+  },
+  "slugs": {
+   "es": "cebrano",
+   "en": "zebrawood",
+   "cs": "zebrano"
+  }
+ },
+ {
+  "id": "bubinga",
+  "tier": "precious",
+  "featured": true,
+  "latin": [
+   "Guibourtia tessmannii",
+   "Guibourtia demeusei",
+   "Guibourtia pellegriniana"
+  ],
+  "names": {
+   "es": "Bubinga",
+   "en": "Bubinga",
+   "cs": "Bubinga"
+  },
+  "slugs": {
+   "es": "bubinga",
+   "en": "bubinga",
+   "cs": "bubinga"
+  }
+ },
+ {
+  "id": "purpleheart",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Peltogyne spp."
+  ],
+  "names": {
+   "es": "Amaranto",
+   "en": "Purpleheart",
+   "cs": "Amarant"
+  },
+  "slugs": {
+   "es": "amaranto",
+   "en": "purpleheart",
+   "cs": "amarant"
+  }
+ },
+ {
+  "id": "spanish-cedar",
+  "tier": "precious",
+  "featured": true,
+  "latin": [
+   "Cedrela odorata"
+  ],
+  "names": {
+   "es": "Cedro americano",
+   "en": "Spanish cedar",
+   "cs": "Cedrela"
+  },
+  "slugs": {
+   "es": "cedro-americano",
+   "en": "spanish-cedar",
+   "cs": "cedrela"
+  }
+ },
+ {
+  "id": "koa",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Acacia koa"
+  ],
+  "names": {
+   "es": "Koa",
+   "en": "Koa",
+   "cs": "Koa"
+  },
+  "slugs": {
+   "es": "koa",
+   "en": "koa",
+   "cs": "koa"
+  }
+ },
+ {
+  "id": "pau-ferro",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Machaerium scleroxylon"
+  ],
+  "names": {
+   "es": "Pau ferro",
+   "en": "Pau ferro",
+   "cs": "Pau ferro"
+  },
+  "slugs": {
+   "es": "pau-ferro",
+   "en": "pau-ferro",
+   "cs": "pau-ferro"
+  }
+ },
+ {
+  "id": "olive",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Olea europaea"
+  ],
+  "names": {
+   "es": "Olivo",
+   "en": "Olive wood",
+   "cs": "Olivové dřevo"
+  },
+  "slugs": {
+   "es": "olivo",
+   "en": "olive-wood",
+   "cs": "olivove-drevo"
+  }
+ },
+ {
+  "id": "hinoki",
+  "tier": "precious",
+  "featured": false,
+  "latin": [
+   "Chamaecyparis obtusa"
+  ],
+  "names": {
+   "es": "Hinoki",
+   "en": "Hinoki",
+   "cs": "Hinoki"
+  },
+  "slugs": {
+   "es": "hinoki",
+   "en": "hinoki",
+   "cs": "hinoki"
+  }
+ },
+ {
+  "id": "gaboon-ebony",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Diospyros crassiflora"
+  ],
+  "names": {
+   "es": "Ébano africano",
+   "en": "African ebony",
+   "cs": "Africký eben"
+  },
+  "slugs": {
+   "es": "ebano-africano",
+   "en": "african-ebony",
+   "cs": "africky-eben"
+  }
+ },
+ {
+  "id": "macassar-ebony",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Diospyros celebica"
+  ],
+  "names": {
+   "es": "Ébano de Macasar",
+   "en": "Macassar ebony",
+   "cs": "Makassarský eben"
+  },
+  "slugs": {
+   "es": "ebano-de-macasar",
+   "en": "macassar-ebony",
+   "cs": "makassarsky-eben"
+  }
+ },
+ {
+  "id": "brazilian-rosewood",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Dalbergia nigra"
+  ],
+  "names": {
+   "es": "Palisandro de Río",
+   "en": "Brazilian rosewood",
+   "cs": "Palisandr Rio"
+  },
+  "slugs": {
+   "es": "palisandro-de-rio",
+   "en": "brazilian-rosewood",
+   "cs": "palisandr-rio"
+  }
+ },
+ {
+  "id": "indian-rosewood",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Dalbergia latifolia"
+  ],
+  "names": {
+   "es": "Palisandro de la India",
+   "en": "Indian rosewood",
+   "cs": "Indický palisandr"
+  },
+  "slugs": {
+   "es": "palisandro-de-la-india",
+   "en": "indian-rosewood",
+   "cs": "indicky-palisandr"
+  }
+ },
+ {
+  "id": "madagascar-rosewood",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Dalbergia maritima",
+   "Dalbergia baronii"
+  ],
+  "names": {
+   "es": "Palisandro de Madagascar",
+   "en": "Madagascar rosewood",
+   "cs": "Madagaskarský palisandr"
+  },
+  "slugs": {
+   "es": "palisandro-de-madagascar",
+   "en": "madagascar-rosewood",
+   "cs": "madagaskarsky-palisandr"
+  }
+ },
+ {
+  "id": "cocobolo",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Dalbergia retusa"
+  ],
+  "names": {
+   "es": "Cocobolo",
+   "en": "Cocobolo",
+   "cs": "Cocobolo"
+  },
+  "slugs": {
+   "es": "cocobolo",
+   "en": "cocobolo",
+   "cs": "cocobolo"
+  }
+ },
+ {
+  "id": "kingwood",
+  "tier": "luxury",
+  "featured": false,
+  "latin": [
+   "Dalbergia cearensis"
+  ],
+  "names": {
+   "es": "Palo violeta",
+   "en": "Kingwood",
+   "cs": "Kingwood"
+  },
+  "slugs": {
+   "es": "palo-violeta",
+   "en": "kingwood",
+   "cs": "kingwood"
+  }
+ },
+ {
+  "id": "african-blackwood",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Dalbergia melanoxylon"
+  ],
+  "names": {
+   "es": "Granadillo africano",
+   "en": "African blackwood",
+   "cs": "Grenadil"
+  },
+  "slugs": {
+   "es": "granadillo-africano",
+   "en": "african-blackwood",
+   "cs": "grenadil"
+  }
+ },
+ {
+  "id": "siamese-rosewood",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Dalbergia cochinchinensis"
+  ],
+  "names": {
+   "es": "Palisandro de Siam",
+   "en": "Siamese rosewood",
+   "cs": "Siamský palisandr"
+  },
+  "slugs": {
+   "es": "palisandro-de-siam",
+   "en": "siamese-rosewood",
+   "cs": "siamsky-palisandr"
+  }
+ },
+ {
+  "id": "huanghuali",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Dalbergia odorifera"
+  ],
+  "names": {
+   "es": "Huanghuali",
+   "en": "Huanghuali",
+   "cs": "Huanghuali"
+  },
+  "slugs": {
+   "es": "huanghuali",
+   "en": "huanghuali",
+   "cs": "huanghuali"
+  }
+ },
+ {
+  "id": "zitan",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Pterocarpus santalinus"
+  ],
+  "names": {
+   "es": "Zitan",
+   "en": "Zitan",
+   "cs": "Zitan"
+  },
+  "slugs": {
+   "es": "zitan",
+   "en": "zitan",
+   "cs": "zitan"
+  }
+ },
+ {
+  "id": "sandalwood",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Santalum album",
+   "Santalum spicatum"
+  ],
+  "names": {
+   "es": "Sándalo",
+   "en": "Sandalwood",
+   "cs": "Santal"
+  },
+  "slugs": {
+   "es": "sandalo",
+   "en": "sandalwood",
+   "cs": "santal"
+  }
+ },
+ {
+  "id": "agarwood",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Aquilaria malaccensis",
+   "Aquilaria sinensis",
+   "Aquilaria crassna"
+  ],
+  "names": {
+   "es": "Madera de agar",
+   "en": "Agarwood",
+   "cs": "Agarové dřevo"
+  },
+  "slugs": {
+   "es": "madera-de-agar",
+   "en": "agarwood",
+   "cs": "agarove-drevo"
+  }
+ },
+ {
+  "id": "snakewood",
+  "tier": "luxury",
+  "featured": false,
+  "latin": [
+   "Brosimum guianense"
+  ],
+  "names": {
+   "es": "Palo serpiente",
+   "en": "Snakewood",
+   "cs": "Hadí dřevo"
+  },
+  "slugs": {
+   "es": "palo-serpiente",
+   "en": "snakewood",
+   "cs": "hadi-drevo"
+  }
+ },
+ {
+  "id": "lignum-vitae",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Guaiacum officinale",
+   "Guaiacum sanctum"
+  ],
+  "names": {
+   "es": "Guayacán",
+   "en": "Lignum vitae",
+   "cs": "Guajak"
+  },
+  "slugs": {
+   "es": "guayacan",
+   "en": "lignum-vitae",
+   "cs": "guajak"
+  }
+ },
+ {
+  "id": "pink-ivory",
+  "tier": "luxury",
+  "featured": false,
+  "latin": [
+   "Phyllogeiton zeyheri",
+   "Berchemia zeyheri"
+  ],
+  "names": {
+   "es": "Pink ivory",
+   "en": "Pink ivory",
+   "cs": "Pink ivory"
+  },
+  "slugs": {
+   "es": "pink-ivory",
+   "en": "pink-ivory",
+   "cs": "pink-ivory"
+  }
+ },
+ {
+  "id": "pernambuco",
+  "tier": "luxury",
+  "featured": true,
+  "latin": [
+   "Paubrasilia echinata"
+  ],
+  "names": {
+   "es": "Pernambuco",
+   "en": "Pernambuco",
+   "cs": "Fernambuk"
+  },
+  "slugs": {
+   "es": "pernambuco",
+   "en": "pernambuco",
+   "cs": "fernambuk"
+  }
+ },
+ {
+  "id": "ziricote",
+  "tier": "luxury",
+  "featured": false,
+  "latin": [
+   "Cordia dodecandra"
+  ],
+  "names": {
+   "es": "Ziricote",
+   "en": "Ziricote",
+   "cs": "Ziricote"
+  },
+  "slugs": {
+   "es": "ziricote",
+   "en": "ziricote",
+   "cs": "ziricote"
+  }
+ },
+ {
+  "id": "amboyna",
+  "tier": "luxury",
+  "featured": false,
+  "latin": [
+   "Pterocarpus indicus"
+  ],
+  "names": {
+   "es": "Amboina",
+   "en": "Amboyna burl",
+   "cs": "Amboina"
+  },
+  "slugs": {
+   "es": "amboina",
+   "en": "amboyna-burl",
+   "cs": "amboina"
+  }
+ },
+ {
+  "id": "thuya-burl",
+  "tier": "luxury",
+  "featured": false,
+  "latin": [
+   "Tetraclinis articulata"
+  ],
+  "names": {
+   "es": "Raíz de tuya",
+   "en": "Thuya burl",
+   "cs": "Kořenice tuje"
+  },
+  "slugs": {
+   "es": "raiz-de-tuya",
+   "en": "thuya-burl",
+   "cs": "korenice-tuje"
+  }
+ },
+ {
+  "id": "bog-oak",
+  "tier": "luxury",
+  "featured": false,
+  "latin": [
+   "Quercus robur (subfossil)"
+  ],
+  "names": {
+   "es": "Roble de turbera",
+   "en": "Bog oak",
+   "cs": "Subfosilní dub"
+  },
+  "slugs": {
+   "es": "roble-de-turbera",
+   "en": "bog-oak",
+   "cs": "subfosilni-dub"
+  }
+ }
+]

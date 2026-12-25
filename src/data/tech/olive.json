@@ -1,0 +1,383 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.69,
+   "s": [
+    2
+   ]
+  },
+  "crushing_mpa": {
+   "v": 53.2,
+   "s": [
+    2
+   ]
+  },
+  "janka_n": {
+   "v": 12060,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 48.5,
+   "s": [
+    4
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.5,
+   "s": [
+    3
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 5.6,
+   "s": [
+    3
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 10.9,
+   "s": [
+    3
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   4,
+   5
+  ],
+  "termites": null,
+  "borers": "S",
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": 1,
+  "s": [
+   1,
+   3,
+   4,
+   5,
+   9,
+   10,
+   12,
+   18
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "very-slow",
+  "risks": [
+   "checks",
+   "end-splits",
+   "warp",
+   "collapse"
+  ],
+  "schedule": "Olea capensis: US T6-D2 (25–38 mm), T3-D1 (50 mm) · UK E",
+  "s": [
+   1,
+   2,
+   3,
+   5,
+   8,
+   9,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "care",
+  "s": [
+   1,
+   4,
+   7,
+   8,
+   9,
+   13,
+   21,
+   22,
+   23,
+   24,
+   40,
+   42
+  ]
+ },
+ "hs": {
+  "logs": "4403.99",
+  "sawn": "4407.99",
+  "veneer": "4408.90",
+  "note": {
+   "es": "Olea europaea no cuenta como madera tropical; los olivos africanos O. capensis y O. welwitschii, sí.",
+   "en": "Olea europaea is not a tropical wood for customs; the African olives O. capensis and O. welwitschii are.",
+   "cs": "Olea europaea se nepočítá mezi tropická dřeva, africké olivy O. capensis a O. welwitschii ano."
+  },
+  "s": [
+   60,
+   61,
+   62
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Olive, with readers' comments",
+   "url": "https://www.wood-database.com/olive/"
+  },
+  {
+   "title": "Duzce University Journal of Forestry 10(2), 2015: Some physical and mechanical characteristics of olive wood, Kahramanmaras (Turkish, English summary)",
+   "url": "https://dergipark.org.tr/en/download/article-file/272118"
+  },
+  {
+   "title": "Govorcin, Sinkovic, Sedlar, Drvna industrija 61(3), 2010: Dimensional stability of olive and teak",
+   "url": "https://hrcak.srce.hr/file/88588"
+  },
+  {
+   "title": "Espen AG (timber dealer, Germany): Olive, with figures after Gottwald 1970",
+   "url": "https://espen.de/en/produkte/olive/"
+  },
+  {
+   "title": "Urso et al., Forests 15(11):2001, 2024: Wood anatomy of two Calabrian olive varieties",
+   "url": "https://www.mdpi.com/1999-4907/15/11/2001"
+  },
+  {
+   "title": "University of Reggio Calabria, record and abstract of Mammoliti et al., Journal of Wood Science 70, 2024: Mechanical properties of branch and stem wood of olive",
+   "url": "https://unirc.unifind.cineca.it/resource/item/156151"
+  },
+  {
+   "title": "Richter and Dallwitz, Commercial timbers: Olea europaea",
+   "url": "https://www.delta-intkey.com/wood/en/www/oleoleur.htm"
+  },
+  {
+   "title": "Fritz Kohl (veneer maker, Germany): Olive (German)",
+   "url": "https://fritz-kohl.de/furnier/olive-2/"
+  },
+  {
+   "title": "Amsterdamsche Fijnhouthandel (timber dealer): Olijfhout (Dutch)",
+   "url": "https://www.fijnhout.nl/houtsoort/olijfhout/"
+  },
+  {
+   "title": "FCBA hardness classes for parquet, in a French reuse guide on floor coverings, September 2025 (French)",
+   "url": "https://www.envirobat-oc.fr/sites/default/files/2025-12/202509-fiche-produit-revetements-de-sol.pdf"
+  },
+  {
+   "title": "BauNetz Wissen: Brinell-Härte, list of parquet woods (German)",
+   "url": "https://www.baunetzwissen.de/glossar/b/brinell-haerte-964661?thema=boden"
+  },
+  {
+   "title": "PROTA: Olea europaea (African wild form)",
+   "url": "https://plantuse.plantnet.org/en/Olea_europaea_(PROTA)"
+  },
+  {
+   "title": "PROTA: Olea capensis (East African olive, ironwood)",
+   "url": "https://plantuse.plantnet.org/en/Olea_capensis_(PROTA)"
+  },
+  {
+   "title": "ProSono Hardwoods (South Africa): Wild or African olive",
+   "url": "https://www.prosono-hardwoods.com/hardwood-species/wild-or-african-olive/"
+  },
+  {
+   "title": "USDA FPL-GTR-57: Dry kiln schedules for commercial woods",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "USDA Forest Products Laboratory, Wood Handbook (2010), copy at the California Air Resources Board",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "Espen AG, online shop: Olive turning wood 60 mm, 5 kg (German, December 2026)",
+   "url": "https://shop.espen.de/de/Drechselholz/drechselholz/Schalenrohlinge/drechselholz-5kg-olivenholz-olive-60mm-bastelholz-schnitzen-drechseln-handwerken.html"
+  },
+  {
+   "title": "University of Kentucky, Entomology: Powderpost beetles",
+   "url": "https://entomology.mgcafe.uky.edu/ef616"
+  },
+  {
+   "title": "SIST EN 13226:2025, solid parquet elements (published summary)",
+   "url": "https://standards.iteh.ai/catalog/standards/sist/e81be43b-4efc-4cb4-8f33-78af7d8be0a4/sist-en-13226-2025"
+  },
+  {
+   "title": "Forestry Commission: Making the Grade (EN 942 moisture table)",
+   "url": "https://cdn.forestresearch.gov.uk/2005/01/fcms110.pdf"
+  },
+  {
+   "title": "The Wood Database: Gluing oily tropical hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Finishing exotic and tropical hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "TurnTex: Using Cactus Juice stabilising resin",
+   "url": "https://turntex.com/help-center/cactus-juice-stabilizing-resources/60-using-cactus-juice"
+  },
+  {
+   "title": "Bérard (olive kitchenware, France): Caring for wood (French)",
+   "url": "https://www.berard-france.fr/en/content/2-prendre-soin-bois"
+  },
+  {
+   "title": "Bérard (France): About the company (French)",
+   "url": "https://www.berard-france.fr/fr/content/4-a-propos"
+  },
+  {
+   "title": "Bérard (France): Olive carving board 38 x 24 x 2 cm, price in December 2026 (French)",
+   "url": "https://www.berard-france.fr/fr/billot-de-cuisine/99-planche-cote-de-boeuf-en-olivier-avec-sac-cire.html"
+  },
+  {
+   "title": "Regulation (EC) No 1935/2004 on materials in contact with food, consolidated, articles 3 and 17",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02004R1935-20210327"
+  },
+  {
+   "title": "Washington Administrative Code 246-215-04130: Wood, use limitation (FDA Food Code 4-101.17)",
+   "url": "https://lawfilesext.leg.wa.gov/Law/WACArchive/2024/htm/WAC%20246%20-215%20%20CHAPTER/WAC%20246%20-215%20-04130.htm"
+  },
+  {
+   "title": "La Falca / Tàccaru (farm sawmill, Salento): Boards of century-old olive, sizes",
+   "url": "https://www.taccaru.com/en/tavolame-di-ulivo"
+  },
+  {
+   "title": "Olive Oil Times, 7 April 2025: Salento entrepreneurs fight Xylella with new ideas",
+   "url": "https://www.oliveoiltimes.com/production/revitalizing-salento-entrepreneurs-fight-xylella-with-new-ideas/138186"
+  },
+  {
+   "title": "Hearne Hardwoods (USA): Price list, 3 November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Hearne Hardwoods (USA): Italian olive lumber, sizes and price by thickness, November 2026",
+   "url": "https://www.hearnehardwoods.com/olive-italian-lumber-2/"
+  },
+  {
+   "title": "West Penn Hardwoods (USA): Olivewood, stock and prices, December 2026",
+   "url": "https://wphardwoods.com/species/olivewood"
+  },
+  {
+   "title": "The Wood Yard (USA): Price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Rare Woods USA: Price list, 2 June 2021",
+   "url": "https://www.rarewoodsusa.com/wp-content/uploads/2021/06/wood_06_02_2021.pdf"
+  },
+  {
+   "title": "Bell Forest Products (USA): Olivewood",
+   "url": "https://www.bellforestproducts.com/olivewood/"
+  },
+  {
+   "title": "Cropp's Edelholzshop (Hamburg): Olive, pieces and prices, December 2026",
+   "url": "https://www.edelholzshop.de/us/wood-from-a-z/olive/"
+  },
+  {
+   "title": "Dictum (Germany): Olivewood offcuts 4.5 kg, December 2026",
+   "url": "https://www.dictum.com/en/olivewood-offcuts-4.5-kg/831131"
+  },
+  {
+   "title": "Rivolta (Italy): Woodworking catalogue 2023",
+   "url": "https://riwoods.com/img/cms/Cataloghi/hobby-ing2023.pdf"
+  },
+  {
+   "title": "Eurotechni (France): Wood for knife handles, December 2026 (French)",
+   "url": "https://www.eurotechni.com/fr/76--bois?resultsPerPage=99"
+  },
+  {
+   "title": "Arte in Olivo (Calabria): Olive parquet, single strip (Italian)",
+   "url": "https://www.arteinolivo.com/produzioni/parquet-prefinito-listoncino-singolo"
+  },
+  {
+   "title": "Corà Domenico & Figli (Italy): Radica di ulivo 1011, decorative veneer (Italian)",
+   "url": "https://www.coralegnami.it/prodotto/radica-di-ulivo-1011/"
+  },
+  {
+   "title": "The Wood Database: Zebrawood",
+   "url": "https://www.wood-database.com/zebrawood/"
+  },
+  {
+   "title": "Olivo e Olio, 2 February 2024: Xylella, a law to use the wood of the dead olive trees (Italian)",
+   "url": "https://olivoeolio.edagricole.it/attualita/xylella-legge-per-valorizzare-legno-olivi-seccati-dal-batterio/"
+  },
+  {
+   "title": "Il Sole 24 Ore, 14 July 2026: The battle against Xylella continues",
+   "url": "https://en.ilsole24ore.com/art/the-battle-against-xylella-continues-but-land-affected-by-the-pathogen-can-recover-AJhicSI"
+  },
+  {
+   "title": "Regional Council of Puglia, January 2024: law on olive wood from trees removed because of Xylella (Italian)",
+   "url": "https://www.consiglio.puglia.it/-/consiglio-regionale-ok-alla-legge-per-la-tutela-e-valorizzazione-del-legno-d-ulivo-derivante-da-espianto-per-xylella-%C2%A0"
+  },
+  {
+   "title": "OSV News / Our Sunday Visitor, December 2024: An olivewood workshop near Bethlehem",
+   "url": "https://www.oursundayvisitor.com/for-olivewood-creche-maker-daily-work-is-his-bridge-to-faith/"
+  },
+  {
+   "title": "Italy: Legislative Decree 475 of 27 July 1945 on felling olive trees, updated text (Italian)",
+   "url": "https://www.regione.lazio.it/sites/default/files/documentazione/Decreto-legislativo-luogotenenziale-27-07-1945-475-testo-aggiornato.pdf"
+  },
+  {
+   "title": "Tunisia: Law 2001-119 of 6 December 2001 on felling olive trees (French)",
+   "url": "https://faolex.fao.org/docs/pdf/tun29248.pdf"
+  },
+  {
+   "title": "Puglia: Regional Law 14 of 4 June 2007 on monumental olive trees (Italian)",
+   "url": "https://faolex.fao.org/docs/pdf/ita74460.pdf"
+  },
+  {
+   "title": "Catalonia: Law 6/2020 on monumental olive trees, consolidated (Spanish)",
+   "url": "https://www.boe.es/buscar/pdf/2020/BOE-A-2020-7382-consolidado.pdf"
+  },
+  {
+   "title": "Valencia: Law 4/2006 on monumental trees, consolidated (Spanish)",
+   "url": "https://boe.es/buscar/pdf/2006/BOE-A-2006-11581-consolidado.pdf"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2020/1201 on Xylella fastidiosa, consolidated 24 November 2025",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02020R1201-20251124"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2019/2072, plant health lists, consolidated 15 October 2026",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2072-20261015"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383, wildlife trade annexes (Spanish official text, BOE)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "World Customs Organization, notes to chapter 44 with the list of tropical woods, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "European Commission: EUDR roles and responsibilities (December 2026)",
+   "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/eudr-roles-and-responsibilities_en"
+  },
+  {
+   "title": "Commission Delegated Regulation (EU) 2026/2102, goods covered by the EUDR (Spanish official text, BOE)",
+   "url": "https://www.boe.es/doue/2026/2102/L00001-00014.pdf"
+  },
+  {
+   "title": "European Commission, November 2026: Clarifications on the waste exemption in the EUDR",
+   "url": "https://circabc.europa.eu/d/d/workspace/SpacesStore/9865f78a-a6f8-4721-a662-e0ebe159bfdc/download"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

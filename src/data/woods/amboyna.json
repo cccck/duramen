@@ -1,0 +1,107 @@
+{
+ "id": "amboyna",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "narra",
+  "amboyna",
+  "angsana",
+  "sonokembang",
+  "New Guinea rosewood",
+  "sena",
+  "apalit",
+  "padouk d'Amboine",
+  "raíz de amboina",
+  "Maserknolle Amboina",
+  "Amboyna burr"
+ ],
+ "countries": [
+  "PH",
+  "ID",
+  "PG",
+  "MY",
+  "MM",
+  "TH",
+  "SB"
+ ],
+ "plantations": [],
+ "countriesMore": true,
+ "density": {
+  "min": 550,
+  "max": 900,
+  "typical": 655
+ },
+ "janka": 5620,
+ "durability": 1,
+ "stability": 5,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 2.8,
+  "tangential": 4.0
+ },
+ "uses": [
+  "veneer",
+  "furniture",
+  "inlay",
+  "small-objects",
+  "turning",
+  "knife-handles",
+  "vehicles",
+  "musical-instruments",
+  "flooring",
+  "boatbuilding"
+ ],
+ "hex": [
+  "#a4502a",
+  "#d08a48",
+  "#6d2f1b",
+  "#e3c08a"
+ ],
+ "related": [
+  "padauk",
+  "thuya-burl",
+  "macassar-ebony",
+  "european-walnut"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   510,
+   1000
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "EN",
+  "iucnYear": 2018,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Narra",
+   "url": "https://www.wood-database.com/narra/"
+  },
+  {
+   "title": "The Wood Database: Amboyna",
+   "url": "https://www.wood-database.com/amboyna/"
+  },
+  {
+   "title": "Tropix 2026: Padauk Amboina (CIRAD)",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Asia/PADAUK_AMBOINA%202026_EN.PDF"
+  },
+  {
+   "title": "Commercial timbers: Pterocarpus indicus",
+   "url": "https://www.delta-intkey.com/wood/en/www/papptind.htm"
+  },
+  {
+   "title": "CITESwoodID: Pterocarpus macrocarpus",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabptma.htm"
+  },
+  {
+   "title": "Gilmer Wood: amboyna, pieces and prices, December 2026",
+   "url": "https://www.gilmerwood.com/search/results?utf8=%E2%9C%93&q=amboyna"
+  }
+ ]
+}

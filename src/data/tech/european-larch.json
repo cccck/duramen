@@ -1,0 +1,347 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.45,
+   "s": [
+    2
+   ]
+  },
+  "mor_mpa": {
+   "v": 99,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 13.8,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 55,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 3290,
+   "s": [
+    2
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 19,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.2,
+   "s": [
+    2
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 8.2,
+   "s": [
+    2
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.5,
+   "s": [
+    2
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.14,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.3,
+   "s": [
+    3
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   3,
+   4
+  ],
+  "termites": "S",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 2,
+  "useClass": 3,
+  "s": [
+   1,
+   4,
+   5,
+   6,
+   11,
+   28
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "C30",
+   "grade": "DIN 4074-1 S13",
+   "s": [
+    3
+   ]
+  },
+  {
+   "class": "C24",
+   "grade": "DIN 4074-1 S10",
+   "s": [
+    3
+   ]
+  },
+  {
+   "class": "C18",
+   "grade": "DIN 4074-1 S7",
+   "s": [
+    36
+   ]
+  },
+  {
+   "class": "C24",
+   "grade": "NEN 5468 A/B",
+   "s": [
+    8
+   ]
+  },
+  {
+   "class": "C30",
+   "grade": "INSTA 142 T3",
+   "s": [
+    14
+   ]
+  },
+  {
+   "class": "T22",
+   "grade": "DIN 4074-1 S13",
+   "s": [
+    13
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "medium",
+  "risks": [
+   "warp",
+   "checks",
+   "resin"
+  ],
+  "schedule": "Larix occidentalis: US T9-B4 (4/4–5/4), T7-C4 (6/4), T7-C3 (8/4), T7-A3 (10/4), T7-A2 (12/4)",
+  "s": [
+   1,
+   6,
+   7,
+   10,
+   12,
+   14,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   10,
+   18,
+   19,
+   20
+  ]
+ },
+ "hs": {
+  "logs": "4403.25 (≥ 15 cm) / 4403.26",
+  "sawn": "4407.19",
+  "veneer": "4408.10",
+  "note": {
+   "es": "El alerce siberiano lleva el mismo código.",
+   "en": "Siberian larch has the same code.",
+   "cs": "Sibiřský modřín má stejný kód."
+  },
+  "s": [
+   33,
+   34,
+   35
+  ],
+  "euDuty": [
+   0,
+   0,
+   0
+  ]
+ },
+ "sources": [
+  {
+   "title": "D. Grosser, G. Ehmcke, Das Holz der Lärche (LWF Wissen 69), tables after DIN 68364:2003, DIN 68100:2010 and DIN 68800-1:2011",
+   "url": "https://lfl.bayern.de/mam/cms04/waldschutz/dateien/das_holz_der_laerche_w69.pdf"
+  },
+  {
+   "title": "The Wood Database: European Larch",
+   "url": "https://www.wood-database.com/european-larch/"
+  },
+  {
+   "title": "D. Grosser, Das Holz der Kiefer (LWF Wissen 57), comparison tables after DIN 68364, DIN 68100 and DIN 4074-1",
+   "url": "https://lwf.bayern.de/mam/cms04/waldschutz/dateien/lwf-wissen_57-12.pdf"
+  },
+  {
+   "title": "Buildwise: timbers most suitable for exterior joinery (2025), classes after NBN EN 350",
+   "url": "https://buildwise.be/media/y3ypmb02/tableau-nl.pdf"
+  },
+  {
+   "title": "Codifab / FCBA: Comprendre et maîtriser la durabilité du bois dans la construction (extracts of EN 350:2016 and FD P20-651)",
+   "url": "https://www.codifab.fr/uploads/media/61af7e6b41d04/comprendre-et-maitriser-la-durabilite-du-bois-dans-la-construction-web-v2.pdf",
+   "lang": "fr"
+  },
+  {
+   "title": "Teknos / Thünen-Institut: data sheet Larch (EN 350:2016)",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_larch_03_en.pdf"
+  },
+  {
+   "title": "GD Holz, Holz-ABC: Lärche",
+   "url": "https://holzvomfach.de/fachwissen-holz/holz-abc/laerche/",
+   "lang": "de"
+  },
+  {
+   "title": "Houtvademecum: Lariks, Europees",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/44"
+  },
+  {
+   "title": "Houtvademecum: Lariks, Russisch",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/46"
+  },
+  {
+   "title": "S. Charron, J. Hébert, B. Jourez, Le mélèze, un bois de qualité aux multiples usages (Forêt Wallonne 61, 2002)",
+   "url": "https://orbi.uliege.be/bitstream/2268/23094/1/fw61_37-41_2002.pdf",
+   "lang": "fr"
+  },
+  {
+   "title": "Holzbau Deutschland: Ausschreibung Bauschnittholz, KVH, Balkenschichtholz und Brettschichtholz (November 2017), table of use classes",
+   "url": "https://www.holzbau-deutschland.de/fileadmin/user_upload/eingebundene_Downloads/2017-11_Information_Ausschreibung_Holzsortimente.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "Holzbau Deutschland / Überwachungsgemeinschaft KVH: Vereinbarung über KVH, March 2026",
+   "url": "https://www.holzbau-deutschland.de/fileadmin/user_upload/eingebundene_Downloads/2026-04-02_KVH-Vereinbarung.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "CEN TC124 WG2 TG1: Approved Grading Report, visual grading (6 May 2024), supplement to EN 1912",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2024/05/AGR-VISUAL-2024-05-06.pdf"
+  },
+  {
+   "title": "Swedish Wood: Wood grades (INSTA 142) and wood and moisture",
+   "url": "https://www.swedishwood.com/wood-facts/about-wood/wood-grades"
+  },
+  {
+   "title": "Gebräuche im Handel mit Holz und Holzprodukten in Deutschland ('Tegernseer Gebräuche'), 2023 edition",
+   "url": "https://www.habisreutinger.de/media/import/CSimages/1175/117556/Tegernseer%20Gebr%C3%A4uche.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "Virginia Tech Dendrology: Larix occidentalis, wood technology sheet (figures from the USDA Wood Handbook and FPL-GTR-57)",
+   "url": "https://dendro.cnre.vt.edu/DENDROLOGY/woodtech/larix_occidentalis.pdf"
+  },
+  {
+   "title": "Greenspec: Timber cladding (moisture, detailing, service lives)",
+   "url": "https://www.greenspec.co.uk/building-design/timber-cladding"
+  },
+  {
+   "title": "Vastern Timber: Larch cladding, grades, profiles, sizes and prices (read December 2026)",
+   "url": "https://www.vastern.co.uk/timber-cladding/larch-cladding/"
+  },
+  {
+   "title": "Vastern Timber: Seven golden rules for installing larch cladding (2020)",
+   "url": "https://www.vastern.co.uk/wp-content/uploads/2020/10/VasternTimber-installinglarchcladding.pdf"
+  },
+  {
+   "title": "Russwood: Scotlarch and Architect Select larch cladding (grades, moisture, sizes)",
+   "url": "https://www.russwood.co.uk/cladding/products/scotlarch/"
+  },
+  {
+   "title": "Scottish Wood: Price guide (June 2026)",
+   "url": "https://scottishwood.co.uk/pricing-guide/"
+  },
+  {
+   "title": "Landwirtschaftskammer Österreich: Holzpreise Dezember 2026",
+   "url": "https://www.waldverband.at/wp-content/uploads/2026/12/Holzpreise-Dezember-2026.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "Landwirtschaftskammer Österreich: Holzmarktbericht Dezember 2026",
+   "url": "https://www.waldverband.at/wp-content/uploads/2026/12/Holzmarktbericht-Dezember-2026.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "EUobserver / Deník N: How sanctioned Russian timber keeps flowing into the Czech Republic (2026)",
+   "url": "https://euobserver.com/225345/"
+  },
+  {
+   "title": "European Commission: EU deforestation law to apply from end of year (15 December 2026)",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+  },
+  {
+   "title": "Mocopinus: programme of substitutes for Siberian larch",
+   "url": "https://www.mocopinus.com/de/catalog/substitution-zur-sibirischen-laerche/"
+  },
+  {
+   "title": "WSL: Microscopic Wood Anatomy, Larix decidua",
+   "url": "https://static.wsl.ch/land/products/dendro/species.html?code=LADE"
+  },
+  {
+   "title": "Lignum: Mélèze, species sheet (2012)",
+   "url": "https://www.lignum.ch/files/_migrated/content_uploads/Meleze.pdf"
+  },
+  {
+   "title": "Lignum: Propriétés mécaniques du bois (1990)",
+   "url": "https://www.lignum.ch/files/_migrated/content_uploads/Propri%c3%a9t%c3%a9s_m%c3%a9caniques_du_bois_01.pdf",
+   "lang": "fr"
+  },
+  {
+   "title": "Vastern Timber: British larch decking (grades after BS 1186-3 and EN 942, sizes, moisture)",
+   "url": "https://www.vastern.co.uk/landscaping/timber-decking/british-larch-decking/"
+  },
+  {
+   "title": "Forest Research: Ramorum disease (Phytophthora ramorum)",
+   "url": "https://www.forestresearch.gov.uk/tools-and-resources/pests-and-diseases/database/ramorum-disease-phytophthora-ramorum"
+  },
+  {
+   "title": "Scottish Forestry: Ramorum disease, felling notices and licences",
+   "url": "https://www.forestry.gov.scot/phytophthora-ramorum-scotland"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  },
+  {
+   "title": "Holzbau Deutschland: Information Bauschnittholz, Kennzeichnung (table 1, after DIN EN 1912)",
+   "url": "https://www.holzbau-deutschland.de/fileadmin/user_upload/eingebundene_Downloads/Information-Bauschnittholz-Kennzeichnung.pdf"
+  }
+ ]
+}

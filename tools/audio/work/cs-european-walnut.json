@@ -1,0 +1,60 @@
+{
+ "key": "5b245ca023a14be4",
+ "seconds": 123.9,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.02,
+   "seed": 11,
+   "pace": 13.5,
+   "gap": 0.54,
+   "text": "Kdyby vám dnes někdo nabízel prkna z tureckého ořechu, usmějte se a zeptejte se, kudy jela. Turecko totiž ořech nepouští ven od roku devatenáct set sedmdesát čtyři. Ani kmeny, ani prkna. Ukrajina taky ne, už přes dvacet let. Buď vám ten člověk vypráví pohádku, nebo je to dřevo odjinud.",
+   "heard": "Kdyby vám dnes někdo nabízel prkna z tureckého ořechu, usmějte se a zeptejte se, kudy jela. Turecko totiž ořech nepouští ven od roku 1974. Ani kmeny, ani prkna. Ukrajina taky ne, už přes 20 let. Buď vám ten člověk vypráví pohádku, nebo je to dřevo odinut."
+  },
+  {
+   "part": 1,
+   "score": 0.016,
+   "seed": 11,
+   "pace": 13.0,
+   "gap": 0.64,
+   "text": "Moc by to nevadilo, protože druh je to stejný. Francouzský, čerkeský i turecký, pořád evropský ořech. Přívlastek vám prozradí hlavně barvu. Ze severu bývá do šeda, z Balkánu tmavý a plný žil.",
+   "heard": "Moc by to nevadilo, protože druh je to stejný. Francouzský, čerkeský i turecký, pořád evropský ořeh. Přívlastek vám prozradí hlavně barvu. Ze severu bývá došeda, z Balkánu tmavý a plný žil."
+  },
+  {
+   "part": 2,
+   "score": 0.016,
+   "seed": 11,
+   "pace": 13.1,
+   "gap": 0.72,
+   "text": "Daleko víc peněz se dá ztratit na vlhkosti. Na štítku stojí, že je sušený, jenže na čtrnáct procent. Přijde do bytu s radiátory, půjde dolů k osmi a každé prkno široké jako dlaň s palcem se stáhne o dva milimetry. Když jich je v desce šest, máte na stole spáru, do které zapadne mince. Zákazník volá v lednu, vždycky v lednu.",
+   "heard": "Daleko víc peněz se dá ztratit na vlhkosti. Na štítku stojí, že je sušený, jenže na 14%. Přijde do bytu s radiátory, půjde dolů k osmi a každé prkno široké jako dlaň s palcem se stáhne o 2 mm. Když jich je v desce 6, máte na stole spáru, do které zapadne mince. Zákazník volá v lednu, vždycky v lednu."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.5,
+   "gap": 0.84,
+   "text": "A teď něco na cestu. Jestli jste někdy seděli v opravdu drahém anglickém autě, ty mraky na palubní desce rostly pod zemí, někdy na stromě, který je evropský jen napůl. Strom se vykope, pařez se několik dní máčí a pak se oloupe jako brambora. Jedna automobilka přiznává, že někdy odmítne sedm listů z deseti. Až vám příště někdo vrátí svazek dýhy, vzpomeňte si na to.",
+   "heard": "A teď něco na cestu. Jestli jste někdy seděli v opravdu drahém anglickém autě, ty mraky na palubní desce rostly pod zemí, někdy na stromě, který je evropský jen na půl. Strom se vykope, pařez se několik dní máčí a pak se oloupe jako brambora. Jedna automobilka přiznává, že někdy odmítne sedm listů z deseti. Až vám příště někdo vrátí svazek dýhy. Vzpomeňte si na to."
+  },
+  {
+   "part": 4,
+   "score": 0.012,
+   "seed": 11,
+   "pace": 14.2,
+   "gap": 0.68,
+   "text": "Kolik stojí kmen, na to vám nikdo neodpoví jedním číslem. V Rakousku se v lednu dva tisíce dvacet šest prodávalo sedmnáct ořechů najednou. Nejlepší vynesl přes dva tisíce dvě stě eur za kubík, nejhorší šedesát. V tom druhém mohl být třeba hřebík po houpačce.",
+   "heard": "Kolik stojí kmen, na to vám nikdo neodpoví jedním číslem. Rakousku se v lednu 2026 prodávalo 17 ořechů na jednou. Nejlepší vynesl přes 2200 eur za kubík, nejhorší 60. V tom druhém mohl být třeba hřebík po houpačce."
+  },
+  {
+   "part": 5,
+   "score": 0.012,
+   "seed": 11,
+   "pace": 15.4,
+   "gap": 0.52,
+   "text": "V horách Kyrgyzstánu vám u ořechového lesa budou tvrdit, že Churchill poslal Stalinovi zbraně a dostal za ně dřevo do luxusních aut. Důkaz žádný. Les tam ale stojí, a kolik ořechů z něj ještě spadne, to dnes místním dělá větší starost než Churchill.",
+   "heard": "Horách Kyrgyzstánu vám u ořechového lesa budou tvrdit, že Churchill poslal Stalinovi zbraně a dostal za ně dřevo do luxusních aut. Důkaz žádný. Les tam ale stojí, a kolik ořechů z něj ještě spadne, to dnes místním dělá větší starost než Churchill."
+  }
+ ]
+}

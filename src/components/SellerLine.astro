@@ -1,0 +1,29 @@
+---
+import { placeName } from '../lib/cities.ts';
+import { t, type Lang } from '../lib/i18n.ts';
+import { href } from '../lib/routes.ts';
+import type { Seller } from '../lib/data.ts';
+
+interface Props { lang: Lang; seller: Seller; wood: string }
+const { lang, seller, wood } = Astro.props;
+---
+<li data-group={seller.group}>
+  <a href={`${href(lang, 'map')}?wood=${wood}#${seller.id}`}>
+    <i aria-hidden="true"></i>
+    <span class="name">{seller.name}</span>
+    <span class="place">{placeName(lang, seller.city, seller.country)}</span>
+    <span class="kind">{t(lang, `type.${seller.type}`)}</span>
+  </a>
+</li>
+<style>
+  li { list-style: none; border-top: 1px solid var(--line); }
+  a { display: grid; grid-template-columns: 0.8rem minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 0.2rem 1rem; align-items: baseline; padding: 0.75rem 0; text-decoration: none; }
+  a:hover .name { text-decoration: underline; }
+  i { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--group); align-self: center; -webkit-print-color-adjust: exact; print-color-adjust: exact; forced-color-adjust: none; }
+  .name { font-weight: 700; }
+  .place, .kind { font-size: 0.9375rem; color: var(--ink-2); }
+  @media (max-width: 44rem) {
+    a { grid-template-columns: 0.8rem minmax(0, 1fr); }
+    .place, .kind { grid-column: 2; }
+  }
+</style>

@@ -1,0 +1,97 @@
+{
+ "id": "rubberwood",
+ "family": "Euphorbiaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Parawood",
+  "Plantation hardwood",
+  "Malaysian oak",
+  "Árbol del caucho",
+  "Madera de caucho",
+  "Hule"
+ ],
+ "countries": [
+  "BR"
+ ],
+ "plantations": [
+  "TH",
+  "MY",
+  "ID",
+  "VN",
+  "IN",
+  "LK",
+  "CN"
+ ],
+ "countriesMore": true,
+ "density": {
+  "min": 550,
+  "max": 650,
+  "typical": 595
+ },
+ "janka": 4280,
+ "durability": 5,
+ "stability": 3,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 2.3,
+  "tangential": 5.1
+ },
+ "uses": [
+  "furniture",
+  "joinery",
+  "flooring",
+  "small-objects",
+  "turning",
+  "interior-panelling",
+  "plywood",
+  "packaging"
+ ],
+ "hex": [
+  "#dcbf94",
+  "#ead6b4",
+  "#c6a272"
+ ],
+ "related": [
+  "eucalyptus",
+  "european-beech",
+  "meranti",
+  "teak"
+ ],
+ "price": {
+  "band": 1,
+  "tradeEurM3": [
+   245,
+   286
+  ],
+  "retailUsdBf": null,
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2020,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Rubberwood",
+   "url": "https://www.wood-database.com/rubberwood/"
+  },
+  {
+   "title": "ATIBT/ITTO Tropical Timber Atlas",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "FAO Unasylva: rubberwood",
+   "url": "https://www.fao.org/4/x4565e/x4565e11.htm"
+  },
+  {
+   "title": "Mongabay: EUDR and Thailand's small rubber farmers",
+   "url": "https://news.mongabay.com/2026/06/in-thailand-eudr-pressure-on-small-scale-rubber-farmers-prompts-private-sector-assistance/"
+  },
+  {
+   "title": "Global Wood: Thai rubberwood in China, 2026",
+   "url": "https://globalwood.org/market/timber_prices_2026/aaw20260201d.htm"
+  }
+ ]
+}

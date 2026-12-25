@@ -1,0 +1,388 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.7,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 122.4,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 10.86,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 60.9,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 13.4,
+   "s": [
+    9
+   ]
+  },
+  "janka_n": {
+   "v": 8710,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 2.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 9.9,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   3
+  ],
+  "termites": null,
+  "borers": null,
+  "treatHeart": 4,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   9
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "warp"
+  ],
+  "schedule": null,
+  "s": [
+   1,
+   2,
+   4,
+   5,
+   16,
+   32,
+   33,
+   34,
+   35,
+   38
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   21,
+   22,
+   23
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   60,
+   61,
+   62
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Pau Ferro",
+   "url": "https://www.wood-database.com/pau-ferro/"
+  },
+  {
+   "title": "GD Holz (German timber trade federation): species sheet 159, Santos Palisander (September 2020)",
+   "url": "https://www.gdholz.net/services/files/holzarten-merkblaetter/159_Santos%20Palisander.pdf"
+  },
+  {
+   "title": "ITTO lesser used species: Caviuna (Machaerium scleroxylon)",
+   "url": "https://www.tropicaltimber.info/specie/caviuna-machaerium-scleroxylon/"
+  },
+  {
+   "title": "Krauss, Waliszewska and Zborowska: properties and chemistry of Santos rosewood, Wood Research 53(2), 2008",
+   "url": "https://www.woodresearch.sk/wr/200802/10.pdf"
+  },
+  {
+   "title": "Denderwood (Belgium): Palissander, English text of the Dutch Houtvademecum on the rosewood group, Machaerium included",
+   "url": "https://www.denderwood.com/wp-content/uploads/palissander-en.pdf"
+  },
+  {
+   "title": "Embrapa (Brazil): Caviúna, Espécies Arbóreas Brasileiras vol. 1",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1139730/1/Especies-Arboreas-Brasileiras-vol-1-Caviuna.pdf",
+   "lang": "pt"
+  },
+  {
+   "title": "Souza et al.: natural resistance of Machaerium scleroxylon to rot fungi, Scientia Forestalis 38(87), 2010",
+   "url": "https://www.ipef.br/publicacoes/scientia/nr87/cap12.pdf"
+  },
+  {
+   "title": "CITESwoodID (Richter, Gembruch, Koch): Machaerium scleroxylon",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabmasc.htm"
+  },
+  {
+   "title": "COEX Sudamérica Trading: Morado / Moradillo, with the Bolivian data sheet (updated March 2026)",
+   "url": "https://www.maderasdesudamerica.com/morado-moradillo-machaerium-sp/"
+  },
+  {
+   "title": "TRGS 907 (Germany), annex 2: activities with skin and airway sensitisers, wood species named as examples",
+   "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/trgs907/anl2.htm"
+  },
+  {
+   "title": "Hausen 1982, Hautarzt 33:321-328: contact dermatitis from pao ferro (abstract, read through Europe PMC's open data service)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6213583/"
+  },
+  {
+   "title": "Roed-Petersen et al. 1987, Archives of Dermatological Research: Is it possible to work with pao ferro? (abstract, read through Europe PMC's open data service)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2959211/"
+  },
+  {
+   "title": "The Wood Database: Finishing exotic and tropical hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Gluing oily tropical hardwoods (with readers' reports)",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "Titebond: questions and answers on use, oily woods",
+   "url": "https://titebond.com/resources/use"
+  },
+  {
+   "title": "USDA Forest Products Laboratory: Wood Handbook (2010), tables 10-1 and 13-2",
+   "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2014/capandtradeprf14/usfswoodhandbook2010.pdf"
+  },
+  {
+   "title": "JAF VeneerWorld (Austria): Santos rosewood veneer in stock, opened 24 December 2026",
+   "url": "https://veneer-world.com/en/Veneers/SantosRosewood"
+  },
+  {
+   "title": "Decospan (Belgium): Rosewood Santos veneer",
+   "url": "https://www.decospan.com/en-gb/wood-veneer/veneer-bible/rosewood-santos/ross"
+  },
+  {
+   "title": "Chapas Selectas (Spain): veneer catalogue with prices per m², opened 24 December 2026",
+   "url": "https://www.chapaselectas.com/catalogo-especies/"
+  },
+  {
+   "title": "Cropp's Edelholzshop (Hamburg): Santos / Morado, planks with prices, opened 24 December 2026",
+   "url": "https://www.edelholzshop.de/us/wood-from-a-z/santos-morado-rosewood/"
+  },
+  {
+   "title": "Fijnhout Amsterdam: Santos Palissander",
+   "url": "https://www.fijnhout.nl/houtsoort/santos-palissander/"
+  },
+  {
+   "title": "StewMac (USA): unslotted guitar fingerboards, opened December 2026",
+   "url": "https://www.stewmac.com/tonewoods/shop-tonewood-by-instrument/acoustic-guitar-wood/acoustic-guitar-fingerboards/unslotted-fingerboard-for-guitar/"
+  },
+  {
+   "title": "RI Woods (Italy): tonewood price list 2023",
+   "url": "https://riwoods.com/img/cms/Cataloghi/ing-2023.pdf"
+  },
+  {
+   "title": "Timberline (UK): catalogue 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Hearne Hardwoods (USA): Bolivian rosewood lumber (page of 20 November 2026)",
+   "url": "https://www.hearnehardwoods.com/rosewood-bolivian-lumber-2/"
+  },
+  {
+   "title": "Hearne Hardwoods (USA): price list (3 November 2026)",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "The Woodyard (USA): current price list, opened December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Bell Forest Products (USA): exotic lumber prices, opened December 2026",
+   "url": "https://www.bellforestproducts.com/exotic-lumber/prices/"
+  },
+  {
+   "title": "Rare Woods USA: Morado (Machaerium), single boards",
+   "url": "https://www.rarewoodsusa.com/product-species/species/morado/"
+  },
+  {
+   "title": "Rare Woods USA: Pau Ferro (African Bobgunnia)",
+   "url": "https://www.rarewoodsusa.com/species/pau-ferro/"
+  },
+  {
+   "title": "NHLA: Rules for the measurement and inspection of hardwood lumber (2019), tropical hardwoods",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "ATIBT pamphlet 4: Wood moisture content and drying levels (2023)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/Contrats-et-usages-Bois-tropicaux/PAMPHLET-4-WOOD-MOISTURE-CONTENT-AND-DRYING-LEVELS.pdf"
+  },
+  {
+   "title": "ATIBT: technical guide to the sale of tropical veneer",
+   "url": "https://www.atibt.org/files/upload/technical-publications/ATIBT-GUIDE-TECHNIQUE-COMMERCIALISATION-PLACAGES-TROPICAUX-FR.pdf"
+  },
+  {
+   "title": "SIST EN 13226:2025, solid parquet elements (published summary)",
+   "url": "https://standards.iteh.ai/catalog/standards/sist/e81be43b-4efc-4cb4-8f33-78af7d8be0a4/sist-en-13226-2025"
+  },
+  {
+   "title": "Kepma Guitars USA: The Kepma wood process",
+   "url": "https://kepmaguitarco.squarespace.com/the-kepma-wood-process"
+  },
+  {
+   "title": "World Customs Organization and ATIBT: notes to chapter 44 of the Harmonized System",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "UK Integrated Online Tariff: heading 4407, December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "IBIF (Bolivia): market study of the forest value chain (survey of December 2021)",
+   "url": "https://ibifbolivia.org.bo/wp-content/uploads/2023/03/Estudio-de-mercado-para-la-cadena-de-valor-del-sector-forestal.pdf"
+  },
+  {
+   "title": "World Bank: official exchange rate of the boliviano",
+   "url": "https://api.worldbank.org/v2/country/BO/indicator/PA.NUS.FCRF?format=json&date=2019:2025"
+  },
+  {
+   "title": "Los Tiempos: tajibo, morado and almendrillo are the most exported woods (21 July 2018)",
+   "url": "https://www.lostiempos.com/actualidad/economia/20180721/tajibo-morado-almendrillo-son-especies-madera-mas-exportadas"
+  },
+  {
+   "title": "Mabet (Bolivia): project page, 'Morado' given as Peltogyne catingae",
+   "url": "http://mabet.com.bo/v2/proyectos/comercial/"
+  },
+  {
+   "title": "Cámara Forestal de Bolivia: wood exports to close 2026 at the lowest level in decades (14 October 2026)",
+   "url": "https://cfb.org.bo/noticias/exportaciones-de-madera-boliviana-cerrarian-2026-en-su-nivel-mas-bajo-en-decadas"
+  },
+  {
+   "title": "Cámara Forestal de Bolivia: chronology of the wood case in Arica (25 October 2026)",
+   "url": "https://cfb.org.bo/noticias/cronologia-del-caso-maderas"
+  },
+  {
+   "title": "Forest Trends: Bolivia timber legality dashboard (September 2022, in Spanish)",
+   "url": "https://www.forest-trends.org/wp-content/uploads/2022/01/Bolivia-September-2022-UPDATED_Spanish_STF.pdf"
+  },
+  {
+   "title": "Forest Trends: Bolivian exports of wooden flooring (December 2021)",
+   "url": "https://www.forest-trends.org/wp-content/uploads/2021/12/Bolivian-Exports-of-Wooden-Flooring.pdf"
+  },
+  {
+   "title": "InSight Crime: Protected areas, illegal timber strongholds in the Bolivian Amazon",
+   "url": "https://insightcrime.org/investigations/protected-areas-illegal-timber-strongholds-bolivian-amazon/"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, annexes to the wildlife trade rules (Machaerium is not named)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Commission Implementing Regulation (EU) 2025/1093: country risk list of the deforestation regulation",
+   "url": "https://www.boe.es/doue/2025/1093/L00001-00003.pdf"
+  },
+  {
+   "title": "European Commission: the deforestation law applies from 30 December 2026 (15 December 2026)",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+  },
+  {
+   "title": "MusicRadar: Fender set to replace rosewood fretboards (22 May 2017)",
+   "url": "https://www.musicradar.com/news/fender-set-to-replace-rosewood-fretboards-on-all-mexican-made-and-american-elite-guitars-and-basses"
+  },
+  {
+   "title": "Guitar World: rosewood set to return as CITES lifts guitar restrictions (27 August 2019)",
+   "url": "https://www.guitarworld.com/news/rosewood-set-to-return-as-cites-lifts-guitar-restrictions"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia nigra (Brazilian rosewood)",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdani.htm"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia latifolia (Indian rosewood)",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdala.htm"
+  },
+  {
+   "title": "The Wood Database: East Indian Rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "The Wood Database: Ziricote",
+   "url": "https://www.wood-database.com/ziricote/"
+  },
+  {
+   "title": "The Wood Database: Black Walnut",
+   "url": "https://www.wood-database.com/black-walnut/"
+  },
+  {
+   "title": "The Wood Database: Curupay",
+   "url": "https://www.wood-database.com/curupay/"
+  },
+  {
+   "title": "M. Bohlke Veneer (USA): veneer catalogue, Angico",
+   "url": "https://mbveneer.com/browse/veneer-catalog/"
+  },
+  {
+   "title": "Ibama (Brazil): Normative Instruction 8/2022 on the export of native wood, as amended in January 2025",
+   "url": "https://www.legisweb.com.br/legislacao/?id=429300"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

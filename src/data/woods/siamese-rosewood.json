@@ -1,0 +1,94 @@
+{
+ "id": "siamese-rosewood",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "phayung",
+  "trắc",
+  "kranhung",
+  "palisandro de Tonkín",
+  "Thailand rosewood",
+  "lao hongmu",
+  "Thai rosewood",
+  "Vietnamese rosewood"
+ ],
+ "countries": [
+  "TH",
+  "LA",
+  "KH",
+  "VN"
+ ],
+ "plantations": [
+  "VN"
+ ],
+ "density": {
+  "min": 980,
+  "max": 1060,
+  "typical": 1035
+ },
+ "janka": 10790,
+ "durability": 1,
+ "stability": null,
+ "workability": 3,
+ "shrinkage": null,
+ "uses": [
+  "furniture",
+  "carving",
+  "turning",
+  "musical-instruments",
+  "inlay",
+  "small-objects"
+ ],
+ "hex": [
+  "#6b2f26",
+  "#3a1a18",
+  "#94503a",
+  "#e0cfa8"
+ ],
+ "related": [
+  "huanghuali",
+  "zitan",
+  "indian-rosewood",
+  "madagascar-rosewood"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   50,
+   50
+  ],
+  "usdKg": [
+   14,
+   93
+  ]
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "CR",
+  "iucnYear": 2022,
+  "risk": 4
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Siamese rosewood",
+   "url": "https://www.wood-database.com/siamese-rosewood/"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia cochinchinensis",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdaco.htm"
+  },
+  {
+   "title": "TRAFFIC: China's rosewood market",
+   "url": "https://www.traffic.org/site/assets/files/19229/rosewood_market_full_report_final.pdf"
+  },
+  {
+   "title": "Forest Trends: China's hongmu consumption",
+   "url": "https://www.forest-trends.org/wp-content/uploads/2015/12/doc_5057.pdf"
+  },
+  {
+   "title": "The Wood Database: China's hongmu species",
+   "url": "https://www.wood-database.com/chinas-hongmu-species/"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "key": "55ec604c239d85cc",
+ "seconds": 115.5,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.4,
+   "gap": 0.76,
+   "text": "Si hoy alguien le pide por teléfono un tablero de mesa en palo violeta macizo, no cuelgue, pero vaya buscando otra madera. Ese árbol no es más grueso que un muslo, y muchas veces está hueco. Lo que da son tiras, tacos y chapa. Quien le enseñe un tablón ancho seguramente le está enseñando otra cosa.",
+   "heard": "Si hoy alguien le pide por teléfono un tablero de mesa en palo violeta macizo, no cuelgue, pero vaya buscando otra madera. Ese árbol no es más grueso que un muslo y muchas veces está hueco. Lo que da son tiras, tacos y chapa. Quien le enseñe un tablón ancho, seguramente le está enseñando otra cosa."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 17.6,
+   "gap": 0.7,
+   "text": "Lo bueno, para quien vende, es que aquí lo pequeño se paga. En Estados Unidos una tabla escogida cuesta alrededor de cien dólares el pie tablar. Cortada en cuadradillos para el torno, ciento cincuenta. Y el que quiere un taquito limpio para el puente de una guitarra acaba pagando unos trescientos sesenta por la misma madera.",
+   "heard": "Lo bueno, para quien vende, es que aquí lo pequeño se paga. En Estados Unidos una tabla escogida cuesta alrededor de 100 dólares el pie tablar. Cortada en cuadradillos para el torno, 150. Y el que quiere un taquito limpio para el puente de una guitarra acaba pagando unos 360 por la misma madera."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.3,
+   "gap": 0.86,
+   "text": "Lleve una lupa en la guantera, porque hay un primo mexicano que viaja con su nombre. Se llama camatillo. Mire la testa recién cortada. El primo está lleno de bandas claras, y el palo violeta enseña una rayita muy fina de vez en cuando, o ni eso. Si además el permiso dice México, asunto resuelto.",
+   "heard": "Lleve una lupa en la guantera, porque hay un primo mexicano que viaja con su nombre. Se llama Camatillo. Mire la testa recién cortada. El primo está lleno de bandas claras, y el palo violeta enseña una rayita muy fina de vez en cuando, o ni eso. Si además, el permiso dice México, asunto resuelto."
+  },
+  {
+   "part": 3,
+   "score": 0.01,
+   "seed": 11,
+   "pace": 14.9,
+   "gap": 0.74,
+   "text": "Las quejas suelen ser dos. En enero se levanta el filete, porque esta madera se encoge mucho con la calefacción y encima es grasa. Tira fina, bien desengrasada, y se queda donde la pusieron. La otra es una mancha morada en el arce de al lado, y esa la trae el alcohol de la goma laca. Que sellen primero lo claro.",
+   "heard": "Las quejas suelen ser dos. En enero se levanta el filete, porque esta madera se encoge mucho con la calefacción y encima es grasa, tira fina, bien desengrasada, y se queda donde la pusieron. La otra es una mancha morada en el arce de al lado, y esa la trae el alcohol de la goma laca, que sella en primero lo claro."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 17.8,
+   "gap": 0.7,
+   "text": "Un aviso para quien prepara los envíos. Un taco de bolígrafo pesa menos que un huevo y en la aduana le piden el mismo permiso que a un contenedor.",
+   "heard": "Un aviso para quien prepara los envíos. Un taco de bolígrafo pesa menos que un huevo y en la aduana le piden el mismo permiso que a un contenedor."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.1,
+   "gap": 0.6,
+   "text": "Y si el cliente es anticuario, háblele de la madera y no de la fecha. Paul Getty, el del museo, pagó en mil novecientos treinta y ocho más de mil cien libras por una cómoda francesa preciosa, y sus propios expertos creen ahora que la montaron un siglo más tarde de lo que parecía. Con piezas viejas, eso sí. Los cajones abren igual de bien.",
+   "heard": "Y si el cliente es anticuario, háblele de la madera y no de la fecha. Paul Getty, el del museo, pagó en 1938 más de 1,100 libras por una cómoda francesa preciosa. Y sus propios expertos creen ahora que la montaron un siglo más tarde de lo que parecía. Con piezas viejas, eso sí, los cajones abren igual de bien."
+  }
+ ]
+}

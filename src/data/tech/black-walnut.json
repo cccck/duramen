@@ -1,0 +1,294 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.51,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 100.7,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 11.59,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 52.3,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 9.45,
+   "s": [
+    5
+   ]
+  },
+  "janka_n": {
+   "v": 4490,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 24.5,
+   "s": [
+    2
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 5.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.8,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.19,
+   "s": [
+    2
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.27,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   3,
+   3
+  ],
+  "termites": null,
+  "borers": null,
+  "treatHeart": 3,
+  "treatSap": 1,
+  "useClass": 2,
+  "s": [
+   4,
+   18,
+   24,
+   25
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "collapse",
+   "honeycomb",
+   "stain"
+  ],
+  "schedule": "US T6-D4 (4/4–6/4), T3-D3 (8/4–10/4), T3-C2 (12/4)",
+  "s": [
+   2,
+   5,
+   6,
+   7,
+   12,
+   13,
+   16
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": "very-good",
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   4,
+   10,
+   12,
+   15,
+   26,
+   31
+  ]
+ },
+ "hs": {
+  "logs": "4403.99",
+  "sawn": "4407.99",
+  "veneer": "4408.90",
+  "note": {
+   "es": "Sin subpartida propia. En EE. UU., tabla de nogal: 4407.99.0261.",
+   "en": "No subheading of its own. US line for walnut boards: 4407.99.0261.",
+   "cs": "Bez vlastní podpoložky. Ořechová prkna v USA: 4407.99.0261."
+  },
+  "s": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Black walnut",
+   "url": "https://www.wood-database.com/black-walnut/"
+  },
+  {
+   "title": "GD Holz, Holz vom Fach: Nussbaum (amerikanisch)",
+   "url": "https://www.holzvomfach.de/fachwissen-holz/holz-abc/nussbaum-amerikanisch/",
+   "lang": "de"
+  },
+  {
+   "title": "Houtdatabase (Houtvademecum): Noten, mechanical data for American walnut",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/266"
+  },
+  {
+   "title": "Centrum Hout, houtinfo.nl: Noten",
+   "url": "https://www.houtinfo.nl/node/195",
+   "lang": "nl"
+  },
+  {
+   "title": "USDA Forest Products Laboratory fact sheet, Juglans nigra (copy published by Fine Woodworking)",
+   "url": "https://images.finewoodworking.com/app/uploads/2007/05/28220334/jugnigmet.pdf"
+  },
+  {
+   "title": "Boone et al. 1988, Dry Kiln Schedules for Commercial Woods, FPL-GTR-57 (copy at Northern Arizona University)",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "NHLA Rules for the Measurement and Inspection of Hardwood and Cypress, 2019 edition",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "American Hardwood Export Council: American walnut",
+   "url": "https://americanhardwood.org/en/node/26"
+  },
+  {
+   "title": "NHLA species guide: Walnut",
+   "url": "https://www.nhla.com/species-guide/walnut"
+  },
+  {
+   "title": "American Walnut Manufacturers Association: Walnut grading rules",
+   "url": "https://walnutassociation.org/walnut-grading-rules/"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2019/2072, consolidated 15 October 2026, Annex VII point 83 and Annex XI",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2072-20261015"
+  },
+  {
+   "title": "Danzer: Natural veneer, product specification, March 2026",
+   "url": "https://www.danzer.com/hubfs/DAN_Spec%20Sheet_NATURAL%20VENEER.pdf?hsLang=en"
+  },
+  {
+   "title": "International Timber: American black walnut flooring",
+   "url": "https://internationaltimber.com/product/american-black-walnut/"
+  },
+  {
+   "title": "Latham Timber: American black walnut",
+   "url": "https://www.lathamtimber.co.uk/products/hardwoods/north-american/black-walnut"
+  },
+  {
+   "title": "Purdue Extension FNR-278-W: Black walnut",
+   "url": "https://www.extension.purdue.edu/extmedia/FNR/FNR-278-W.pdf"
+  },
+  {
+   "title": "WoodWeb, Gene Wengert: Steaming walnut for color",
+   "url": "https://woodweb.com/knowledge_base/Steaming_Walnut_for_Color.html"
+  },
+  {
+   "title": "JOKA (parquet maker): Colour changes",
+   "url": "https://www.joka.de/en_it/b2c/inspiration/good-to-know/colour-changes/"
+  },
+  {
+   "title": "Purdue Extension E-73-W: Powderpost beetles",
+   "url": "https://www.extension.entm.purdue.edu/publications/E-73/E-73.pdf"
+  },
+  {
+   "title": "AHEC market report Southeast Asia and Greater China, August 2026",
+   "url": "https://appalachianhardwood.org/wp-content/uploads/2026/09/China-SEAsia-August-2026.pdf"
+  },
+  {
+   "title": "Fordaq, 11 November 2026: US hardwood log exports in the third quarter",
+   "url": "https://www.fordaq.com/news/Market_Analysis_US_hardwood_log_130287.html"
+  },
+  {
+   "title": "NHLA / AHEC 2026: Uncharted territory, hardwood exports in a chaotic world",
+   "url": "https://www.nhla.com/news/uncharted-territory-hardwood-exports-in-a-chaotic-world"
+  },
+  {
+   "title": "Global Wood: Black walnut prices in the Chinese market, 16 March 2026",
+   "url": "https://globalwood.org/news/2026/news_20260316a.htm"
+  },
+  {
+   "title": "Missouri Department of Conservation: Timber price trends, April to June 2026",
+   "url": "https://research.mdc.mo.gov/project-updates/timber-price-trends-apr-june-2026"
+  },
+  {
+   "title": "ATIBT technical sheet 4, 2025: The natural durability of wood (species table after EN 350)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "Wageningen University / Probos 2023: Factsheet Juglans nigra",
+   "url": "https://edepot.wur.nl/646205"
+  },
+  {
+   "title": "Lutz 1971, Wood and log characteristics affecting veneer production, FPL 150 (US Government Publishing Office)",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A13-PURL-gpo184455/pdf/GOVPUB-A13-PURL-gpo184455.pdf"
+  },
+  {
+   "title": "Hardwood Industries: Walnut grades and heart specifications",
+   "url": "https://www.hardwoodind.com/catalogs/walnut/walnut-flipbook/inc/html/4.html"
+  },
+  {
+   "title": "Fordaq, 23 October 2026: US hardwood sawn timber exports June to August 2026",
+   "url": "https://www.fordaq.com/news/Market_Analysis_US_hardwood_sawn_128770.html"
+  },
+  {
+   "title": "The Wood Database: White oak (comparison figures)",
+   "url": "https://www.wood-database.com/white-oak/"
+  },
+  {
+   "title": "Queensland Government: Powderpost beetle",
+   "url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/forests-wood/pests-diseases/trees-timber/powderpost-beetle"
+  },
+  {
+   "title": "University of Hamburg, Richter and Dallwitz, Commercial timbers: Juglans regia, Juglans nigra",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/jugjureg.htm"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "US International Trade Commission, Harmonized Tariff Schedule 2026, chapter 44",
+   "url": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter+44"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

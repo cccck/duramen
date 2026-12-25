@@ -1,0 +1,68 @@
+---
+/** Country by country: what may leave as logs or sawn, under which rule and with which papers. Folded, because people look up one country. */
+import { countryName, t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { getExports } from '../lib/data.ts';
+import { host } from '../lib/format.ts';
+import { regionOf } from '../lib/regions.ts';
+
+interface Props { lang: Lang; only?: string[] }
+const { lang, only } = Astro.props;
+const rows = getExports().filter((r) => !only || only.includes(r.country))
+  .map((r) => ({ ...r, name: countryName(lang, r.country) })).sort((a, b) => a.name.localeCompare(b.name, lang));
+/** The whole table is long, so there the countries stand folded by region, the largest group first. */
+const groups = only ? [{ region: null, rows }] : [...Map.groupBy(rows, (r) => regionOf(r.country))].map(([region, rows]) => ({ region, rows })).sort((a, b) => b.rows.length - a.rows.length);
+---
+{rows.length > 0 && (
+  <div class="exports">
+    {groups.map((group) => {
+      const list = group.rows.map((r) => (
+      <details class="country">
+        <summary>
+          <strong>{r.name}</strong>
+          {(['logs', 'sawn'] as const).map((k) => <span data-state={r[k]}>{t(lang, `export.${k}`)}: {t(lang, `export.${r[k]}` as UiKey)}</span>)}
+        </summary>
+        <p>{r.rule[lang]}</p>
+        <p><b>{t(lang, 'export.papers')}.</b> {r.papers[lang]}</p>
+        {r.watch && <p><b>{t(lang, 'export.watch')}.</b> {r.watch[lang]}</p>}
+        <div class="from"><b>{t(lang, 'wood.sources')}</b><ul>{r.sources.map((s) => <li><a href={s.url} rel="noopener external" lang="en">{s.title}</a> {host(s.url)}</li>)}</ul></div>
+      </details>
+      ));
+      return group.region
+        ? <details class="region"><summary><strong>{t(lang, `region.${group.region}`)}</strong><small>{group.rows.map((r) => r.name).join(', ')}</small></summary>{list}</details>
+        : list;
+    })}
+    <p class="from">{t(lang, 'export.checked')}</p>
+  </div>
+)}
+<style>
+  .exports { font: 400 0.9375rem/1.5 var(--sans); }
+  details { border-top: 1px solid var(--line); padding-bottom: 0.1rem; }
+  .country[open] { padding-bottom: 1rem; }
+  .region { border-top-color: var(--ink); }
+  .region > summary { grid-template-columns: minmax(0, 1fr) 1rem; padding: 0.7rem 0; }
+  .region > summary strong { font-size: 1.0625rem; }
+  .region > summary small { grid-row: 2; font-size: 0.8125rem; color: var(--ink-2); max-width: 46rem; text-wrap: pretty; }
+  .region[open] > summary small { display: none; }
+  summary { display: grid; grid-template-columns: minmax(0, 1fr) 9.5rem 10.5rem 1rem; gap: 0.25rem 1rem; align-items: center; min-height: 2.75rem; padding: 0.4rem 0; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ''; width: 0.5rem; height: 0.5rem; margin-left: 0.2rem; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  details[open] > summary::after { transform: rotate(225deg); }
+  summary span { display: flex; align-items: center; gap: 0.45rem; font-size: 0.875rem; white-space: nowrap; }
+  summary span::before { content: ''; flex: none; width: 0.9rem; height: 0.55rem; background: var(--mark); clip-path: polygon(0 12%, 92% 0, 100% 40%, 94% 100%, 6% 92%); }
+  [data-state='yes'] { --mark: var(--common); }
+  [data-state='limits'] { --mark: var(--origin); }
+  [data-state='no'] { --mark: var(--luxury); }
+  details p { max-width: 46rem; }
+  p + p, p + .from { margin-top: 0.6rem; }
+  .from { font-size: 0.8125rem; color: var(--ink-2); }
+  .from ul { list-style: none; max-width: 46rem; }
+  .from li { margin-top: 0.35rem; overflow-wrap: anywhere; }
+  .exports > .from { padding-top: 0.75rem; border-top: 1px solid var(--line); }
+  @media (max-width: 44rem) {
+    summary { position: relative; display: flex; flex-wrap: wrap; align-content: center; padding-right: 1.75rem; }
+    summary strong, .region > summary small { flex: 1 0 100%; }
+    summary::after { position: absolute; right: 0.35rem; top: calc(50% - 0.35rem); }
+    .region > summary::after { top: 1.1rem; }
+  }
+  @media print { details::details-content { content-visibility: visible; block-size: auto; } }
+</style>

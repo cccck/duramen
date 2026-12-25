@@ -1,0 +1,128 @@
+{
+ "id": "teak",
+ "family": "Lamiaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Burma teak",
+  "Java teak",
+  "jati",
+  "djati",
+  "sagwan",
+  "kyun",
+  "mai sak",
+  "giá tỵ",
+  "teck",
+  "týk"
+ ],
+ "countries": [
+  "MM",
+  "IN",
+  "TH",
+  "LA"
+ ],
+ "plantations": [
+  "IN",
+  "ID",
+  "TH",
+  "MM",
+  "CI",
+  "GH",
+  "TG",
+  "BR",
+  "CR",
+  "EC",
+  "PA"
+ ],
+ "density": {
+  "min": 440,
+  "max": 820,
+  "typical": 655
+ },
+ "janka": 4740,
+ "durability": 1,
+ "stability": 5,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 2.6,
+  "tangential": 5.3
+ },
+ "uses": [
+  "boatbuilding",
+  "decking",
+  "furniture",
+  "joinery",
+  "flooring",
+  "veneer",
+  "doors-windows",
+  "carving",
+  "heritage"
+ ],
+ "hex": [
+  "#a9743f",
+  "#7a4f2a",
+  "#d9b98a",
+  "#9a9a94"
+ ],
+ "related": [
+  "iroko",
+  "afrormosia",
+  "merbau",
+  "ipe"
+ ],
+ "price": {
+  "band": 3,
+  "tradeEurM3": [
+   428,
+   738
+  ],
+  "retailUsdBf": [
+   11.2,
+   28
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "EN",
+  "iucnYear": 2022,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "Tropix 2026: Teak (CIRAD)",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Asia/TEAK%202026_EN.PDF"
+  },
+  {
+   "title": "The Wood Database: Teak",
+   "url": "https://www.wood-database.com/teak/"
+  },
+  {
+   "title": "Commercial timbers: Tectona grandis (Richter and Dallwitz)",
+   "url": "https://www.delta-intkey.com/wood/en/www/vertegra.htm"
+  },
+  {
+   "title": "Wikipedia: Teak",
+   "url": "https://en.wikipedia.org/wiki/Teak"
+  },
+  {
+   "title": "Forest Trends: Myanmar's forest sector since the coup",
+   "url": "https://forest-trends.org/wp-content/uploads/2025/02/myanmars-forest-sector-since-the-coup_FINAL.pdf"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "AdvantageLumber: plantation teak, prices",
+   "url": "https://www.advantagelumber.com/planteak.htm"
+  },
+  {
+   "title": "Rare Woods USA: Burmese teak, prices",
+   "url": "https://www.rarewoodsusa.com/species/teak-burmese/"
+  }
+ ]
+}

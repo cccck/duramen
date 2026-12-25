@@ -1,0 +1,316 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.56,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 97.1,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 10.9,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 53.5,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 5310,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 33,
+   "s": [
+    2
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.3,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 4.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 8.8,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.16,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.26,
+   "s": [
+    3
+   ]
+  },
+  "fsp_pct": {
+   "v": 23,
+   "s": [
+    4
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   2
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 1,
+  "useClass": 3,
+  "s": [
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D40",
+   "grade": "EN 16737 STH / NEN 5493 C3 STH",
+   "s": [
+    38
+   ]
+  },
+  {
+   "class": "D30",
+   "grade": "NF B 52-001-1",
+   "s": [
+    4
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "medium",
+  "risks": [
+   "stain",
+   "warp"
+  ],
+  "schedule": "CIRAD 4 (55 °C / 82 % → 65 °C / 24 %)",
+  "s": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": "moderate",
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   13,
+   14
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.28",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   35,
+   36,
+   37
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Iroko",
+   "url": "https://www.wood-database.com/iroko/"
+  },
+  {
+   "title": "Teknos wood data sheet: Iroko, kambala",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_iroko-kambala_03_en.pdf"
+  },
+  {
+   "title": "Houtvademecum / houtdatabase.nl: Iroko (in Dutch)",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/115"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ATIBT, ITTO; Quae 2017)",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (June 2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "PROTA: Milicia excelsa",
+   "url": "https://plantuse.plantnet.org/en/Milicia_excelsa_(PROTA)"
+  },
+  {
+   "title": "International Timber: Iroko",
+   "url": "https://internationaltimber.com/product/iroko/"
+  },
+  {
+   "title": "James Latham: Iroko",
+   "url": "https://www.lathamtimber.co.uk/products/hardwoods/african/iroko"
+  },
+  {
+   "title": "Boogaerdt Hout: Iroko (in Dutch)",
+   "url": "https://www.boogaerdthout.nl/houtsoort/iroko-hout/"
+  },
+  {
+   "title": "Teknos UK: Moisture content and machining tolerances (joinery)",
+   "url": "https://www.teknos.com/globalassets/teknos.uk/industry/industrial-wood/technical-manual/application-guidelines/moisture-content--machining-tolerances.pdf"
+  },
+  {
+   "title": "iTeh Standards: SIST EN 13226:2025, solid parquet (summary page)",
+   "url": "https://standards.iteh.ai/catalog/standards/sist/e81be43b-4efc-4cb4-8f33-78af7d8be0a4/sist-en-13226-2025"
+  },
+  {
+   "title": "J. Gibson McIlvain: Sapele",
+   "url": "https://www.mcilvain.com/sapele/"
+  },
+  {
+   "title": "VeneerWorld (JAF): available veneers",
+   "url": "https://veneer-world.com/en/Veneers"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:23, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "ATIBT: Grading rules of African sawn timber (April 1999, French and English)",
+   "url": "https://www.atibt.org/wp-content/uploads/2018/09/R%C3%A8gles-ATIBT-aviv%C3%A9s-afrique-FR-EN-.pdf"
+  },
+  {
+   "title": "NHLA rulebook 2019, as handed out by the US distributor HDI (now ADENTRA)",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "The Wood Database: Teak",
+   "url": "https://www.wood-database.com/teak/"
+  },
+  {
+   "title": "J. Gibson McIlvain: Iroko",
+   "url": "https://www.mcilvain.com/iroko/"
+  },
+  {
+   "title": "The Wood Database: Sapele",
+   "url": "https://www.wood-database.com/sapele/"
+  },
+  {
+   "title": "The Wood Database: English oak",
+   "url": "https://www.wood-database.com/english-oak/"
+  },
+  {
+   "title": "Edinburgh Napier University: EN 1912 species and growth areas",
+   "url": "https://blogs.napier.ac.uk/cwst/en1912-species/"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, EU wildlife trade annexes",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 12: Gluing tropical timber",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/12-GLUING-TROPICAL-TIMBER.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 29:23, 1-15 December 2025",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8662&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:10, 16-31 May 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=202419&no=1"
+  },
+  {
+   "title": "Cameroon Fact Finder: species barred from export as logs (order of 28 April 2026)",
+   "url": "https://cameroonfactfinder.com/cameroon-increases-the-number-of-species-prohibited-from-exportation-as-raw-logs/"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Milicia excelsa",
+   "url": "https://www.delta-intkey.com/wood/en/www/mormiexc.htm"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Pericopsis elata",
+   "url": "https://www.delta-intkey.com/wood/en/www/pappeela.htm"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Tectona grandis",
+   "url": "https://www.delta-intkey.com/wood/en/www/vertegra.htm"
+  },
+  {
+   "title": "The Wood Database: Afrormosia",
+   "url": "https://www.wood-database.com/afrormosia/"
+  },
+  {
+   "title": "Sika Marine Application Guide: Teak Decking",
+   "url": "https://nor.sika.com/dam/dms/no01/e/SikaTeakDecking_WEB.pdf"
+  },
+  {
+   "title": "ADENTRA Imports: stock list, May 2026",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1706719823/ADENTRA_Imports/Documents/Stock_Lists/ADENTRA_Imports_Current_Stock_List.pdf"
+  },
+  {
+   "title": "UK Integrated Online Tariff: heading 4407, sawn wood",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "ATIBT Pamphlet 5: Measurement, dimensions and allowances of sawn tropical timber (November 2023)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/Contrats-et-usages-Bois-tropicaux/PAMPHLET-5-MEASUREMENT-DIMENSIONS-AND-ALLOWANCES-OF-SAWN-TROPICAL-TIMBER.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  },
+  {
+   "title": "CEN TC124 WG2 TG1: Approved Grading Report, visual grading (25 June 2026), supplement to EN 1912",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2026/06/AGR-VISUAL-2026-06-25.pdf"
+  }
+ ]
+}

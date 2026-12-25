@@ -1,0 +1,187 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.88,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 13080,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   2
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": null,
+  "risks": [],
+  "schedule": null,
+  "s": [
+   2,
+   3,
+   6
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": null,
+  "gluing": null,
+  "s": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   9,
+   21
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Pterocarpus santalinus no figura en la lista de maderas tropicales del SA: estos códigos son los probables. Pida una información arancelaria vinculante.",
+   "en": "Pterocarpus santalinus is not on the HS list of tropical woods: these are the likely codes. Ask for a binding ruling.",
+   "cs": "Pterocarpus santalinus není na seznamu tropických dřevin HS, uvádíme pravděpodobné kódy. Vyžádejte si závaznou informaci o sazebním zařazení."
+  },
+  "s": [
+   26,
+   27,
+   28
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Zitan",
+   "url": "https://www.wood-database.com/zitan/"
+  },
+  {
+   "title": "Arunkumar and Joshi 2014: Pterocarpus santalinus, current status, improvement and the future, Journal of Tropical Forestry and Environment 4(2)",
+   "url": "https://journals.sjp.ac.lk/index.php/JTFE/article/view/2063"
+  },
+  {
+   "title": "IWST (India): Red Sanders Information System, pests and durability",
+   "url": "https://iwst.icfre.gov.in/database/Redsanders/utilization/pest.htm"
+  },
+  {
+   "title": "CITESwoodID: Pterocarpus santalinus (Richter, Gembruch, Koch)",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabptsa.htm"
+  },
+  {
+   "title": "Commercial Timbers (Richter and Dallwitz): Pterocarpus santalinus",
+   "url": "https://www.delta-intkey.com/wood/en/www/papptsan.htm"
+  },
+  {
+   "title": "GB/T 28010-2011 Hongmu furniture, general technical requirements (English preview)",
+   "url": "https://www.chinesestandard.net/PDF.aspx/GB28010-2011"
+  },
+  {
+   "title": "Deccan Herald: first day of the 2014 auction by grade",
+   "url": "https://www.deccanherald.com/content/443848/ap-govt-earns-rs-261.html"
+  },
+  {
+   "title": "The Wood Database: China's Hongmu Species (classes and minimum densities of GB/T 18107-2017)",
+   "url": "https://www.wood-database.com/chinas-hongmu-species/"
+  },
+  {
+   "title": "Sohu: the eight hongmu classes explained (Chinese trade article)",
+   "url": "https://www.sohu.com/a/408385680_658581"
+  },
+  {
+   "title": "The Wood Database: East Indian Rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "CITESwoodID: Pterocarpus macrocarpus",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabptma.htm"
+  },
+  {
+   "title": "Business Standard, 2 December 2014: red sanders sale fetches close to Rs 1,000 crore",
+   "url": "https://www.business-standard.com/article/current-affairs/red-sanders-sale-fetches-close-to-rs-1-000-crore-114120200899_1.html"
+  },
+  {
+   "title": "TRAFFIC: China's Rosewood Market Survey, 2022 (fieldwork 2018-2019)",
+   "url": "https://www.traffic.org/site/assets/files/19229/rosewood_market_full_report_final.pdf"
+  },
+  {
+   "title": "Mulliken and Crofton 2008: Seven Asian CITES-listed medicinal plants, BfN-Skripten 227",
+   "url": "https://epflicht.ulb.uni-bonn.de/download/pdf/90891"
+  },
+  {
+   "title": "Taxscan: DGFT Notification 47/2025-26 of 4 November 2025 on red sanders",
+   "url": "https://www.taxscan.in/top-stories/dgft-amends-export-policy-of-red-sanders-export-allowed-only-from-cultivated-sources-under-restricted-authorisation-1436465"
+  },
+  {
+   "title": "Species+: Pterocarpus santalinus, quotas and EU opinions",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/28106/legal"
+  },
+  {
+   "title": "The News Minute, 2017: did Andhra auction off red sanders for a cheaper rate",
+   "url": "https://www.thenewsminute.com/article/did-andhra-auction-red-sanders-cheaper-rate-hc-asks-state-respond-57913"
+  },
+  {
+   "title": "The Week, 16 May 2025: Andhra Pradesh plans to monetise red sanders",
+   "url": "https://www.theweek.in/news/india/2025/05/16/eyeing-chinese-markets-andhra-pradesh-plans-to-monetise-endemic-red-sanders.html"
+  },
+  {
+   "title": "The New Indian Express, 18 February 2025: auction for 905.67 tonnes of seized red sanders",
+   "url": "https://www.magzter.com/en/stories/newspaper/The-New-Indian-Express-Vijayawada/AUCTION-FOR-90567-MT-OF-SEIZED-RED-SANDERS"
+  },
+  {
+   "title": "Down To Earth, November 2025: export quota raised to 1,290 tonnes",
+   "url": "https://www.downtoearth.org.in/wildlife-biodiversity/centre-increases-export-quota-for-legal-red-sanders"
+  },
+  {
+   "title": "Classical Chinese furniture materials: zitan (reference text)",
+   "url": "https://terebess.hu/english/lexikon/materials.html"
+  },
+  {
+   "title": "The Wood Database: African Blackwood",
+   "url": "https://www.wood-database.com/african-blackwood/"
+  },
+  {
+   "title": "The Wood Database: African Padauk",
+   "url": "https://www.wood-database.com/african-padauk/"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, annotation #7",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Oneindia, 2 December 2014: terms and result of the first global auction",
+   "url": "https://www.oneindia.com/india/andhra-earns-rs-991-crore-from-e-auction-red-sanders-1579010.html"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "key": "a4ae358538402b82",
+ "seconds": 123.2,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.041,
+   "seed": 11,
+   "pace": 14.7,
+   "gap": 0.78,
+   "text": "The radio tower at Gliwice, in Poland, is a lattice of larch and brass about a hundred and ten metres high, billed as the tallest wooden structure in the world. On the last day of August nineteen thirty-nine the Nazis faked a Polish attack on the station beside it, and used that as their excuse for a war. By all accounts the larch is Siberian. Try getting that through customs today.",
+   "heard": "The radio tower at Gli Wietse in Poland is a lattice of larch and brass about 110 meters high, billed as the tallest wooden structure in the world. On the last day of August 1939, the Nazis faked a Polish attack on the station beside it and used that as their excuse for a war. By all accounts, the larch is Siberian. Try getting that through customs today."
+  },
+  {
+   "part": 1,
+   "score": 0.056,
+   "seed": 11,
+   "pace": 14.3,
+   "gap": 0.8,
+   "text": "Russian larch has been banned from the European Union since twenty twenty-two. It turns up all the same. In Czechia reporters found it travelling on Chinese papers. You can't tell by looking at it, and a microscope won't help you either. So when somebody offers Siberian quality at a friendly price, ask him which forest it was cut in. Anybody can tell you which port it came through.",
+   "heard": "Russian larch has been banned from the European Union since 2022. It turns up all the same. In Chekia, reporters found it travelling on Chinese papers. You can't tell by looking at it. And a microscope won't help you either. So when somebody offers Siberian quality at a friendly price, ask him which forest it was cut in. Anybody can tell you which port it came through."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.9,
+   "gap": 0.68,
+   "text": "European larch has tricks of its own. It's full of little knots, and German grade one lets a loose one through in every metre. A knot with a black ring round it counts as sound, so long as it stays put. Your customer will take a different view on the morning it drops out. Show him a board from the middle of the pack before he signs.",
+   "heard": "European Larch has tricks of its own. It's full of little knots, and German Grade 1 lets a loose one through in every metre. A knot, with a black ring round it, counts as sound, so long as it stays put. Your customer will take a different view on the morning it drops out. Show him a board from the middle of the pack before he signs."
+  },
+  {
+   "part": 3,
+   "score": 0.114,
+   "seed": 23,
+   "pace": 13.8,
+   "gap": 1.48,
+   "text": "And it moves. A cladding board a hundred and forty-five millimetres wide can change by five millimetres in a year. Lapped, with the screws showing and a sliver of air in between, that does no harm. Locked up in tongue and groove on hidden clips, it will find its own way out.",
+   "heard": "And it moves. A cladding board 145 millimeters wide can change by five millimeters in a year. Lapped, with the screws showing and a sliver of air in between, that does no harm. Locked up in tongue and groove on hidden clips, it will find its own way out."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.0,
+   "gap": 0.62,
+   "text": "Last of all, it weeps. The first hot summer brings out beads of resin, and the paint goes with them. The kiln can finish hot and set the resin, though that costs you some of the colour. What you don't want is for the owner to find out in July. Tell him beforehand and get his signature. Then, when he rings to say the wall is crying, you can reach for a sheet of paper instead of a handkerchief.",
+   "heard": "Last of all, it weeps. The first hot summer brings out beads of resin, and the paint goes with them. The kiln can finish hot and set the resin, though that costs you some of the colour. What you don't want is for the owner to find out in July. Tell him beforehand and get his signature. Then, when he rings to say the wall is crying, you can reach for a sheet of paper instead of a handkerchief."
+  }
+ ]
+}

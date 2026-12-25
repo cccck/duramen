@@ -1,0 +1,60 @@
+{
+ "key": "d10ef1ab30f2d8df",
+ "seconds": 123.3,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.008,
+   "seed": 11,
+   "pace": 15.7,
+   "gap": 0.94,
+   "text": "Siete mil quinientos bahts al mes, unos doscientos cuarenta dólares. Con eso vivía hace unos años un guarda forestal en Tailandia, y a cambio tenía que impedir que le robaran los palisandros de Siam. Cada árbol valía muchos años de su sueldo. En cuatro años y medio murieron más de cuarenta de los suyos. Entre los camboyanos hubo al menos cuarenta y cinco muertos en un solo año.",
+   "heard": "7,500 bahts al mes, unos 240 dólares. Con eso vivía hace unos años un guarda forestal en Tailandia, y a cambio tenía que impedir que le robaran los palizandros de Siam. Cada árbol valía muchos años de su sueldo. En cuatro años y medio murieron más de 40 de los suyos. Entre los camboyanos hubo al menos 45 muertos en un solo año."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.5,
+   "gap": 0.76,
+   "text": "El dinero salía de China, donde con esta madera se hacen los muebles que se enseñan a las visitas. En dos mil once pidieron un millón de dólares por una cama. No consta que en ella se durmiera mejor. A los tres años se pinchó la burbuja, y más de uno se quedó con el salón lleno de sillas carísimas.",
+   "heard": "El dinero salía de China, donde con esta madera se hacen los muebles que se enseñan a las visitas. En 2011 pidieron un millón de dólares por una cama. No consta que en ella se durmiera mejor. A los tres años se pinchó la burbuja y más de uno se quedó con el salón lleno de sillas carísimas."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.9,
+   "gap": 0.98,
+   "text": "Cuando un cliente le pregunte el precio, pregúntele usted el grueso. En el último sondeo del mercado chino, de dos mil dieciocho, un tronco gordo costaba por tonelada el triple que uno flaco. Y como se vende al peso, entérese de cuándo lo talaron. La madera recién cortada sigue perdiendo kilos durante un año o dos, y esos kilos los ha pagado usted.",
+   "heard": "Cuando un cliente le pregunte el precio, pregúntele usted el grueso. En el último sondeo del mercado chino de 2018, un tronco gordo costaba por tonelada el triple que uno flaco. Y como se vende al peso, entérese de cuándo lo talaron. La madera recién cortada sigue perdiendo kilos durante un año o dos, y esos kilos los ha pagado usted."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.8,
+   "gap": 0.86,
+   "text": "Hay una prueba que cabe en la mesa del despacho. Virutas en agua, virutas en alcohol y una lamparita de las de mirar billetes. El agua tiene que ponerse de un verde muy claro y el alcohol no tiene que hacer nada. Si sale al revés, le han mandado una pariente más barata. Y ojo, que hay otra que también da verde.",
+   "heard": "Hay una prueba que cabe en la mesa del despacho. Virutas en agua, virutas en alcohol y una lamparita de las de mirar billetes. El agua tiene que ponerse de un verde muy claro y el alcohol no tiene que hacer nada. Si sale al revés, le han mandado una pariente más barata. Y ojo, que hay otra que también da verde."
+  },
+  {
+   "part": 4,
+   "score": 0.01,
+   "seed": 11,
+   "pace": 15.5,
+   "gap": 0.58,
+   "text": "Luego están los papeles. Una guitarra de palisandro de la India cruza la frontera sin permiso, y una cajita también. De este no pasa ni una pulsera. Madera nueva solo deja salir Vietnam, y de plantación registrada. Si en la oferta pone recién talado y no viene el código de la plantación, cuelgue el teléfono.",
+   "heard": "Luego están los papeles. Una guitarra de palizandro de la India cruza la frontera sin permiso. Y una cajita también. De este no pasa ni una pulsera. Madera nueva solo deja salir Vietnam. Y de plantación registrada. Si en la oferta pone recién talado y no viene el código de la plantación, cuelgue el teléfono."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.4,
+   "gap": 0.64,
+   "text": "En dos mil diecinueve, en la provincia tailandesa de Surin, unos agentes se escondieron a esperar a los contrabandistas y volvieron con doce troncos y dos bicicletas. Que yo sepa, nadie ha ido a reclamar las bicicletas.",
+   "heard": "En 2019, en la provincia tailandesa de Surin, unos agentes se escondieron a esperar a los contrabandistas y volvieron con 12 troncos y dos bicicletas. Que yo sepa, nadie ha ido a reclamar las bicicletas."
+  }
+ ]
+}

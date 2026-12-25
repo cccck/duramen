@@ -1,0 +1,12 @@
+---
+/** Five blocks, filled up to the rating. */
+interface Props { value: number | null; label: string }
+const { value, label } = Astro.props;
+---
+{value !== null && <span class="steps" role="img" aria-label={label}>{[1, 2, 3, 4, 5].map((n) => <i class={n <= value ? 'on' : undefined}></i>)}</span>}
+<style>
+  .steps { display: inline-grid; grid-template-columns: repeat(5, 1fr); gap: 3px; width: 100%; max-width: 9rem; }
+  i { height: 0.6rem; background: var(--line); }
+  i.on { background: var(--tier, var(--ink)); }
+  @media (forced-colors: active) { i { border: 1px solid CanvasText; } i.on { background: CanvasText; forced-color-adjust: none; } }
+</style>

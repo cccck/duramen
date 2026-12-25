@@ -1,0 +1,254 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.52,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 111.5,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 10.81,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 50.2,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 5410,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 26.5,
+   "s": [
+    3
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 5.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 7.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 13.0,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.18,
+   "s": [
+    2
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.29,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   3,
+   3
+  ],
+  "termites": "S",
+  "borers": "D",
+  "treatHeart": 3,
+  "treatSap": 1,
+  "useClass": 2,
+  "s": [
+   2,
+   5,
+   6,
+   27
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "stain",
+   "collapse",
+   "warp"
+  ],
+  "schedule": "US T6-D2 (4/4–6/4) · UK E",
+  "s": [
+   2,
+   3,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   6,
+   10,
+   12,
+   13
+  ]
+ },
+ "hs": {
+  "logs": "4403.99",
+  "sawn": "4407.99",
+  "veneer": "4408.90",
+  "note": {
+   "es": "Tocones y lupias para chapa: 4403.99.",
+   "en": "Stumps and burls for veneer: 4403.99.",
+   "cs": "Pařezy a kořenice na dýhu: 4403.99."
+  },
+  "s": [
+   24,
+   25,
+   26
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: English walnut",
+   "url": "https://www.wood-database.com/english-walnut/"
+  },
+  {
+   "title": "Grosser and Jeske, Das Holz der Walnuss, LWF Wissen 60 (Bavarian State Institute of Forestry), 2008, values after DIN 68364 and DIN 68100",
+   "url": "https://lfl.bayern.de/mam/cms04/forsttechnik/dateien/w60-das-holz-der-walnuss.pdf"
+  },
+  {
+   "title": "GD Holz, Holz vom Fach: Nussbaum (europäisch)",
+   "url": "https://www.holzvomfach.de/fachwissen-holz/holz-abc/nussbaum-europaeisch/",
+   "lang": "de"
+  },
+  {
+   "title": "Bari et al. 2021, Physical and mechanical properties of beech and walnut wood from Iran and Georgian beech, Forests 12:801 (ASTM D143, 12 % moisture)",
+   "url": "https://www.mdpi.com/1999-4907/12/6/801"
+  },
+  {
+   "title": "ATIBT technical sheet 4, 2025: The natural durability of wood (species table after EN 350)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "Centrum Hout, houtinfo.nl: Noten",
+   "url": "https://www.houtinfo.nl/node/195",
+   "lang": "nl"
+  },
+  {
+   "title": "Boone et al. 1988, Dry Kiln Schedules for Commercial Woods, FPL-GTR-57 (copy at Northern Arizona University)",
+   "url": "https://eri.nau.edu/wp-content/uploads/2021/12/DryKilnSchedulesForCommercialWoods.pdf"
+  },
+  {
+   "title": "W. L. West & Sons: European walnut sawn timber",
+   "url": "https://www.wlwest.co.uk/european-walnut-sawn-timber"
+  },
+  {
+   "title": "Buildwise: Schrijnwerkers, guide for joiners (parquet moisture)",
+   "url": "https://www.buildwise.be/media/fbjno1fz/bw-downloadable-schrijnwerkers-nl-1.pdf"
+  },
+  {
+   "title": "Brazier 1990, The Timbers of Farm Woodland Trees, Forestry Commission Bulletin 91",
+   "url": "https://cdn.forestresearch.gov.uk/1990/03/fcbu091.pdf"
+  },
+  {
+   "title": "NRA Family: How it's made, wooden gunstocks",
+   "url": "https://www.nrafamily.org/content/how-it-s-made-wooden-gunstocks"
+  },
+  {
+   "title": "University of Hamburg, Richter and Dallwitz, Commercial timbers: Juglans regia, Juglans nigra",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/jugjureg.htm"
+  },
+  {
+   "title": "Ozarska 2013, A Manual for Decorative Wood Veneer Technology, Forest and Wood Products Australia",
+   "url": "https://fwpa.com.au/wp-content/uploads/2013/06/A_Manual_for_Decorative_Wood_Veneer_Technology.pdf"
+  },
+  {
+   "title": "Davies and Watt 2005, Making the Grade, Forestry Commission guide to appearance grading of UK hardwoods",
+   "url": "https://cdn.forestresearch.gov.uk/2005/01/fcms110.pdf"
+  },
+  {
+   "title": "Boud'bOis: Prix du noyer au m3, December 2025",
+   "url": "https://www.boudbois.fr/ressources/prix-noyer-au-m3-focus-incontournable",
+   "lang": "fr"
+  },
+  {
+   "title": "The Wood Database: Black walnut (comparison figures)",
+   "url": "https://www.wood-database.com/black-walnut/"
+  },
+  {
+   "title": "French Ministry of Agriculture: Noyer commun, advice sheet on forest reproductive material, March 2024 (IGN inventory 2018-2022)",
+   "url": "https://agriculture.gouv.fr/telecharger/142613"
+  },
+  {
+   "title": "American Hardwood Export Council: American walnut",
+   "url": "https://americanhardwood.org/en/node/26"
+  },
+  {
+   "title": "AITIM 2015, market study on European walnut for Bosques Naturales",
+   "url": "https://bosquesnaturales.com/wp-content/uploads/2015/12/413-Informe-Mercado-AITIM.pdf"
+  },
+  {
+   "title": "Waldverband Niederösterreich: result booklet of the 24th valuable-timber auction, January 2026",
+   "url": "https://waldverband-noe.at/wp-content/uploads/2026/01/Ergebnisheft-2026_1.pdf"
+  },
+  {
+   "title": "World Trade Organization, quantitative restrictions database: Türkiye no. 1015, version 2",
+   "url": "https://qr.wto.org/en/qrs/1015"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2019/2072, consolidated 15 October 2026, Annex VII points 103 and 109",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2072-20261015"
+  },
+  {
+   "title": "Global Wood: Black walnut prices in the Chinese market, 16 March 2026",
+   "url": "https://globalwood.org/news/2026/news_20260316a.htm"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ATIBT, ITTO; Quae 2017)",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  }
+ ]
+}

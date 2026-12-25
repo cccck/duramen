@@ -1,0 +1,56 @@
+---
+import Page from '../layouts/Page.astro';
+import WoodCard from '../components/WoodCard.astro';
+import { t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { pathsFor } from '../lib/routes.ts';
+import { PROPERTIES, TIERS, getWoods, getWoodText, valueOf } from '../lib/data.ts';
+import { plain } from '../lib/search.ts';
+
+export const getStaticPaths = () => pathsFor('woods', 'woods');
+const { lang } = Astro.props as { lang: Lang };
+const order = { common: 0, precious: 1, luxury: 2 };
+const woods = [...getWoods()].sort((a, b) => order[a.tier] - order[b.tier] || a.names[lang].localeCompare(b.names[lang], lang));
+const used = (list: string[]) => [...new Set(list)];
+const label = (prefix: string, list: string[]) => used(list).map((v) => ({ value: v, text: t(lang, `${prefix}.${v}` as UiKey) })).sort((a, b) => a.text.localeCompare(b.text, lang));
+const uses = label('use', woods.flatMap((w) => w.uses));
+const regions = label('region', woods.flatMap((w) => w.regions));
+const words = (w: (typeof woods)[number]) => plain([...Object.values(w.names), ...w.tradeNames, ...w.latin, w.family].join(' '));
+const values = (w: (typeof woods)[number]) => Object.fromEntries(PROPERTIES.map((p) => [`data-${p}`, p === 'durability' && w.durability !== null ? 6 - w.durability : valueOf(w, p) ?? '']));
+---
+<Page lang={lang} view="woods" title={t(lang, 'woods.title')} description={t(lang, 'woods.lead')}>
+  <div class="wrap head">
+    <h1>{t(lang, 'woods.title')}</h1>
+    <p class="lead">{t(lang, 'woods.lead')}</p>
+  </div>
+  <form class="wrap filters" data-woods-filter hidden>
+    <label class="field grow">{t(lang, 'woods.search')}<input type="search" name="q" placeholder={t(lang, 'woods.search.hint')} autocomplete="off" /></label>
+    <label class="field">{t(lang, 'woods.tier')}<select name="tier"><option value="">{t(lang, 'woods.all')}</option>{TIERS.map((v) => <option value={v}>{t(lang, `tiers.${v}`)}</option>)}</select></label>
+    <label class="field">{t(lang, 'woods.use')}<select name="use"><option value="">{t(lang, 'woods.all')}</option>{uses.map((u) => <option value={u.value}>{u.text}</option>)}</select></label>
+    <label class="field">{t(lang, 'woods.origin')}<select name="region"><option value="">{t(lang, 'woods.all')}</option>{regions.map((r) => <option value={r.value}>{r.text}</option>)}</select></label>
+    <label class="field">{t(lang, 'woods.sort')}<select name="sort"><option value="">{t(lang, 'woods.tier')}</option><option value="name">{t(lang, 'prop.name')}</option>{PROPERTIES.map((p) => <option value={p}>{t(lang, `prop.${p}`)}</option>)}</select></label>
+    <button type="reset" class="button quiet">{t(lang, 'woods.reset')}</button>
+  </form>
+  <div class="wrap">
+    <p class="count" role="status" data-count data-text={t(lang, 'woods.count', { n: '#' })}>{t(lang, 'woods.count', { n: woods.length })}</p>
+    <ul class="grid" data-woods>
+      {woods.map((w) => (
+        <li data-tier-name={w.tier} data-name={w.names[lang]} data-words={words(w)} data-uses={w.uses.join(' ')} data-regions={w.regions.join(' ')} {...values(w)}>
+          <WoodCard lang={lang} wood={w} text={getWoodText(w.id, lang).deck} heading="h2" />
+        </li>
+      ))}
+    </ul>
+    <p class="lead none" data-none hidden>{t(lang, 'woods.none')}</p>
+  </div>
+</Page>
+<style>
+  .head { padding-block: clamp(2rem, 5vw, 3.5rem) 2rem; display: grid; gap: 1rem; }
+  .filters { display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(4, minmax(0, 1fr)) auto; gap: 0.9rem; align-items: end; }
+  .count { padding-block: 1.5rem 0.9rem; font-size: 0.9375rem; color: var(--ink-2); }
+  .grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.5rem; padding-bottom: 5rem; }
+  .none { padding-block: 2rem 6rem; }
+  @media (max-width: 70rem) { .filters { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 40rem) { .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grow { grid-column: 1 / -1; } .grid { grid-template-columns: minmax(0, 1fr); } }
+</style>
+<script>
+  import '../client/woods.ts';
+</script>

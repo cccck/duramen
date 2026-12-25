@@ -1,0 +1,116 @@
+{
+ "id": "meranti",
+ "family": "Dipterocarpaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "dark red meranti",
+  "light red meranti",
+  "white meranti",
+  "yellow meranti",
+  "seraya",
+  "lauan",
+  "Philippine mahogany",
+  "nemesu",
+  "tanguile"
+ ],
+ "countries": [
+  "MY",
+  "ID",
+  "PH",
+  "TH",
+  "BN"
+ ],
+ "plantations": [],
+ "countriesMore": true,
+ "density": {
+  "min": 380,
+  "max": 780,
+  "typical": 675
+ },
+ "janka": 3570,
+ "durability": 3,
+ "stability": 3,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 3.9,
+  "tangential": 7.8
+ },
+ "uses": [
+  "doors-windows",
+  "plywood",
+  "joinery",
+  "furniture",
+  "veneer",
+  "interior-panelling",
+  "boatbuilding",
+  "vehicles"
+ ],
+ "hex": [
+  "#8f4a36",
+  "#b97f66",
+  "#6e3327",
+  "#cfae7c"
+ ],
+ "related": [
+  "merbau",
+  "okoume",
+  "mahogany",
+  "rubberwood"
+ ],
+ "price": {
+  "band": 1,
+  "tradeEurM3": [
+   675,
+   803
+  ],
+  "retailUsdBf": [
+   3.4,
+   5.7
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "NT",
+  "iucnYear": 2024,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "Tropix 2026: Dark red meranti (CIRAD)",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Asia/DARK_RED_MERANTI%202026_EN.PDF"
+  },
+  {
+   "title": "Tropix 2026: Light red meranti (CIRAD)",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Asia/LIGHT_RED_MERANTI%202026_EN.PDF"
+  },
+  {
+   "title": "The Wood Database: Dark red meranti",
+   "url": "https://www.wood-database.com/dark-red-meranti/"
+  },
+  {
+   "title": "The Wood Database: Light red meranti",
+   "url": "https://www.wood-database.com/light-red-meranti/"
+  },
+  {
+   "title": "Wood Central: EU CITES Annex D timbers",
+   "url": "https://woodcentral.com.au/eu-cites-annex-d-timber/"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "Wood Store: price list of exotic timber, valid from 1 November 2024 (Czech)",
+   "url": "https://www.palubky-rezivo.eu/exoticke-rezivo/"
+  },
+  {
+   "title": "Wood Store: dried dark red meranti boards in stock, December 2026 (Czech)",
+   "url": "https://www.wood-shop.cz/kategorie-produktu/exoticke-fosny-a-prkna/dark-red-meranti/"
+  },
+  {
+   "title": "Joffroy: Mexican tariff code 4407.25.01, meranti, import duty 2026",
+   "url": "https://tariffs.joffroy.com/en/fraccion/4407.25.01.html"
+  }
+ ]
+}

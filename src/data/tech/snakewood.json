@@ -1,0 +1,237 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.96,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 195,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 23.2,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 119,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 16900,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.0,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 10.7,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   2
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": null,
+  "risks": [
+   "checks",
+   "end-splits",
+   "warp",
+   "stain"
+  ],
+  "schedule": null,
+  "s": [
+   2,
+   10,
+   17,
+   22
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": null,
+  "s": [
+   1,
+   2,
+   3,
+   12,
+   17,
+   18
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   29,
+   30,
+   31
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Snakewood",
+   "url": "https://www.wood-database.com/snakewood/"
+  },
+  {
+   "title": "ITTO Lesser Used Species: Amourette (Brosimum guianense)",
+   "url": "https://www.tropicaltimber.info/fr/specie/amourette-brosimum-guianense/"
+  },
+  {
+   "title": "Richter & Dallwitz, Commercial Timbers: Brosimum guianense",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/morbrgui.htm"
+  },
+  {
+   "title": "Wikipedia: Brosimum guianense (quotes Scholz et al. 2007)",
+   "url": "https://en.wikipedia.org/wiki/Brosimum_guianense"
+  },
+  {
+   "title": "ITEMM OpenLab: Amourette (values after Scholz et al. 2007)",
+   "url": "https://www.openlab-itemm.com/bibliotheque/arbres/amourette/"
+  },
+  {
+   "title": "SBB Suriname: Bosbouwstatistieken 2023 (forestry statistics)",
+   "url": "https://sbb.sr/wp-content/uploads/2026/01/Bosbouwstatistieken-2023.pdf"
+  },
+  {
+   "title": "SBB Suriname: Surinaamse Bosbouw Sector 2021",
+   "url": "https://sbb.sr/wp-content/uploads/2025/06/Surinaamse-Bosbouw-Sector-2021.pdf"
+  },
+  {
+   "title": "FAO: Minimum export values and export levies in Suriname (1998)",
+   "url": "https://www.fao.org/4/x6825e/X6825E04.htm"
+  },
+  {
+   "title": "Guyana Forestry Commission: Revised National Log Export Policy 2020-2025",
+   "url": "https://forestry.gov.gy/wp-content/uploads/2020/11/Revised-National-Log-Export-Policy-3rd-Phase-2020-2025.pdf"
+  },
+  {
+   "title": "Tropilab (Suriname exporter): Snakewood logs",
+   "url": "https://tropilab.com/snakewood.html"
+  },
+  {
+   "title": "Tropilab: Snakewood blanks and lots, price list",
+   "url": "https://tropilab.net/hardwood/snakewood.html"
+  },
+  {
+   "title": "FTFI (French dealer): Bois d'amourette en grume au kg",
+   "url": "https://www.ftfi.fr/fr/p/bois-d-amourette-en-grume-au-kg-brosimum-guianense--amourette",
+   "lang": "fr"
+  },
+  {
+   "title": "Rare Woods USA: Snakewood",
+   "url": "https://www.rarewoodsusa.com/species/snakewood/"
+  },
+  {
+   "title": "Rare Woods USA: Snakewood half log SNAKE1006, 54.9 lb",
+   "url": "https://www.rarewoodsusa.com/product/snakewood-6/"
+  },
+  {
+   "title": "Rare Woods USA: Grading system",
+   "url": "https://www.rarewoodsusa.com/grading-system/"
+  },
+  {
+   "title": "David Van Edwards: Bows",
+   "url": "https://vanedwards.co.uk/bow.htm"
+  },
+  {
+   "title": "WoodBarter forum: Snakewood (2025)",
+   "url": "https://woodbarter.com/threads/snakewood.53216/"
+  },
+  {
+   "title": "Penturners.org: The evil snakewood again, stabilizing? (2007)",
+   "url": "https://www.penturners.org/threads/the-evil-snakewood-again-stabilizing.617/"
+  },
+  {
+   "title": "Probos Bosberichten 2015-06: Suriname",
+   "url": "https://www.probos.nl/images/pdf/bosberichten/bosberichten2015-06.pdf"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2025/1093: EUDR country risk list",
+   "url": "https://www.boe.es/doue/2025/1093/L00001-00003.pdf"
+  },
+  {
+   "title": "The Wood Database: Preventing color changes in exotic woods",
+   "url": "https://www.wood-database.com/wood-articles/preventing-color-changes-in-exotic-woods/"
+  },
+  {
+   "title": "TurnTex: Using Cactus Juice stabilizing resin",
+   "url": "https://turntex.com/help-center/cactus-juice-stabilizing-resources/60-using-cactus-juice"
+  },
+  {
+   "title": "Hearne Hardwoods: Price list",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "The Wood Database: Brazilwood (pernambuco)",
+   "url": "https://www.wood-database.com/brazilwood/"
+  },
+  {
+   "title": "UK Integrated Online Tariff, headings 4403 and 4407 (December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "Growth of Brosimum guianense after logging, Moju, Pará (Revista de Ciências Agrárias, 2012)",
+   "url": "https://doi.org/10.4322/rca.2012.046"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383: annexes of the EU wildlife trade regulation (CITES lists)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Rare Woods USA: Price list, June 2021",
+   "url": "https://www.rarewoodsusa.com/wp-content/uploads/2021/06/wood_06_02_2021.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

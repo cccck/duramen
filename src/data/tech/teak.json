@@ -1,0 +1,314 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.55,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 97.1,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 12.28,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 54.8,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 13.0,
+   "s": [
+    2
+   ]
+  },
+  "janka_n": {
+   "v": 4740,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 2.6,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 5.3,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 7.2,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.15,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.29,
+   "s": [
+    3
+   ]
+  },
+  "fsp_pct": {
+   "v": 24,
+   "s": [
+    4
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   3
+  ],
+  "termites": "M",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 3,
+  "useClass": 4,
+  "s": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D40",
+   "grade": "EN 16737 STH / NEN 5493 C3 STH",
+   "s": [
+    36
+   ]
+  },
+  {
+   "class": "D30",
+   "grade": "NF B 52-001-1",
+   "s": [
+    4
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "stain"
+  ],
+  "schedule": "CIRAD 5 (53 °C / 83 % → 62 °C / 26 %)",
+  "s": [
+   4,
+   6,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": 1.4,
+  "bending": "moderate",
+  "gluing": "care",
+  "s": [
+   1,
+   3,
+   4,
+   6,
+   8,
+   9,
+   10,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "hs": {
+  "logs": "4403.42",
+  "sawn": "4407.23",
+  "veneer": "4408.39",
+  "note": {
+   "es": "El bloque escuadrado o hendido sigue siendo troza: 4403.42.",
+   "en": "Hewn or split baulks still count as logs: 4403.42.",
+   "cs": "Tesané nebo štípané hranoly jsou pro celnici pořád kulatina: 4403.42."
+  },
+  "s": [
+   33,
+   34,
+   35
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Teak",
+   "url": "https://www.wood-database.com/teak/"
+  },
+  {
+   "title": "J. Gibson McIlvain: Teak",
+   "url": "https://www.mcilvain.com/teak/"
+  },
+  {
+   "title": "Houtvademecum / houtdatabase.nl: Teak (in Dutch)",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/301"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ATIBT, ITTO; Quae 2017)",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (June 2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "PROTA: Tectona grandis",
+   "url": "https://plantuse.plantnet.org/en/Tectona_grandis_(PROTA)"
+  },
+  {
+   "title": "Teak Handbook, ITTO project PPD 68/03 (Forest Research Institute, Yezin)",
+   "url": "https://www.itto.int/files/itto_project_db_input/2778/Technical/PPD-68-03-R2-I-Teak-Handbook.pdf"
+  },
+  {
+   "title": "Queensland Government: Teak",
+   "url": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/forests-wood/properties-timbers/teak"
+  },
+  {
+   "title": "Teknos wood data sheet: Teak",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_teak_03_en.pdf"
+  },
+  {
+   "title": "Teakdecking Systems: Products catalog",
+   "url": "https://www.teakdecking.com/TDS-Products-Catalog.pdf"
+  },
+  {
+   "title": "Sika Marine Application Guide: Teak Decking",
+   "url": "https://nor.sika.com/dam/dms/no01/e/SikaTeakDecking_WEB.pdf"
+  },
+  {
+   "title": "Teknos UK: Moisture content and machining tolerances (joinery)",
+   "url": "https://www.teknos.com/globalassets/teknos.uk/industry/industrial-wood/technical-manual/application-guidelines/moisture-content--machining-tolerances.pdf"
+  },
+  {
+   "title": "J. Gibson McIlvain: Teak decking, marine and luxury sourcing (July 2026)",
+   "url": "https://blog.mcilvain.com/teak-decking-marine-luxury-sourcing.html"
+  },
+  {
+   "title": "iTeh Standards: SIST EN 13226:2025, solid parquet (summary page)",
+   "url": "https://standards.iteh.ai/catalog/standards/sist/e81be43b-4efc-4cb4-8f33-78af7d8be0a4/sist-en-13226-2025"
+  },
+  {
+   "title": "ATIBT Pamphlet 4: Wood moisture content and drying levels (November 2023)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/Contrats-et-usages-Bois-tropicaux/PAMPHLET-4-WOOD-MOISTURE-CONTENT-AND-DRYING-LEVELS.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 12: Gluing tropical timber",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/12-GLUING-TROPICAL-TIMBER.pdf"
+  },
+  {
+   "title": "Practical Boat Owner: The truth about teak decks",
+   "url": "https://www.pbo.co.uk/expert-advice/the-truth-about-teak-decks-27622"
+  },
+  {
+   "title": "Practical Sailor: Laid teak decks",
+   "url": "https://www.practical-sailor.com/boat-maintenance/laid-teak-decks-hallmark-of-quality/"
+  },
+  {
+   "title": "VeneerWorld (JAF): available veneers",
+   "url": "https://veneer-world.com/en/Veneers"
+  },
+  {
+   "title": "Feadship: Decking materials (November 2024)",
+   "url": "https://feadship.nl/insights/decking-materials"
+  },
+  {
+   "title": "J. Gibson McIlvain: Teak lumber grades (2026)",
+   "url": "https://blog.mcilvain.com/teak-lumber-grades.html"
+  },
+  {
+   "title": "Vandecasteele: Marine teak",
+   "url": "https://vandecasteele.be/en/marine-teak"
+  },
+  {
+   "title": "Global Teak Resources and Market Assessment 2022 (IUFRO World Series 44, 2024)",
+   "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1164625/1/IUFRO-2024-GlobalTeakResourcesMarketAssessment.pdf"
+  },
+  {
+   "title": "The Wood Database: Iroko",
+   "url": "https://www.wood-database.com/iroko/"
+  },
+  {
+   "title": "The Wood Database: Afrormosia",
+   "url": "https://www.wood-database.com/afrormosia/"
+  },
+  {
+   "title": "The Wood Database: Ipe",
+   "url": "https://www.wood-database.com/ipe/"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:23, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "US Treasury: sanctions on Myanma Timber Enterprise (21 April 2021)",
+   "url": "https://home.treasury.gov/news/press-releases/jy0138"
+  },
+  {
+   "title": "The Brussels Times: EU extends Myanmar sanctions to 2027",
+   "url": "https://www.brusselstimes.com/eu-affairs/2100289/eu-extends-myanmar-sanctions-to-2027-citing-grave-rights-abuses"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Tectona grandis",
+   "url": "https://www.delta-intkey.com/wood/en/www/vertegra.htm"
+  },
+  {
+   "title": "UK Integrated Online Tariff: heading 4407, sawn wood",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, EU wildlife trade annexes",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  },
+  {
+   "title": "CEN TC124 WG2 TG1: Approved Grading Report, visual grading (25 June 2026), supplement to EN 1912",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2026/06/AGR-VISUAL-2026-06-25.pdf"
+  }
+ ]
+}

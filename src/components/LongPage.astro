@@ -1,0 +1,37 @@
+---
+import '../styles/article.css';
+import Contents from './Contents.astro';
+import Diagram from './Diagram.astro';
+import ExportTable from './ExportTable.astro';
+import LegalLadder from './LegalLadder.astro';
+import UseTable from './UseTable.astro';
+import { t, type Lang } from '../lib/i18n.ts';
+import type { PageText } from '../lib/data.ts';
+import { splitBlocks } from '../lib/blocks.ts';
+import { renderArticle } from '../lib/markdown.ts';
+
+interface Props { lang: Lang; page: PageText }
+const { lang, page } = Astro.props;
+const blocks = splitBlocks(page.body).map((b) => (b.kind === 'text' ? { ...b, article: renderArticle(b.value, { lang }) } : b));
+const headings = blocks.flatMap((b) => ('article' in b ? b.article.headings : []));
+---
+<div class="wrap head">
+  <h1>{page.title}</h1>
+  <p class="lead">{page.deck}</p>
+  <slot />
+</div>
+<div class="wrap reading">
+  <Contents lang={lang} items={headings} />
+  <div class="flow">
+    {blocks.map((b) => 'article' in b ? <div class="prose" set:html={b.article.html} /> : b.kind === 'diagram' ? <Diagram lang={lang} name={b.name} /> : b.name === 'uses' ? <UseTable lang={lang} /> : b.name === 'export' ? <ExportTable lang={lang} /> : <LegalLadder lang={lang} />)}
+  </div>
+</div>
+<style>
+  .head { padding-block: clamp(2rem, 5vw, 4rem) 1rem; display: grid; gap: 1.25rem; }
+  .head h1 { max-width: 60rem; }
+  .reading { display: grid; grid-template-columns: 13rem minmax(0, 42rem) 1fr; gap: 3.5rem; padding-block: clamp(2rem, 5vw, 3.5rem) 5rem; }
+  .flow > :global(* + *) { margin-top: 2.75rem; }
+  @media (max-width: 72rem) {
+    .reading { grid-template-columns: minmax(0, 42rem); justify-content: start; gap: 2rem; }
+  }
+</style>

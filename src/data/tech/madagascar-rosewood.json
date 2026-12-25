@@ -1,0 +1,222 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.75,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 165.7,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 12.01,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 76.6,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 12080,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 10.3,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1,
+   6
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": null,
+  "risks": [],
+  "schedule": null,
+  "s": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   8,
+   17,
+   22
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   5,
+   6,
+   9,
+   10,
+   11,
+   23
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   25,
+   26,
+   27
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Madagascar Rosewood",
+   "url": "https://www.wood-database.com/madagascar-rosewood/"
+  },
+  {
+   "title": "CITESwoodID (Richter, Gembruch, Koch): Dalbergia baronii",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdabar.htm"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia madagascariensis, with comparison to D. nigra",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdamad.htm"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia louvelii and D. maritima (bois de rose)",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdamar.htm"
+  },
+  {
+   "title": "Rare Woods USA: Madagascan Rosewood",
+   "url": "https://www.rarewoodsusa.com/species/rosewood-madagascan/"
+  },
+  {
+   "title": "The Wood Database: Bois de Rose",
+   "url": "https://www.wood-database.com/bois-de-rose/"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia greveana",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdagrv.htm"
+  },
+  {
+   "title": "CIRAD/ITTO Tropical Timber Atlas, 2017: Rosewood, Sonokeling and drying schedules",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "The Wood Database: Gluing Oily Tropical Hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "Fine Woodworking 203 (J. Jewitt): Finishing oily woods",
+   "url": "https://www.finewoodworking.com/project-guides/finishing/finishing-oily-woods"
+  },
+  {
+   "title": "ATIBT: technical guide for the trade in tropical veneers (French)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/ATIBT-GUIDE-TECHNIQUE-COMMERCIALISATION-PLACAGES-TROPICAUX-FR.pdf"
+  },
+  {
+   "title": "Forest Trends: Timber Legality Risk Dashboard Madagascar, May 2025",
+   "url": "https://www.forest-trends.org/wp-content/uploads/2025/08/Dashboard_Madagascar-May-2025.pdf"
+  },
+  {
+   "title": "TRAFFIC: China's Rosewood Market Survey, 2022 (fieldwork 2018-2019)",
+   "url": "https://www.traffic.org/site/assets/files/19229/rosewood_market_full_report_final.pdf"
+  },
+  {
+   "title": "Rare Woods USA: grading system",
+   "url": "https://www.rarewoodsusa.com/grading-system/"
+  },
+  {
+   "title": "Timberline: grading rules and sizes for back and side sets",
+   "url": "https://shop.exotichardwoods.co.uk/indian-rosewood-guitar-back-sides-waaa-no-152.html"
+  },
+  {
+   "title": "RVO, Netherlands CITES authority: Dalbergia (Dutch)",
+   "url": "https://www.rvo.nl/onderwerpen/cites/cites-soort/hout/dalbergia"
+  },
+  {
+   "title": "The Wood Database: Brazilian Rosewood",
+   "url": "https://www.wood-database.com/brazilian-rosewood/"
+  },
+  {
+   "title": "The Wood Database: East Indian Rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "TRAFFIC, 28 September 2023: a Malagasy rosewood court case review (Kenya)",
+   "url": "https://www.traffic.org/views/bringing-mis-certified-timber-out-of-the-woodwork-a-malagasy-rosewood-court-case-review/"
+  },
+  {
+   "title": "Commission Implementing Regulation (EU) 2026/2762 of 16 December 2026",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202602762"
+  },
+  {
+   "title": "Species+: Dalbergia maritima, quotas, suspensions and EU opinions",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/24484/legal"
+  },
+  {
+   "title": "Kepma Guitars: the wood process",
+   "url": "https://kepmaguitarco.squarespace.com/the-kepma-wood-process"
+  },
+  {
+   "title": "The Wood Database: Preventing Color Changes in Exotic Woods",
+   "url": "https://www.wood-database.com/preventing-color-changes-in-exotic-woods/"
+  },
+  {
+   "title": "Bell Forest Products: Madagascar Rosewood",
+   "url": "https://www.bellforestproducts.com/madagascar-rosewood/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

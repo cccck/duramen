@@ -1,0 +1,338 @@
+{
+ "figures": {
+  "mor_mpa": {
+   "v": 81.0,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 9.7,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 43.5,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 7.4,
+   "s": [
+    2,
+    8
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.1,
+   "s": [
+    6,
+    43
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.4,
+   "s": [
+    6,
+    43
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.11,
+   "s": [
+    5,
+    6
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.21,
+   "s": [
+    5,
+    6
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   3,
+   5,
+   7,
+   10,
+   13,
+   36,
+   40
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "E70–E150",
+   "grade": "JAS 1083",
+   "s": [
+    10,
+    11,
+    12
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "checks",
+   "honeycomb",
+   "resin"
+  ],
+  "schedule": "Chamaecyparis lawsoniana: US T11-B4 (4/4–5/4), T10-B3 (8/4) · UK J",
+  "s": [
+   1,
+   6,
+   7,
+   10,
+   13,
+   14,
+   15,
+   17,
+   18,
+   35
+  ]
+ },
+ "machining": {
+  "blunting": "low",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   1,
+   4,
+   5,
+   7,
+   10,
+   13,
+   16,
+   17,
+   20,
+   25,
+   26,
+   31,
+   42,
+   45
+  ]
+ },
+ "hs": {
+  "logs": "4403.25 (≥ 15 cm) / 4403.26",
+  "sawn": "4407.19",
+  "veneer": "4408.10",
+  "note": null,
+  "s": [
+   46,
+   47,
+   48
+  ],
+  "euDuty": [
+   0,
+   0,
+   0
+  ]
+ },
+ "sources": [
+  {
+   "title": "Okayama Forest Research Institute (2026): properties of small clear specimens from large hinoki logs, Bulletin 40",
+   "url": "https://www.pref.okayama.jp/uploaded/attachment/407866.pdf"
+  },
+  {
+   "title": "Sinha et al. (2026): Mechanical Properties and Design Values of Hinoki Dimension Lumber from Japan, Forests 17(5) 596",
+   "url": "https://www.mdpi.com/1999-4907/17/5/596"
+  },
+  {
+   "title": "Israel et al. (2025): Durability of plantation hinoki, World Conference on Timber Engineering",
+   "url": "https://www.proceedings.com/content/080/080513-0195open.pdf"
+  },
+  {
+   "title": "Forestry and Forest Products Research Institute, Bulletin 319 (1982): strength of 35 Japanese woods",
+   "url": "https://www.ffpri.go.jp/labs/kanko/319-2.pdf"
+  },
+  {
+   "title": "Japan Wood-Products Information and Research Center: Hinoki",
+   "url": "https://www.jawic.or.jp/woods/sch.php?nam0=hinoki"
+  },
+  {
+   "title": "OI Innovation (Japanese kiln maker): shrinkage and checking, table of shrinkage by species",
+   "url": "https://www.oin-s.co.jp/dry/basic/02.html"
+  },
+  {
+   "title": "Hokkaido Forest Products Research Institute (1991): imported and local softwoods compared, classes for shrinkage, strength and working",
+   "url": "https://www.hro.or.jp/upload/9930/25257023001.pdf"
+  },
+  {
+   "title": "Japan, Forestry Agency, Aomori office: properties of hiba, hinoki and sugi",
+   "url": "https://www.rinya.maff.go.jp/tohoku/syo/aomorizimusyo/hibanohusigi.html"
+  },
+  {
+   "title": "National Greenhouse Gas Inventory Document of Japan 2026, chapter 6 (basic density by species, table 6-21)",
+   "url": "https://www.env.go.jp/content/000398404.pdf"
+  },
+  {
+   "title": "Japan, Ministry of Agriculture: JAS 1083 Sawn timber, text before the JAS council in July 2024",
+   "url": "https://www.maff.go.jp/j/jas/kaigi/attach/pdf/240716_siryou-16.pdf"
+  },
+  {
+   "title": "Yamanashi Forest Research Institute (2009): strength of 200 hinoki and sugi posts",
+   "url": "https://www.pref.yamanashi.jp/documents/67327/byfri_2009_28_35_42_saigusa.pdf"
+  },
+  {
+   "title": "Kochi prefecture (2023): grading of hinoki posts",
+   "url": "https://www.pref.kochi.lg.jp/doc/2023080900211/file_contents/file_2023893161543_6.pdf"
+  },
+  {
+   "title": "Yoshino Wisdom: Sugi vs Hinoki, a specifier's guide (October 2026)",
+   "url": "https://www.yoshinowisdom.com/sugi-vs-hinoki/"
+  },
+  {
+   "title": "Mie Forestry Research Institute: stopping resin bleeding in interior hinoki",
+   "url": "https://www.pref.mie.lg.jp/common/content/000401189.pdf"
+  },
+  {
+   "title": "Mie Forestry Research Institute (2013): kiln schedule for hinoki posts with few surface and internal checks",
+   "url": "https://www.pref.mie.lg.jp/ringi/hp/80739046133.htm"
+  },
+  {
+   "title": "Mie Forestry Research Institute: densified hinoki and sugi for flooring",
+   "url": "https://www.pref.mie.lg.jp/common/content/000400990.pdf"
+  },
+  {
+   "title": "Okayama Wood Research Center: solid softwood floors over heating, part 2 (finish and glue)",
+   "url": "https://www.pref.okayama.jp/uploaded/attachment/319811.pdf"
+  },
+  {
+   "title": "Okayama Wood Research Center: solid softwood floors over heating, moisture and gaps",
+   "url": "https://www.pref.okayama.jp/uploaded/attachment/320355.pdf"
+  },
+  {
+   "title": "Okayama Wood Research Center: density of hinoki, sugi and pine posts",
+   "url": "https://www.pref.okayama.jp/uploaded/attachment/320009.pdf"
+  },
+  {
+   "title": "Shimizu Mokuzai (Kiso): Taking care of your wooden bath",
+   "url": "https://shimizumokuzai.jp/en/maintenance"
+  },
+  {
+   "title": "Shimizu Mokuzai (Kiso): Price list and sizes of wooden baths",
+   "url": "https://shimizumokuzai.jp/en/size"
+  },
+  {
+   "title": "Mokuzai (North21): Hinoki, grades and products",
+   "url": "https://www.japaneselumber.com/hinoki"
+  },
+  {
+   "title": "Mokuzai (North21): Hinoki decking",
+   "url": "https://www.japaneselumber.com/hinoki-decking"
+  },
+  {
+   "title": "Mokuzai (North21): Hinoki sushi and bar counters",
+   "url": "https://www.japaneselumber.com/hinoki-sushi-and-bar-counters"
+  },
+  {
+   "title": "Mokuzai (North21): Japanese softwood veneer",
+   "url": "https://www.japaneselumber.com/veneer"
+  },
+  {
+   "title": "Sinha et al. (2026): Basic connection properties of Hinoki and Sugi, Wood and Fiber Science 58(2)",
+   "url": "https://wfs.swst.org/index.php/wfs/article/download/3367/2774/12981"
+  },
+  {
+   "title": "Newton et al. (2026): Performance of light-frame shear wall framed with Japanese lumber, Wood and Fiber Science",
+   "url": "https://wfs.swst.org/index.php/wfs/article/download/3375/2778/13072"
+  },
+  {
+   "title": "Japan, Forestry Agency: the situation of wood exports, April 2026",
+   "url": "https://www.rinya.maff.go.jp/j/riyou/yusyutu/attach/pdf/mokuzai-yusyutsu-42.pdf"
+  },
+  {
+   "title": "Japan, Forestry Agency: monitoring report on hinoki log prices since March 2026 (August 2026)",
+   "url": "https://www.rinya.maff.go.jp/j/mokusan/ryutsu/attach/pdf/kyougikai-578.pdf"
+  },
+  {
+   "title": "Japan, Forestry Agency: monthly report on timber supply and prices, 2026 no. 5 (prices to July 2026)",
+   "url": "https://www.rinya.maff.go.jp/j/kikaku/toukei/attach/pdf/monthlyreport_2026-5.pdf"
+  },
+  {
+   "title": "Japan, Ministry of Agriculture: Timber statistics 2025",
+   "url": "https://www.maff.go.jp/j/tokei/kouhyou/mokuzai/pdf/mokuzai_25.pdf"
+  },
+  {
+   "title": "Global Wood / Japan Lumber Reports: Japan market report, 1 to 15 December 2026",
+   "url": "https://globalwood.org/market/timber_prices_2026/aaw20261201c.htm"
+  },
+  {
+   "title": "Fastmarkets: Japanese timber exports grow, but structural constraints cloud further expansion (16 December 2026)",
+   "url": "https://www.fastmarkets.com/insights/japanese-timber-exports-grow-but-structural-constraints-cloud-further-expansion/"
+  },
+  {
+   "title": "Wikipedia: Hinokitiol (content by species)",
+   "url": "https://en.wikipedia.org/wiki/Hinokitiol"
+  },
+  {
+   "title": "Virginia Tech, Dendrology / Woodtech: Chamaecyparis lawsoniana (Port Orford cedar)",
+   "url": "https://dendro.cnre.vt.edu/DENDROLOGY/woodtech/chamaecyparis_lawsoniana.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (EN 350 table, 2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "CEN/TC 124: approved visual grading reports, list of 25 June 2026 (Edinburgh Napier University)",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2026/06/AGR-VISUAL-2026-06-25.pdf"
+  },
+  {
+   "title": "The Wood Database: Western Red Cedar",
+   "url": "https://www.wood-database.com/western-red-cedar/"
+  },
+  {
+   "title": "Houtvademecum (Centrum Hout / houtdatabase.nl): Western red cedar",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/308"
+  },
+  {
+   "title": "J. S. Gonzalez, Growth, Properties and Uses of Western Red Cedar (Forintek), chapter on Japanese durability classes and termite tests",
+   "url": "https://cdn.esi.info/Docs/88963_1614869462725.pdf"
+  },
+  {
+   "title": "Shim et al. (2026): Specific gravity, ring width and strength of Korean conifers, BioResources 21(4)",
+   "url": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2026/10/BioRes_21_4_11247_Shim_PKPL_Relation_Gravity_Annual_Ring_Width_Conifers_25918-1.pdf"
+  },
+  {
+   "title": "Sumitomo Forestry: Prime Wood, Japanese cypress",
+   "url": "https://sfc.jp/ie/tree/primewood/woodguide/japanesecypress/"
+  },
+  {
+   "title": "Toishi.info: shrinkage of woods (total shrinkage by species)",
+   "url": "https://www.toishi.info/sozai/woods/contraction.html"
+  },
+  {
+   "title": "Tottori Forestry Research Institute (2013): hinoki beams 120 x 210 mm from sound and defective logs",
+   "url": "https://www.pref.tottori.lg.jp/secure/837177/13kensanhinoki.pdf"
+  },
+  {
+   "title": "Okayama Wood Research Center: stiffness of hinoki laminations from butt logs",
+   "url": "https://www.pref.okayama.jp/uploaded/attachment/319775.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "key": "6b3f713d2e3ce127",
+ "seconds": 128.1,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.047,
+   "seed": 37,
+   "pace": 12.7,
+   "gap": 0.8,
+   "text": "Na dvoře leží paket německého buku a na štítku má dvacet šest milimetrů. Vezměte si na něj posuvku. Třiadvacet celých osm. Štítek nelže, pila prkna brousí, jednu tloušťku dodá, druhou si nechá zaplatit a v prospektu to má černé na bílém. Zle je až ve chvíli, kdy tu cenu položíte vedle jiné, za poctivých dvacet šest, a vyberete si tu, která jen vypadá levně.",
+   "heard": "Na dvoře leží paket německého buku a na štítku má 26 mm. Vezměte si na něj posuvku. 23,8. Štítek nelže. Pila prkna brousí. Jednu tloušťku dodá. Druhou si nechá zaplatit a v prospektu to má černé na bílém. Zle je až ve chvíli, kdy tu cenu položíte vedle jiné, za poctivých 26 a vyberete si tu, která jen vypadá levně."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 13.6,
+   "gap": 0.64,
+   "text": "S barvou je to podobné. V papírech stojí pařený a zákazník si představí růžovou. Růžových je ale celá řada. Dvanáct hodin v jedné komoře a dvanáct hodin v teplejší, a řekli byste, že to snad ani není stejný strom. Takže když si někdo zařizuje půlku domu teď a půlku v létě, prodejte mu všechno teď.",
+   "heard": "S barvou je to podobné. V papírech stojí pařený a zákazník si představí růžovou. Růžových je ale celá řada. 12 hodin v jedné komoře a 12 hodin v teplejší. A řekli byste, že to snad ani není stejný strom. Takže když si někdo zařizuje půlku domu teď a půlku v létě, prodejte mu všechno teď."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 12.8,
+   "gap": 0.98,
+   "text": "Že je to vůbec buk, poznáte zblízka. Na ploše prkna uvidíte krátké hnědé čárky, jako by tam někdo rozsypal kmín. Bříza je nemá.",
+   "heard": "že je to vůbec Buk, poznáte zblízka. Na ploše prkna uvidíte krátké hnědé čárky, jako by tam někdo rozsypal kmín. Bříza je nemá."
+  },
+  {
+   "part": 3,
+   "score": 0.008,
+   "seed": 11,
+   "pace": 13.3,
+   "gap": 0.64,
+   "text": "V Holandsku si jeden zákazník stěžoval na bukovou podlahu. Ležela čtyři dny a spáry se rozjely. Změřili prkna, byla vlhká, a nikdo z toho nebyl moudrý, protože je mohl navlhčit i jeho dům. Pak rozbalili balík, který zbyl, pořád ještě zavřený. Taky vlhký. Prodejce musel dodat novou podlahu. Proto lidem říkejte, ať si jeden balík nechají zavřený. Jednou dá za pravdu jim, podruhé vám.",
+   "heard": "V Holandsku si jeden zákazník stěžoval na bukovou podlahu. Ležela čtyři dny a spáry se rozjeli. Změřili prkna, byla vlhká a nikdo z toho nebyl moudrý, protože je mohl navlhčit i jeho dům. Pak rozbalili balík, který zbyl, pořád ještě zavřený. Taky vlhký. Prodejce musel dodat novou podlahu. Proto lidem říkejte, ať si jeden balík nechají zavřený. Jednou dá zapravdu jim. Po druhé vám."
+  },
+  {
+   "part": 4,
+   "score": 0.037,
+   "seed": 11,
+   "pace": 13.8,
+   "gap": 0.6,
+   "text": "A teď vážně. V šedesátých letech si v jednom anglickém městě, které žilo ze židlí, všimli lékaři, že tamní nábytkáři dostávají rakovinu nosu, kterou jinak nemá skoro nikdo. Mohl za to prach. Až vám v dílně řeknou, že odsávání je drahé, povězte jim o tom městě.",
+   "heard": "A teď vážně. V šedesátých letech si v jednom anglickém městě, které žilo ze židlí, šimly lékaři, že tamní nábytkáři dostávají rakovinu nosu, kterou jinak nemá skoro nikdo. Mohl za to prach. Až vám v dílně řeknou, že odsávání je drahé. Pověste jim o tom městě."
+  },
+  {
+   "part": 5,
+   "score": 0.013,
+   "seed": 11,
+   "pace": 14.0,
+   "gap": 0.66,
+   "text": "Nejslavnější židle ale nejsou odtamtud. Thonet měl vožení buku do továrny dost, a tak v roce osmnáct set šedesát jedna přivezl továrnu k buku, do Bystřice pod Hostýnem. Dělají je tam pořád, vytáhnou tyč z páry a ohnou ji jako pendrek.",
+   "heard": "Nejslavnější židle ale nejsou odtamtud. Tonet měl vožení buku do továrny dost a tak v roce 1861 přivezl továrnu k buku, do Bystřice pod Hostýnem. Dělají je tam pořád, vytáhnou tyč z páry a ohnou ji jako pendrek."
+  }
+ ]
+}

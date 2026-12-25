@@ -1,0 +1,356 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 1.08,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 213.6,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 17.95,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 72.9,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 16320,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 2.9,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 4.8,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 7.7,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.2,
+   "s": [
+    4
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.32,
+   "s": [
+    4
+   ]
+  },
+  "fsp_pct": {
+   "v": 17.3,
+   "s": [
+    4
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   1
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": null,
+  "useClass": 4,
+  "s": [
+   1,
+   2,
+   3,
+   5
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "very-slow",
+  "risks": [
+   "checks",
+   "end-splits"
+  ],
+  "schedule": "CIRAD 7 (45 °C / 83 % → 65 °C / 29 %)",
+  "s": [
+   2,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   17,
+   19,
+   43,
+   44
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   3,
+   7,
+   8,
+   18,
+   26,
+   27,
+   28,
+   30,
+   45,
+   47
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "El cuadradillo aserrado se queda en 4407; la pieza de clarinete o de gaita ya labrada va a 9209.",
+   "en": "Sawn squares and billets stay in 4407; a shaped clarinet or bagpipe part goes to 9209.",
+   "cs": "Řezané hranolky zůstávají v 4407, opracovaný díl klarinetu nebo dud patří do 9209."
+  },
+  "s": [
+   48,
+   49,
+   50,
+   51
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: African Blackwood",
+   "url": "https://www.wood-database.com/african-blackwood/"
+  },
+  {
+   "title": "CIRAD/ITTO Tropical Timber Atlas, 2017: Grenadillo, African Ebony and drying schedule 7",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "PROTA: Dalbergia melanoxylon",
+   "url": "https://plantuse.plantnet.org/en/Dalbergia_melanoxylon_(PROTA)"
+  },
+  {
+   "title": "Alkadri and others, Wood Science and Technology 54, 2020: hygromechanical properties of grenadilla wood (abstract, CIRAD repository)",
+   "url": "https://agritrop.cirad.fr/596515/"
+  },
+  {
+   "title": "Nakai and Yoshimura, BioResources 15(2), 2020: termites and decay fungi on African blackwood",
+   "url": "https://bioresources.cnr.ncsu.edu/resources/african-blackwood-dalbergia-melanoxylon-and-other-local-tanzanian-tree-species-biological-performance-against-subterranean-termites-and-wood-decay-fungi/"
+  },
+  {
+   "title": "Barros and others, BioResources 16(3), 2021: alternative woods for clarinets",
+   "url": "https://bioresources.cnr.ncsu.edu/resources/a-quest-for-a-sustainable-alternative-wood-species-to-produce-world-class-clarinets/"
+  },
+  {
+   "title": "Jenkins, Oldfield and Aylett, 2002: International Trade in African Blackwood (Fauna & Flora International)",
+   "url": "https://biblioteca.biofund.org.mz/wp-content/uploads/2018/11/F1280.International-Trade-Inafrican-Blackwoodmartin-Jenkins-Sara-Oldfield-Tiffany-Ayle-Inttradeafbwood.pdf"
+  },
+  {
+   "title": "Henri Selmer Paris: birth of a clarinet",
+   "url": "https://www.selmer.fr/en-int/blogs/infos/naissance-clarinette-selmer"
+  },
+  {
+   "title": "Püchner: about the wood of your instrument",
+   "url": "https://puchner.com/en/service/about-the-wood-of-your-instrument"
+  },
+  {
+   "title": "B. Corbin Clarinet Products, 2022: African blackwood in clarinet production",
+   "url": "https://corbinclarinetproducts.com/blogs/news/african-blackwood-in-clarinet-production"
+  },
+  {
+   "title": "ProSono Hardwoods, South Africa: African blackwood, blank sizes and drying",
+   "url": "https://www.prosono-hardwoods.com/hardwood-species/african-blackwood/"
+  },
+  {
+   "title": "ProSono Hardwoods: woods for woodwind makers, mopane",
+   "url": "https://www.prosono-hardwoods.com/tonewood/makers-of-woodwind-instruments/"
+  },
+  {
+   "title": "Rare Woods USA: African blackwood, sizes and prices, December 2026",
+   "url": "https://www.rarewoodsusa.com/species/blackwood-african/"
+  },
+  {
+   "title": "Rare Woods USA: African blackwood turning squares, December 2026",
+   "url": "https://www.rarewoodsusa.com/product/turning-squares-blackwood-african/"
+  },
+  {
+   "title": "Rare Woods USA: grading system",
+   "url": "https://www.rarewoodsusa.com/grading-system/"
+  },
+  {
+   "title": "West Penn Hardwoods: African blackwood, instrument sets and squares, December 2026",
+   "url": "https://wphardwoods.com/species/african-blackwood"
+  },
+  {
+   "title": "West Penn Hardwoods: questions and answers (green, waxed turning stock)",
+   "url": "https://wphardwoods.com/faq"
+  },
+  {
+   "title": "Gilmer Wood Company: African blackwood",
+   "url": "https://www.gilmerwood.com/articles/african_blackwood"
+  },
+  {
+   "title": "Gilmer Wood Company: questions and answers (moisture content)",
+   "url": "https://www.gilmerwood.com/home/faq"
+  },
+  {
+   "title": "Kenya, Timber Rules (Cap. 386), Fourth Schedule: Blackwood Grading, 2009 revision (FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/ken63792.pdf"
+  },
+  {
+   "title": "Rare Woods South Africa: price list of 21 April 2026",
+   "url": "https://www.rarewoods.co.za/wp-content/uploads/2026/04/Yellow-list-21-April-2026.pdf"
+  },
+  {
+   "title": "Hearne Hardwoods: price list, December 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Hibdon Hardwood: blackwood guitar sets, December 2026",
+   "url": "https://www.hibdonhardwood.com/shop?species=african-blackwood"
+  },
+  {
+   "title": "Buffet Crampon: warranties",
+   "url": "https://www.buffetcrampon.com/en-eu/pages/warranties"
+  },
+  {
+   "title": "Yamaha Canada: warranty duration, brass and woodwinds",
+   "url": "https://ca.yamaha.com/en/support/warranty/musical-instruments-warranty/warranty-duration-brass-woodwinds"
+  },
+  {
+   "title": "TRGS 907, annex 2: sensitising woods (German)",
+   "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/trgs907/anl2.htm"
+  },
+  {
+   "title": "The Wood Database: Gluing Oily Tropical Hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: Finishing Exotic and Tropical Hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "CITESwoodID (Richter, Gembruch, Koch): Dalbergia melanoxylon",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdamel.htm"
+  },
+  {
+   "title": "University of Hamburg, wood descriptions: Dalbergia melanoxylon",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/papdamel.htm"
+  },
+  {
+   "title": "Species+: Dalbergia melanoxylon, quotas and EU opinions, 24 December 2026",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/16414/legal"
+  },
+  {
+   "title": "CITES SC81 Doc. 35.3 (Rev. 1), 2026: Review of Significant Trade",
+   "url": "https://cites.org/sites/default/files/documents/SC/81/agenda/E-SC81-35-03-R1.pdf"
+  },
+  {
+   "title": "CITES SC81 Doc. 35.3, Annex BB, 2026: Tanzania's finding for Dalbergia melanoxylon",
+   "url": "https://cites.org/sites/default/files/documents/SC/81/agenda/E-SC81-35-03-BB.pdf"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383: annexes and annotation #15 (Spanish edition)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Mozambique, Forest Law No. 17/2023 (FAOLEX, Portuguese)",
+   "url": "https://faolex.fao.org/docs/pdf/moz223054.pdf"
+  },
+  {
+   "title": "Mozambique, Decree No. 78/2024: regulation of the forest law, species classes and fees (FAOLEX, Portuguese)",
+   "url": "https://faolex.fao.org/docs/pdf/moz233389.pdf"
+  },
+  {
+   "title": "Tanzania, Forest Regulations 2004, regulation 50 (FAOLEX)",
+   "url": "https://faolex.fao.org/docs/pdf/tan183567.pdf"
+  },
+  {
+   "title": "TRAFFIC: China's Rosewood Market Survey, 2022 (fieldwork 2018-2019)",
+   "url": "https://www.traffic.org/site/assets/files/19229/rosewood_market_full_report_final.pdf"
+  },
+  {
+   "title": "Club of Mozambique, December 2026: processed timber exports, January to September 2026",
+   "url": "https://clubofmozambique.com/news/mozambican-processed-timber-exports-surge-315/"
+  },
+  {
+   "title": "The Wood Database: Mopane",
+   "url": "https://www.wood-database.com/mopane/"
+  },
+  {
+   "title": "The Wood Database: Katalox",
+   "url": "https://www.wood-database.com/katalox/"
+  },
+  {
+   "title": "The Wood Database: Gaboon Ebony",
+   "url": "https://www.wood-database.com/gaboon-ebony/"
+  },
+  {
+   "title": "Kepma Guitars: the wood process",
+   "url": "https://kepmaguitarco.squarespace.com/the-kepma-wood-process"
+  },
+  {
+   "title": "Sound and Fair, Tanzania: FSC 100% African blackwood",
+   "url": "https://soundandfair.com/fsc-100-african-blackwood/"
+  },
+  {
+   "title": "T. Naylor, 1994: oil and the wooden clarinet",
+   "url": "http://www.w7ekb.com/Personal/Pipes/Naylor1.pdf"
+  },
+  {
+   "title": "Musique Morneaux: ebony or African blackwood",
+   "url": "https://musiquemorneaux.com/questions-and-answers/ebony-or-african-blackwood/"
+  },
+  {
+   "title": "Amsterdamsche Fijnhouthandel: grenadille (Dutch)",
+   "url": "https://www.fijnhout.nl/houtsoort/grenadille/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "UK tariff, chapter 44 with its legal notes",
+   "url": "https://www.trade-tariff.service.gov.uk/chapters/44"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

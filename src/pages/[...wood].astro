@@ -1,0 +1,227 @@
+---
+import '../styles/article.css';
+import Page from '../layouts/Page.astro';
+import Contents from '../components/Contents.astro';
+import ExportTable from '../components/ExportTable.astro';
+import Photo from '../components/Photo.astro';
+import Player from '../components/Player.astro';
+import Measures from '../components/Measures.astro';
+import WoodCard from '../components/WoodCard.astro';
+import SellerLine from '../components/SellerLine.astro';
+import Selling from '../components/Selling.astro';
+import TechSheet from '../components/TechSheet.astro';
+import { countryName, LANGS, t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { asset, href, pathsFor } from '../lib/routes.ts';
+import { exportRulesFor, getWood, getWoodText, photosIn, sellersFor } from '../lib/data.ts';
+import { boardFeetToM3, host, range } from '../lib/format.ts';
+import { renderArticle } from '../lib/markdown.ts';
+import { getTech } from '../lib/tech.ts';
+
+export const getStaticPaths = () => pathsFor('wood', 'wood');
+const { lang, id } = Astro.props as { lang: Lang; id: string };
+const wood = getWood(id);
+const text = getWoodText(id, lang);
+const photos = photosIn(wood, lang);
+const article = renderArticle(text.body, { lang, photos });
+const sellers = sellersFor(id);
+const name = wood.names[lang];
+// Dealers write in English whatever the language of the page, so the other names stand first.
+const also = [...new Map([...LANGS.map((l) => wood.names[l]), ...wood.tradeNames].map((n) => [n.toLowerCase(), n])).values()].filter((n) => n.toLowerCase() !== name.toLowerCase());
+const origins = exportRulesFor(wood);
+const minutes = Math.max(2, Math.round(article.words / 210));
+const cites = wood.legal.cites;
+const legalKey = `cites.${cites ?? 'none'}` as UiKey;
+const { tradeEurM3, retailUsdBf, usdKg, band } = wood.price;
+const listing = new Intl.ListFormat(lang, { type: 'conjunction' });
+// The lists were gathered up to twelve countries, so one of exactly twelve is an excerpt too.
+const named = (codes: string[], more = false) => {
+  const names = codes.map((c) => countryName(lang, c));
+  return more ? t(lang, 'wood.origin.more', { list: names.join(', ') }) : listing.format(names);
+};
+const places = named(wood.countries, wood.countriesMore || wood.countries.length === 12);
+const after = ([['tech', 'tech.title'], ['identify', 'wood.identify'], ['price', 'wood.price'], ['legal', 'wood.legal'], ['selling', 'sell.title'], ['sellers', 'wood.sellers'], ['sources', 'wood.sources']] as const)
+  .filter(([key]) => (key !== 'tech' || getTech(id)) && (key !== 'selling' || text.sell?.length));
+const jumps = after.filter(([key]) => key !== 'sources');
+---
+<Page lang={lang} view="wood" id={id} title={name} description={text.deck} image={Object.keys(photos).length ? `/photos/${id}/social.jpg` : undefined}>
+  <article data-tier={wood.tier}>
+    <header class="hero" style={`--wood:${wood.hex[0]}`}>
+      {photos.grain && <img src={asset(photos.grain.src)} srcset={photos.grain.srcset} sizes="100vw" width={photos.grain.width} height={photos.grain.height} alt={photos.grain.alt} fetchpriority="high" />}
+      <div class="wrap">
+        <div class="plate">
+          <p class="tier">{t(lang, `tier.${wood.tier}`)}</p>
+          <h1>{name}</h1>
+          <p class="latin" lang="la">{wood.latin.join(', ')}</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap opening">
+      <p class="deck">{text.deck}</p>
+      <div>
+        <ul class="jumps">{jumps.map(([key, label]) => <li><a href={`#${key}`}>{t(lang, label)}</a></li>)}</ul>
+        <Player lang={lang} id={id} seconds={wood.audio[lang]} script={text.script} title={t(lang, 'wood.listen')} />
+        <p class="small under">
+          {t(lang, 'wood.minutes', { n: minutes })}
+          {photos.grain && <Fragment> · {photos.grain.caption}{' '}<a href={photos.grain.page} rel="noopener external">{photos.grain.credit}</a>, {photos.grain.licenseUrl ? <a href={photos.grain.licenseUrl} rel="noopener external">{photos.grain.license}</a> : photos.grain.license}.</Fragment>}
+        </p>
+        {!photos.grain && <p class="nophoto">{t(lang, 'wood.nophoto')}</p>}
+      </div>
+    </div>
+
+    <section class="sheet" aria-label={t(lang, 'wood.spec')}>
+      <div class="wrap">
+        <Measures lang={lang} wood={wood} />
+      </div>
+    </section>
+
+    <div class="wrap reading">
+      <Contents lang={lang} items={[...article.headings, ...after.map(([id, key]) => ({ id, text: t(lang, key) }))]} />
+      <div class="prose" set:html={article.html} />
+    </div>
+
+    <TechSheet lang={lang} wood={wood} text={text} />
+
+    <section class="look" id="identify">
+      <div class="wrap section identify">
+        <div>
+          <h2>{t(lang, 'wood.identify')}</h2>
+          {text.identify?.length > 0 && <ul class="signs">{text.identify.map((s) => <li>{s}</li>)}</ul>}
+          {text.anatomy && <div class="anatomy"><h3>{t(lang, 'wood.anatomy')}</h3><p>{text.anatomy}</p></div>}
+          <dl class="traits">
+            {([['wood.colour', text.colour], ['wood.texture', text.texture], ['wood.smell', text.smell], ['wood.health', text.health]] as const).filter(([, v]) => v).map(([key, v]) => (
+              <div><dt>{t(lang, key)}</dt><dd>{v}</dd></div>
+            ))}
+          </dl>
+        </div>
+        <div>
+          {photos.endgrain && <Photo photo={photos.endgrain} sizes="(min-width: 56rem) 34vw, 94vw" />}
+          {text.lookalikes?.length > 0 && <>
+            <h3>{t(lang, 'wood.lookalikes')}</h3>
+            <dl class="twins">
+              {text.lookalikes.map((l) => <div><dt>{l.id ? <a href={href(lang, 'wood', l.id)}>{l.name}</a> : l.name}</dt><dd>{l.text}</dd></div>)}
+            </dl>
+          </>}
+          <dl class="twins names">
+            <div><dt>{t(lang, 'wood.also')}</dt><dd>{also.join(', ')}</dd></div>
+            <div><dt>{t(lang, 'wood.origin')}</dt><dd>{text.origin} <span class="small">{places}.{wood.plantations.length > 0 && ` ${t(lang, 'wood.planted', { list: named(wood.plantations, wood.plantations.length > 4) })}.`}</span></dd></div>
+            <div><dt>{t(lang, 'wood.uses')}</dt><dd>{listing.format(wood.uses.map((u) => t(lang, `use.${u}` as UiKey).toLowerCase()))}.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <div class="money-band"><div class="wrap section money">
+      <section id="price">
+        <h2>{t(lang, 'wood.price')}</h2>
+        <dl class="figures">
+          {retailUsdBf && <div><dt>{t(lang, 'wood.price.retail')}</dt><dd>{range(lang, retailUsdBf, 'USD')}<span>≈ {range(lang, boardFeetToM3(retailUsdBf), '€/m³')}</span></dd></div>}
+          {tradeEurM3 && <div><dt>{t(lang, 'wood.price.trade')}</dt><dd>{range(lang, tradeEurM3, '€')}</dd></div>}
+          {usdKg && <div><dt>{t(lang, 'wood.price.kilo')}</dt><dd>{range(lang, usdKg, 'USD')}</dd></div>}
+        </dl>
+        <p>{text.price}</p>
+        {text.priceTrend && <p>{text.priceTrend}</p>}
+        <p class="small">{t(lang, 'wood.price.checked')}</p>
+      </section>
+      <section id="legal" class={`legal risk-${wood.legal.risk}`}>
+        <h2>{t(lang, 'wood.legal')}</h2>
+        <p class="stamp">{t(lang, `risk.${wood.legal.risk}`)}</p>
+        <p class="listing">{t(lang, legalKey)}{wood.legal.iucn && `. ${t(lang, `iucn.${wood.legal.iucn}` as UiKey)}${wood.legal.iucnYear ? ` (${wood.legal.iucnYear})` : ''}`}</p>
+        <p>{text.legal}</p>
+        <p><a href={href(lang, 'market')}>{t(lang, 'nav.market')}</a></p>
+      </section>
+      {origins.length > 0 && <section class="origins" id="export"><h3>{t(lang, 'export.origin')}</h3><ExportTable lang={lang} only={origins} /></section>}
+    </div></div>
+
+    <Selling lang={lang} text={text} />
+
+    <section class="band" id="sellers">
+      <div class="wrap section">
+        <h2>{t(lang, 'wood.sellers')}</h2>
+        {sellers.length ? (
+          <Fragment>
+            <ul class="sellers">{sellers.slice(0, 8).map((s) => <SellerLine lang={lang} seller={s} wood={id} />)}</ul>
+            <a class="button" href={`${href(lang, 'map')}?wood=${id}`}>{t(lang, 'wood.sellers.all', { n: sellers.length })}</a>
+          </Fragment>
+        ) : <p class="lead">{t(lang, 'wood.sellers.none')}</p>}
+      </div>
+    </section>
+
+    <div class="wrap section">
+      <h2>{t(lang, 'wood.related')}</h2>
+      <div class="related">{wood.related.slice(0, 4).map((r) => <WoodCard lang={lang} wood={getWood(r)} />)}</div>
+      <section class="sources" id="sources">
+        <h3>{t(lang, 'wood.sources')}</h3>
+        <ul>{wood.sources.map((s: { title: string; url: string; lang?: string }) => <li><a href={s.url} rel="noopener external" lang={s.lang ?? 'en'}>{s.title}</a> <span class="small">{host(s.url)}</span></li>)}</ul>
+      </section>
+    </div>
+  </article>
+</Page>
+
+<style>
+  .hero { position: relative; background: var(--wood); min-height: clamp(22rem, 62vh, 38rem); display: grid; align-items: end; overflow: hidden; }
+  .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero .wrap { position: relative; }
+  .plate { background: var(--sheet); width: fit-content; max-width: min(100%, 46rem); padding: 1.4rem 2.25rem 1.5rem 2.5rem; position: relative; display: grid; gap: 0.5rem; }
+  .plate::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 1.1rem; background: var(--tier); clip-path: var(--brush); }
+  .plate h1 { font-size: clamp(min(2.5rem, 9.6vw), 7vw, 5.5rem); overflow-wrap: anywhere; }
+  .plate .latin { font: italic 400 1.1875rem/1.3 var(--serif); }
+  /* Contrast themes put a plate behind the big letters of the name; it must not cover this line. */
+  .plate .tier { position: relative; z-index: 1; }
+  .opening { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2rem 4rem; align-items: start; padding-block: clamp(2rem, 4.5vw, 3.5rem); }
+  .deck { font: 600 clamp(1.375rem, 2.6vw, 2rem)/1.24 var(--serif); letter-spacing: -0.008em; text-wrap: pretty; }
+  .under { margin-top: 0.75rem; }
+  .nophoto { margin-top: 0.75rem; padding: 0.75rem 1rem; background: var(--sheet); font-size: 0.9375rem; }
+  .sheet { background: var(--sheet); padding-block: 2.25rem; border-block: 1px solid var(--line); }
+  .reading { display: grid; grid-template-columns: 13rem minmax(0, 42rem) 1fr; gap: 3.5rem; padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+  .band, .money-band { background: var(--sheet); }
+  .jumps { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.75rem; margin-bottom: 1.25rem; font-weight: 600; font-size: 0.9375rem; }
+  .jumps a { display: block; padding: 0.5rem 0; }
+  .anatomy { margin-top: 2rem; }
+  .anatomy p { margin-top: 0.4rem; font: 400 1.0625rem/1.5 var(--serif); }
+  .identify { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem 5rem; }
+  .signs { list-style: none; margin-top: 1.5rem; font: 400 1.1875rem/1.42 var(--serif); }
+  .signs li { padding: 0.75rem 0 0.75rem 2rem; border-top: 1px solid var(--line); position: relative; }
+  .signs li::before { content: ''; position: absolute; left: 0; top: 1.2rem; width: 1.15rem; height: 0.65rem; background: var(--tier); clip-path: polygon(0 12%, 92% 0, 100% 40%, 94% 100%, 6% 92%); }
+  .identify :global(.photo) { margin-bottom: 2rem; }
+  .identify :global(.photo img) { max-height: 24rem; object-fit: cover; }
+  .traits { margin-top: 1.5rem; display: grid; gap: 0.9rem; }
+  .traits > div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1rem; }
+  dt { font-weight: 700; }
+  .twins { display: grid; gap: 1.1rem; margin-top: 1rem; }
+  .twins dd { margin-top: 0.15rem; }
+  .names { margin-top: 2rem; padding-top: 1.5rem; border-top: 2px solid var(--ink); }
+  .money { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem 5rem; }
+  .money section { display: grid; align-content: start; gap: 1rem; }
+  .figures { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; }
+  .figures dt { font-weight: 400; font-size: 0.875rem; color: var(--ink-2); }
+  .figures dd { font: 700 1.625rem/1.15 var(--sans); letter-spacing: -0.02em; margin-top: 0.25rem; }
+  .figures dd span { display: block; font-size: 1rem; font-weight: 400; letter-spacing: 0; color: var(--ink-2); margin-top: 0.2rem; }
+  .money .origins { grid-column: 1 / -1; }
+  .legal { --mark: var(--common); }
+  .legal.risk-2 { --mark: var(--origin); }
+  .legal.risk-3, .legal.risk-4 { --mark: var(--luxury); }
+  .stamp { width: fit-content; font-weight: 700; font-size: 1.0625rem; line-height: 1.2; padding: 0.5rem 0.9rem; border: 3px solid var(--mark); }
+  .listing { font-weight: 600; }
+  .sellers { margin-block: 1.5rem; border-bottom: 1px solid var(--line); }
+  .related { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.75rem; }
+  .sources { margin-top: 3.5rem; }
+  .sources ul { list-style: none; columns: 2; column-gap: 3rem; margin-top: 0.75rem; font-size: 0.9375rem; }
+  .sources li { break-inside: avoid; padding: 0.35rem 0; }
+  @media (max-width: 72rem) {
+    .reading { grid-template-columns: minmax(0, 42rem); justify-content: start; gap: 2rem; }
+  }
+  @media (max-width: 56rem) {
+    .opening, .identify, .money { grid-template-columns: minmax(0, 1fr); }
+    .related { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .plate { padding: 1.1rem 1.4rem 1.2rem 1.9rem; }
+  }
+  @media (max-width: 34rem) {
+    .traits > div { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
+    .sources ul { columns: 1; }
+    .related { gap: 0.75rem; }
+  }
+  @media (max-width: 22rem) { .related { grid-template-columns: minmax(0, 1fr); } }
+  /* Chrome prints a grid's next row over a paragraph that runs on to the next sheet. */
+  @media print { .money, .money section { display: block; } .money section > * + * { margin-top: 1rem; } .money > * + * { margin-top: 2.5rem; } }
+</style>

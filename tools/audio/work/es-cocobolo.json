@@ -1,0 +1,60 @@
+{
+ "key": "7b24bafbd7da850f",
+ "seconds": 111.3,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.4,
+   "gap": 0.72,
+   "text": "Un taco de cocobolo para hacer un bolígrafo cuesta seis dólares en Estados Unidos. Parece poca cosa. Pero saque la calculadora, páselo a volumen y verá que está pagando doscientos cincuenta y seis dólares por pie tablar, cuando una tabla limpia vale entre cincuenta y cien. Guárdese la cuenta para el próximo cliente que se queje de lo cara que está la tabla.",
+   "heard": "Un taco de cocobolo, para hacer un bolígrafo, cuesta 6 dólares en Estados Unidos. Parece poca cosa. Pero saque la calculadora, páselo a volumen y verá que está pagando 256 dólares por pie tablar, cuando una tabla limpia vale entre 50 y 100. Guárdese la cuenta para el próximo cliente que se queje de lo cara que está la tabla."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.6,
+   "gap": 0.76,
+   "text": "Que se venda por trocitos tiene su historia. Hace unos años los fabricantes chinos de muebles lo compraban por contenedores, y en Panamá se perdió la cabeza. Se pagaban cuatrocientos dólares por un árbol en pie, los troncos salían en helicóptero y luego alguien volvía por las raíces. En dos mil catorce abrieron en el puerto de Balboa trece contenedores de chatarra.",
+   "heard": "Que se venda por trocitos tiene su historia. Hace unos años los fabricantes chinos de muebles lo compraban por contenedores y en Panamá se perdió la cabeza. Se pagaban 400 dólares por un árbol en pie, los troncos salían en helicóptero y luego alguien volvía por las raíces. En 2014 abrieron en el puerto de Balboa 13 contenedores de chatarra."
+  },
+  {
+   "part": 2,
+   "score": 0.063,
+   "seed": 11,
+   "pace": 15.8,
+   "gap": 0.56,
+   "text": "Era cocobolo, cuatro millones de dólares de cocobolo. Ojalá toda la chatarra fuera así. Después China se cansó, y de los doscientos contenedores que entraban al mes por Shanghái quedaron veinte.",
+   "heard": "Era cocóbulo, cuatro millones de dólares de cocóbulo. Ojalá toda la chatarra fuera así. Después China se cansó, y de los 200 contenedores que entraban al mes por Shanghái quedaron 20."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.9,
+   "gap": 0.86,
+   "text": "Si va usted a comprar, pida dos cosas antes de sacar la cartera. La lectura de humedad, que en los anuncios casi nunca aparece, y por eso los tacos se rajan en el torno. Y el permiso, empezando por el país. Si pone Panamá y pone silvestre, devuélvalo.",
+   "heard": "Si va usted a comprar, pida dos cosas antes de sacar la cartera. La lectura de humedad, que en los anuncios casi nunca aparece, y por eso los tacos se rajan en el torno. Y el permiso, empezando por el país. Si pone Panamá y pone Silvestre, devuélvalo."
+  },
+  {
+   "part": 4,
+   "score": 0.009,
+   "seed": 11,
+   "pace": 15.1,
+   "gap": 0.92,
+   "text": "Y si va a vender, escriba lo de la alergia en el presupuesto, con todas las letras. Hay torneros que lo trabajan durante años tan tranquilos, y una mañana se levantan con los ojos hinchados. Más vale que lo hayan leído antes de su puño y letra. Con el color, lo mismo. El naranja se va en unos meses y las líneas negras se quedan. Cobre por las líneas.",
+   "heard": "Y si va a vender, escríbalo de la alergia en el presupuesto, con todas las letras. Hay torneros que lo trabajan durante años tan tranquilos. Y una mañana se levantan con los ojos hinchados. Más vale que lo hayan leído antes de su puño y letra. ¿Con el color? Lo mismo. El naranja se va en unos meses y las líneas negras se quedan. Cobre por las líneas."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 18.4,
+   "gap": 0.42,
+   "text": "Del sello del permiso tampoco se enamore. El ministerio panameño perdió una vez la pista de una libreta entera, quinientos sellos de exportación, y no se dio cuenta hasta que llamaron de China preguntando.",
+   "heard": "Del sello del permiso tampoco se enamore. El ministerio panameño perdió una vez la pista de una libreta entera, 500 sellos de exportación, y no se dio cuenta hasta que llamaron de China preguntando."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "key": "100f645629ec34b0",
+ "seconds": 118.6,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.9,
+   "gap": 0.6,
+   "text": "En muchas casas de Oriente Próximo, cuando el anfitrión echa unas astillas de madera de agar sobre las brasas, la fiesta se ha terminado. Nadie tiene que mirar el reloj. El salón se llena de un humo dulce, la gente entiende y empieza a buscar los zapatos. Cuesta encontrar otra mercancía por la que se pague tanto para que los invitados se marchen contentos.",
+   "heard": "En muchas casas de Oriente Próximo, cuando el anfitrión echa unas astillas de madera de agar sobre las brasas, la fiesta se ha terminado. Nadie tiene que mirar el reloj. El salón se llena de un humo dulce. La gente entiende y empieza a buscar los zapatos. Cuesta encontrar otra mercancía por la que se pague tanto para que los invitados se marchen contentos."
+  },
+  {
+   "part": 1,
+   "score": 0.021,
+   "seed": 11,
+   "pace": 15.8,
+   "gap": 0.52,
+   "text": "Barata no ha sido nunca. En el siglo diecisiete, un gran duque de Florencia soltó cuatro mil monedas de oro por un trozo grande. Un obrero de la ciudad habría necesitado casi setenta y siete años de jornal para comprárselo, y eso sin cenar ni una noche.",
+   "heard": "Barata no ha sido nunca. En el siglo XVII, un gran duque de Florencia soltó 4.000 monedas de oro por un trozo grande. Un obrero de la ciudad habría necesitado casi 77 años de jornal para comprárselo, y eso sin cenar ni una noche."
+  },
+  {
+   "part": 2,
+   "score": 0.014,
+   "seed": 11,
+   "pace": 14.8,
+   "gap": 0.86,
+   "text": "Al duque nadie le enseñó un análisis. Usted sí puede pedirlo, y antes de hablar de precio conviene que pida dos números. Uno es el extracto, con el nombre del disolvente al lado. La norma china tiene cinco clases, y a partir del veinte por ciento en etanol ya no está usted en la última. El otro es la humedad. Por encima del diez por ciento, lo que le están pesando es agua.",
+   "heard": "Al duque nadie le enseñó un análisis. Usted sí puede pedirlo. Y antes de hablar de precio, conviene que pida dos números. Uno es el extracto, con el nombre del disolvente al lado. La norma tiene cinco clases, y a partir del 20% en etanol, ya no está usted en la última. El otro es la humedad. Por encima del 10%, lo que le están pesando es agua."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.1,
+   "gap": 0.86,
+   "text": "Luego pregunte, como quien no quiere la cosa, si la madera lleva aceite añadido. El vendedor serio contesta con el nombre de un laboratorio. El otro cambia de tema.",
+   "heard": "Luego pregunte, como quien no quiere la cosa, si la madera lleva aceite añadido. El vendedor serio contesta con el nombre de un laboratorio. El otro cambia de tema."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.5,
+   "gap": 0.66,
+   "text": "Prepárese también para el cliente que vuelve al cabo de un año, con la pulsera en la mano, porque ya no huele. Nadie lo ha engañado. La madera buena se va cansando con el uso. Hay un vendedor en Australia que receta unos días dentro de una bolsa cerrada, y dice que el olor vuelve. Cuéntelo al vender y se ahorra el disgusto. Quien jura que el aroma no se irá jamás está vendiendo perfume con agujero.",
+   "heard": "Prepárese también para el cliente que vuelve al cabo de un año, con la pulsera en la mano, porque ya no huele. Nadie lo ha engañado. La madera buena se va cansando con el uso. Hay un vendedor en Australia que receta unos días dentro de una bolsa cerrada, y dice que el olor vuelve. Cuéntelo al vender, y se ahorra el disgusto. Quien jura que el aroma no se irá jamás, está vendiendo perfume con agujero."
+  },
+  {
+   "part": 5,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.1,
+   "gap": 0.76,
+   "text": "Y los papeles, antes que el paquete. La de plantación también lleva permisos, uno para salir del país y otro para entrar en Europa, aunque sean cuatro cuentas en un sobre. Si faltan, en la aduana harán como aquel anfitrión. Le dejarán oler y le enseñarán la puerta.",
+   "heard": "Y los papeles antes que el paquete. La de plantación también lleva permisos. Uno para salir del país y otro para entrar en Europa, aunque sean cuatro cuentas en un sobre. Si faltan, en la aduana harán como aquel anfitrión. Le dejarán oler y le enseñarán la puerta."
+  }
+ ]
+}

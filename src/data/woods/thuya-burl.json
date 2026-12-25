@@ -1,0 +1,108 @@
+{
+ "id": "thuya-burl",
+ "family": "Cupressaceae",
+ "kind": "softwood",
+ "tradeNames": [
+  "Marocká tuje",
+  "thuya",
+  "loupe de thuya",
+  "thuya de Berbérie",
+  "araar",
+  "arar",
+  "sabina de Cartagena",
+  "ciprés de Cartagena",
+  "citron wood",
+  "thyine wood",
+  "sandarac tree",
+  "Thuja-Maser",
+  "Thuya burr",
+  "Tuya de Marruecos",
+  "sandarakovník článkovaný"
+ ],
+ "countries": [
+  "MA",
+  "DZ",
+  "TN",
+  "ES",
+  "MT"
+ ],
+ "plantations": [],
+ "density": {
+  "min": null,
+  "max": null,
+  "typical": 930
+ },
+ "janka": null,
+ "durability": 2,
+ "stability": 3,
+ "workability": 3,
+ "shrinkage": {
+  "radial": 4.5,
+  "tangential": 5.1
+ },
+ "uses": [
+  "inlay",
+  "small-objects",
+  "veneer",
+  "turning",
+  "furniture",
+  "vehicles",
+  "knife-handles",
+  "incense-perfume"
+ ],
+ "hex": [
+  "#a4562a",
+  "#c67b3f",
+  "#5f2d17"
+ ],
+ "related": [
+  "amboyna",
+  "olive",
+  "bog-oak",
+  "european-walnut"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   90,
+   280
+  ],
+  "usdKg": [
+   88,
+   88
+  ]
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2011,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Thuya",
+   "url": "https://www.wood-database.com/thuya/"
+  },
+  {
+   "title": "Maderas 2018: physical properties of thuya burl",
+   "url": "https://www.redalyc.org/journal/485/48557615007/48557615007.pdf"
+  },
+  {
+   "title": "Threatened Conifers of the World: Tetraclinis articulata",
+   "url": "https://threatenedconifers.rbge.org.uk/conifers/tetraclinis-articulata"
+  },
+  {
+   "title": "CAMEO / JAIC: sandarac varnish on collodion negatives",
+   "url": "https://cool.culturalheritage.org/jaic/articles/jaic42-03-005_4.html"
+  },
+  {
+   "title": "University of Kent: incentives for thuya conservation in Morocco",
+   "url": "https://kar.kent.ac.uk/94452"
+  },
+  {
+   "title": "Gilmer Wood: thuya burl, pieces and prices, December 2026",
+   "url": "https://www.gilmerwood.com/search/results?utf8=%E2%9C%93&q=thuya"
+  }
+ ]
+}

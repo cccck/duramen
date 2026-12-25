@@ -1,0 +1,295 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.77,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 155.2,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 18.93,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 81.2,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 19.0,
+   "s": [
+    4
+   ]
+  },
+  "janka_n": {
+   "v": 11950,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 69,
+   "s": [
+    3
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.2,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 8.0,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.1,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.16,
+   "s": [
+    5
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.35,
+   "s": [
+    5
+   ]
+  },
+  "fsp_pct": {
+   "v": 23,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   2,
+   3
+  ],
+  "termites": "M",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": null,
+  "useClass": 3,
+  "s": [
+   2,
+   3,
+   4,
+   6,
+   7
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D50",
+   "grade": "NF B 52-001-1",
+   "s": [
+    2
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "medium",
+  "risks": [
+   "checks",
+   "end-splits",
+   "warp"
+  ],
+  "schedule": "US T3-C2 · CIRAD 8 (48 °C / 84 % → 60 °C / 28 %) · UK C",
+  "s": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   10,
+   17,
+   25,
+   26,
+   27
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   9,
+   10,
+   14,
+   16,
+   23,
+   27
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   29,
+   30,
+   31
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Jatoba",
+   "url": "https://www.wood-database.com/jatoba/"
+  },
+  {
+   "title": "Tropical Timber Atlas (ATIBT, CIRAD, ITTO; Quae 2017): Jatobá / Algarrobo",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "GD Holz, Merkblattreihe Holzarten, sheet 075: Jatobá, Courbaril (May 2019)",
+   "url": "https://www.gdholz.net/services/files/holzarten-merkblaetter/075_Jatoba.pdf"
+  },
+  {
+   "title": "ITTO Lesser Used Species: Jatobá (Hymenaea courbaril), with the pages on H. oblongifolia and H. parvifolia",
+   "url": "https://www.tropicaltimber.info/specie/jatoba-hymenaea-courbaril/"
+  },
+  {
+   "title": "Houtdatabase (Houtvademecum): Jatoba",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/35"
+  },
+  {
+   "title": "IPT São Paulo, Informações sobre madeiras: Jatobá",
+   "url": "https://madeiras.ipt.br/jatoba/",
+   "lang": "pt"
+  },
+  {
+   "title": "NWFA A200 Wood Species, 4th edition (2023)",
+   "url": "https://cdn.shopify.com/s/files/1/2953/2504/files/Wood_Species_6e91d10f-841c-4d6e-ac76-66a6dddc1816.pdf"
+  },
+  {
+   "title": "FNB, LCB, ATIBT, ARBUST, FCBA: guide to timber decking after NF DTU 51.4 and NF B 54-040 (2020)",
+   "url": "https://www.fnbois.com/wp-content/uploads/2020/06/Guide_Terrasse-FNB-LCB-ATB-ARBUST-FCBA_avec_liens_BD.pdf"
+  },
+  {
+   "title": "Hardwood Floors Magazine (NWFA): Species Specs, Jatoba / Brazilian Cherry (January 2021)",
+   "url": "https://hardwoodfloorsmag.com/2021/01/01/species-specs-jatoba-brazilian-cherry/"
+  },
+  {
+   "title": "County Floors: Brazilian cherry flooring grades and specifications",
+   "url": "https://www.countyfloors.com/grade_exo_braziliancherry.html"
+  },
+  {
+   "title": "Floor Covering News: There's still room for exotics in a sea of oak (June 2026)",
+   "url": "https://www.fcnews.net/2026/06/wood-theres-still-room-for-exotics-in-a-sea-of-oak/"
+  },
+  {
+   "title": "Kährs: Brinell hardness test, specification sheet (2011)",
+   "url": "https://marmoleum.greenbuildingsupply.com/cdn/shop/files/Doc-Kahrs_Brinell-Hardness-Test_SPEC_2011-12-11_GreenBuildingSupply.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 December 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "Woodshop News: Jatoba starts to lose some of its luster",
+   "url": "https://www.woodshopnews.com/news/jatoba-starts-to-lose-some-of-its-luster"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 16-30 April 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_16-30_April_2026.pdf"
+  },
+  {
+   "title": "Quick-Step three-strip parquet 2200 x 190 mm: technical sheet with jatoba (March 2021)",
+   "url": "https://pavimentosarquiservi.com/doc_pdf/prod/28436_ficha_tecnica_jatoba_satinado_natur_3l.pdf"
+  },
+  {
+   "title": "iTeh Standards: SIST EN 13226:2025, solid parquet elements (summary and public preview)",
+   "url": "https://standards.iteh.ai/catalog/standards/sist/e81be43b-4efc-4cb4-8f33-78af7d8be0a4/sist-en-13226-2025"
+  },
+  {
+   "title": "US Fish and Wildlife Service: letter on CITES CoP19 timber listings (January 2023)",
+   "url": "https://www.fws.gov/sites/default/files/documents/CoP19%20timber%20outcomes%20importer%20ltr%20FIN.pdf"
+  },
+  {
+   "title": "AdvantageLumber: Brazilian cherry (jatoba) flooring prices (read December 2026)",
+   "url": "https://www.advantagelumber.com/flooring/jatoba-wood-flooring.html"
+  },
+  {
+   "title": "GD Holz, Merkblattreihe Holzarten, sheet 033: Merbau",
+   "url": "https://www.gdholz.net/services/files/holzarten-merkblaetter/033_Merbau.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 16-28 February 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8725&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 August 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_August_2026.pdf"
+  },
+  {
+   "title": "J. Gibson McIlvain: The best tropical hardwood for a curved deck, with a species table on bending (2026)",
+   "url": "https://blog.mcilvain.com/best-tropical-hardwood-curved-deck-steam-bent-kerfed.html"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1-15 July 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_July_2026.pdf"
+  },
+  {
+   "title": "The Wood Database: Merbau",
+   "url": "https://www.wood-database.com/merbau/"
+  },
+  {
+   "title": "Holz Sp. z o.o.: technical data sheet, three-layer plank 14 x 194 x 2230 mm (February 2023)",
+   "url": "https://www.sentinel-holding.eu/Kunden/Holz%20Sp.%20z%20o.o/Holzfloors%20Landhausdiele%3B%20Fischgrat%20und%20Chevron/Technical%20data%20sheet%2014x194x2230%20mm%20-%2001.02.2023.pdf"
+  },
+  {
+   "title": "Centrum Hout / Het Houtblad: Bomen over Braziliaanse houtsoorten 2 (December 2005)",
+   "url": "https://www.houtdatabase.nl/bomen_over/2005-8_Bomen_over_Braziliaanse_houtsoorten_2.pdf",
+   "lang": "nl"
+  },
+  {
+   "title": "ITTO Lesser Used Species: Jatoba (Hymenaea parvifolia)",
+   "url": "https://www.tropicaltimber.info/specie/jatoba-hymenaea-parvifolia/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff (TARIC data) for heading 4407, as published by HMRC for Northern Ireland, read 23 December 2026",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

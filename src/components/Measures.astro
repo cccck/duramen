@@ -1,0 +1,65 @@
+---
+import Rug from './Rug.astro';
+import Steps from './Steps.astro';
+import { num, t, type Lang, type UiKey } from '../lib/i18n.ts';
+import { getWoods, type Wood } from '../lib/data.ts';
+import { durabilityIsEstimate } from '../lib/tech.ts';
+
+interface Props { lang: Lang; wood: Wood }
+const { lang, wood } = Astro.props;
+const all = getWoods();
+const place = (read: (w: Wood) => number | null) => {
+  const values = all.map(read).filter((v): v is number => v !== null).sort((a, b) => b - a);
+  return t(lang, 'wood.rank', { n: values.indexOf(read(wood)!) + 1, total: values.length });
+};
+const ends = (read: (w: Wood) => number | null) => {
+  const known = all.filter((w) => read(w) !== null).sort((a, b) => read(a)! - read(b)!);
+  return { min: known[0].names[lang], max: known.at(-1)!.names[lang] };
+};
+const density = (w: Wood) => w.density.typical;
+const janka = (w: Wood) => w.janka;
+const rated = (['stability', 'workability'] as const).map((p) => ({ p, value: wood[p] }));
+---
+<dl class="measures">
+  <div>
+    <dt>{t(lang, 'prop.density')}</dt>
+    {density(wood) === null ? <dd class="none">{t(lang, 'prop.unknown')}</dd> : (
+      <dd><strong>{num(lang, density(wood)!)}</strong> kg/m³ <Rug values={all.map(density)} value={density(wood)} label={place(density)} {...ends(density)} /></dd>
+    )}
+  </div>
+  <div>
+    <dt>{t(lang, 'prop.janka')}</dt>
+    {janka(wood) === null ? <dd class="none">{t(lang, 'prop.unknown')}</dd> : (
+      <dd><strong>{num(lang, janka(wood)!)}</strong> N <Rug values={all.map(janka)} value={janka(wood)} label={place(janka)} {...ends(janka)} /></dd>
+    )}
+  </div>
+  <div>
+    <dt>{t(lang, 'prop.durability')}</dt>
+    {wood.durability === null ? <dd class="none">{t(lang, 'prop.unknown')}</dd> : (
+      <dd><strong>{t(lang, `durability.${Math.round(wood.durability)}` as UiKey)}</strong><Steps value={6 - Math.round(wood.durability)} label={`EN 350: ${wood.durability}`} />{durabilityIsEstimate(wood) && <span class="note">{t(lang, 'durability.estimate')}</span>}</dd>
+    )}
+  </div>
+  {rated.map(({ p, value }) => (
+    <div>
+      <dt>{t(lang, `prop.${p}`)}</dt>
+      {value === null ? <dd class="none">{t(lang, 'prop.unknown')}</dd> : <dd><strong>{t(lang, `rating.${value}` as UiKey)}</strong><Steps value={value} label={`${value}/5`} /></dd>}
+    </div>
+  ))}
+  <div>
+    <dt>{t(lang, 'prop.price')}</dt>
+    <dd><strong>{t(lang, `price.${wood.price.band}` as UiKey)}</strong><Steps value={wood.price.band} label={`${wood.price.band}/5`} /></dd>
+  </div>
+</dl>
+<style>
+  .measures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(9.5rem, 100%), 1fr)); gap: 1.75rem 1.5rem; }
+  /* Six figures: two rows of three, then all in one row, never four and two. */
+  @media (min-width: 40rem) { .measures { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2.5rem; } }
+  @media (min-width: 76rem) { .measures { grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: 1.75rem; } }
+  dt { font-size: 0.875rem; color: var(--ink-2); }
+  dd { display: grid; gap: 0.5rem; margin-top: 0.2rem; }
+  dd:has(.rug) { display: block; }
+  dd :global(.rug) { margin-top: 0.6rem; }
+  strong { font: 700 1.5rem/1.1 var(--sans); letter-spacing: -0.015em; }
+  .none { color: var(--ink-3); }
+  .note { font-size: 0.8125rem; line-height: 1.3; color: var(--ink-2); }
+</style>

@@ -1,0 +1,225 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.65,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 113.1,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 10.93,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 63.9,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 8780,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 9.8,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   1
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "checks",
+   "end-splits"
+  ],
+  "schedule": null,
+  "s": [
+   1,
+   3,
+   4,
+   18
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   1,
+   3,
+   8,
+   17,
+   24
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Cordia dodecandra entró en la lista de maderas tropicales del SA con la edición de 2026.",
+   "en": "Cordia dodecandra joined the HS list of tropical woods only in the 2026 edition.",
+   "cs": "Cordia dodecandra je na seznamu tropických dřevin HS až od vydání z roku 2026."
+  },
+  "s": [
+   26,
+   27,
+   28
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Ziricote",
+   "url": "https://www.wood-database.com/ziricote/"
+  },
+  {
+   "title": "Rainforest Alliance: FORESCOM case study, lesser-known species of the Maya Biosphere Reserve",
+   "url": "https://www.rainforest-alliance.org/wp-content/uploads/2021/07/forescom-case-study.pdf"
+  },
+  {
+   "title": "Fritz Kohl (veneer maker, Germany): Ziricote",
+   "url": "https://fritz-kohl.de/furnier/ziricote/"
+  },
+  {
+   "title": "Rare Woods USA: Ziricote, single boards and prices (December 2026)",
+   "url": "https://www.rarewoodsusa.com/species/ziricote/"
+  },
+  {
+   "title": "Rare Woods USA: Grading system",
+   "url": "https://www.rarewoodsusa.com/grading-system/"
+  },
+  {
+   "title": "Timberline (UK): Exotic hardwood catalogue 2025",
+   "url": "https://www.exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Hearne Hardwoods: Price list",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Rivolta (Italy): Catalogue 2023, wood for instruments",
+   "url": "https://riwoods.com/img/cms/Cataloghi/ing-2023.pdf"
+  },
+  {
+   "title": "Gilmer Wood Company: Ziricote stock",
+   "url": "https://www.gilmerwood.com/search/results?q=ziricote"
+  },
+  {
+   "title": "Eurotechni (France): Natural wood for knife handles",
+   "url": "https://www.eurotechni.com/fr/76--bois?resultsPerPage=99"
+  },
+  {
+   "title": "Rare Woods South Africa: Price list, 21 April 2026",
+   "url": "https://www.rarewoods.co.za/wp-content/uploads/2026/04/Yellow-list-21-April-2026.pdf"
+  },
+  {
+   "title": "Fritz Kollitz (Germany): Price list for acoustic guitar wood 2025",
+   "url": "https://www.kollitz.de/produkte/PDF/Preisliste-Akustik-Tonholz-2025.pdf?m=1758701770&"
+  },
+  {
+   "title": "Growth of siricote plantations at Xmatkuil, Yucatan (Madera y Bosques, 2015)",
+   "url": "https://www.redalyc.org/pdf/617/61743002003.pdf"
+  },
+  {
+   "title": "Izabal Wood Company (Guatemala): Tonewoods",
+   "url": "https://izabalwood.com/tonewoods/"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383: annexes of the EU wildlife trade regulation (CITES lists)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Forest Trends: Timber Legality Risk Dashboard, Mexico (2021)",
+   "url": "https://www.forest-trends.org/wp-content/uploads/2022/01/Mexico-Timber-Legality-Risk-Dashboard-IDAT-Risk.pdf"
+  },
+  {
+   "title": "The Wood Database: Finishing exotic and tropical hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "ExoticScales: Drying guide for knife handle wood",
+   "url": "https://exoticscales.com/drying-guide/"
+  },
+  {
+   "title": "Young Cordia dodecandra in forest plots, Yucatan (Revista Mexicana de Biodiversidad, 2014)",
+   "url": "https://www.redalyc.org/pdf/425/42531364036.pdf"
+  },
+  {
+   "title": "The Wood Database: English walnut (European walnut)",
+   "url": "https://www.wood-database.com/english-walnut/"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2025/1093: EUDR country risk list",
+   "url": "https://www.boe.es/doue/2025/1093/L00001-00003.pdf"
+  },
+  {
+   "title": "The Wood Database: Bocote",
+   "url": "https://www.wood-database.com/bocote/"
+  },
+  {
+   "title": "Commercial timbers (Richter & Dallwitz): Cordia alliodora",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/borcoall.htm"
+  },
+  {
+   "title": "The Wood Database: Gluing oily tropical hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "UK Integrated Online Tariff, headings 4407 and 4408 (December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

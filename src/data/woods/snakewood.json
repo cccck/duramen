@@ -1,0 +1,101 @@
+{
+ "id": "snakewood",
+ "family": "Moraceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "letterwood",
+  "amourette",
+  "lettre mouchetée",
+  "bois de lettres",
+  "Schlangenholz",
+  "Buchstabenholz",
+  "Madera de serpiente"
+ ],
+ "countries": [
+  "SR",
+  "GY",
+  "GF",
+  "BR",
+  "VE",
+  "PE",
+  "TT",
+  "MX"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 1050,
+  "max": 1400,
+  "typical": 1210
+ },
+ "janka": 16900,
+ "durability": 1,
+ "stability": 2,
+ "workability": 1,
+ "shrinkage": {
+  "radial": 4.7,
+  "tangential": 6.0
+ },
+ "uses": [
+  "musical-instruments",
+  "turning",
+  "knife-handles",
+  "inlay",
+  "small-objects",
+  "veneer"
+ ],
+ "hex": [
+  "#7c3a22",
+  "#2e1510",
+  "#a35a35"
+ ],
+ "related": [
+  "pernambuco",
+  "kingwood",
+  "lignum-vitae",
+  "amboyna"
+ ],
+ "price": {
+  "band": 5,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   300,
+   300
+  ],
+  "usdKg": [
+   62,
+   68
+  ]
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2019,
+  "risk": 2
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Snakewood",
+   "url": "https://www.wood-database.com/snakewood/"
+  },
+  {
+   "title": "Richter & Dallwitz: Brosimum guianense",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/morbrgui.htm"
+  },
+  {
+   "title": "John Basford: Seeing the wood for the trees, bow wood",
+   "url": "https://timtoftviolins.com/seeing-the-wood-for-the-trees-bow-wood/"
+  },
+  {
+   "title": "Wikipedia: Brosimum guianense",
+   "url": "https://en.wikipedia.org/wiki/Brosimum_guianense"
+  },
+  {
+   "title": "Rare Woods USA: half logs, prices",
+   "url": "https://www.rarewoodsusa.com/product-species/individual-pieces/half-logs/"
+  },
+  {
+   "title": "Gilmer Wood: snakewood, pieces and prices, December 2026",
+   "url": "https://www.gilmerwood.com/search/results?utf8=%E2%9C%93&q=snakewood"
+  }
+ ]
+}

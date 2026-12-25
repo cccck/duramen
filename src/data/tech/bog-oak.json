@@ -1,0 +1,285 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.53,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 101.3,
+   "s": [
+    3
+   ]
+  },
+  "crushing_mpa": {
+   "v": 49,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 2500,
+   "s": [
+    2
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 7.7,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 12.4,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 19.7,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": 1,
+  "s": [
+   4
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "very-slow",
+  "risks": [
+   "checks",
+   "end-splits",
+   "collapse",
+   "warp",
+   "case-hardening"
+  ],
+  "schedule": null,
+  "s": [
+   5,
+   6,
+   19,
+   22,
+   24
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": null,
+  "s": [
+   2,
+   3,
+   4,
+   5,
+   8,
+   10,
+   15,
+   17,
+   20,
+   21,
+   22,
+   24,
+   25,
+   26,
+   27
+  ]
+ },
+ "hs": {
+  "logs": "4403.91",
+  "sawn": "4407.91",
+  "veneer": "4408.90",
+  "note": {
+   "es": "El código sigue al género Quercus; no encontramos ninguna resolución sobre roble subfósil.",
+   "en": "The code follows the genus Quercus; we found no ruling on subfossil oak.",
+   "cs": "Kód se řídí rodem Quercus; rozhodnutí o subfosilním dubu jsme nenašli."
+  },
+  "s": [
+   39,
+   40,
+   41
+  ],
+  "euDuty": [
+   0,
+   0,
+   0
+  ]
+ },
+ "sources": [
+  {
+   "title": "Applied Sciences 14(8):3294, 2024: Subfossil oak wood, physical and mechanical properties (three Romanian river trunks)",
+   "url": "https://www.mdpi.com/2076-3417/14/8/3294"
+  },
+  {
+   "title": "Kolar and Rybnicek, Mendel University Brno, 2010: Physical and mechanical properties of subfossil oak wood",
+   "url": "https://acta.mendelu.cz/pdfs/acu/2010/04/12.pdf"
+  },
+  {
+   "title": "Sinkovic et al., 2009: Physical and mechanical properties of subfossil oak (abonos), northern Bosnia (Croatian, English summary)",
+   "url": "https://hrcak.srce.hr/file/69793"
+  },
+  {
+   "title": "Baar, Paschova et al., Holzforschung 74, 2020: Natural durability of subfossil oak (abstract, Czech research database)",
+   "url": "https://starfos.tacr.cz/en/vysledky-vyzkumu/RIV%2F62156489%3A43410%2F20%3A43916300"
+  },
+  {
+   "title": "Veizovic et al., University of Belgrade, 2018: Drying quality and colour of subfossil oak from central Serbia",
+   "url": "https://doiserbia.nb.rs/img/doi/0353-4537/2018/0353-45371817157V.pdf"
+  },
+  {
+   "title": "Shamaev et al., Journal of Physics: Conf. Series 2388, 2022: Microwave drying of bog oak",
+   "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2388/1/012086"
+  },
+  {
+   "title": "Applied Sciences 12(4):1814, 2022: Influence of ageing on abrasion volume loss of subfossil oak (Sava river)",
+   "url": "https://www.mdpi.com/2076-3417/12/4/1814"
+  },
+  {
+   "title": "Materials 16(1):432, 2023: Wear of subfossil elm and oak",
+   "url": "https://www.mdpi.com/1996-1944/16/1/432"
+  },
+  {
+   "title": "Ziva 3/2024: Oak tree rings through time, Czech Republic (Czech)",
+   "url": "https://ziva.avcr.cz/files/ziva/pdf/letokruhy-dubu-jako-rez-casem-iii-ceska-republika.pdf"
+  },
+  {
+   "title": "The Wood Database: Bog oak, with readers' comments",
+   "url": "https://www.wood-database.com/bog-oak/"
+  },
+  {
+   "title": "The Wood Database: English oak",
+   "url": "https://www.wood-database.com/english-oak/"
+  },
+  {
+   "title": "Timberline Exotic Hardwoods (England): catalogue and price list, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Timberline: Bog oak guitar fingerboard, grades and sizes",
+   "url": "https://shop.exotichardwoods.co.uk/bog-oak-guitar-fingerboard-standard-grade-aaa.html"
+  },
+  {
+   "title": "Timberline: Pen blanks, retail prices, October 2025",
+   "url": "https://www.exotichardwoods.co.uk/docs/Timberline-2025-Pen-Blanks.pdf"
+  },
+  {
+   "title": "Rare Woods USA: Bog oak",
+   "url": "https://www.rarewoodsusa.com/species/oak-bog/"
+  },
+  {
+   "title": "Rare Woods USA: price list, 2 June 2021",
+   "url": "https://www.rarewoodsusa.com/wp-content/uploads/2021/06/wood_06_02_2021.pdf"
+  },
+  {
+   "title": "Eurotechni (France): stabilised bog oak blocks",
+   "url": "https://www.eurotechni.com/gb/stabilized/933-stabilized-bog-oak-wood-blocks.html"
+  },
+  {
+   "title": "Couteaux Morta (Brière, France): What is morta",
+   "url": "https://www.couteaux-morta.com/en/what-is-morta-wood/"
+  },
+  {
+   "title": "The Fenland Black Oak Project: Our story",
+   "url": "https://www.thefenlandblackoakproject.co.uk/our-story"
+  },
+  {
+   "title": "The Fenland Black Oak Project: Black oak",
+   "url": "https://www.thefenlandblackoakproject.co.uk/black-oak"
+  },
+  {
+   "title": "David Barron Furniture, 2017: Bog oak at a specialist sawmill in England",
+   "url": "https://davidbarronfurniture.blogspot.com/2017/09/amazing-bog-oak-at-ews.html?m=1"
+  },
+  {
+   "title": "Silverlining Furniture (Wales): Buried bog oak",
+   "url": "https://silverlining-furniture.squarespace.com/blog/the-magic-of-materials-buried-bog-oak"
+  },
+  {
+   "title": "The History Blog, 2012: A 5,000-year-old oak from the Fens",
+   "url": "https://www.thehistoryblog.com/archives/20209"
+  },
+  {
+   "title": "Arbtalk forum (UK): millers on sawing and drying bog oak",
+   "url": "https://arbtalk.co.uk/forums/topic/105068-bog-oak"
+  },
+  {
+   "title": "Pfeifen-Shop Online (Germany): Bog oak in pipe making",
+   "url": "https://www.pfeifen-shop-online.de/en/Service/Wiki/Bog-Oak-In-Pipe-Making"
+  },
+  {
+   "title": "M. Bohlke Veneer (USA): Oak, bog, flat cut",
+   "url": "https://mbveneer.com/veneercatalogpage/oak-bog/"
+  },
+  {
+   "title": "M. Bohlke Veneer (USA): Oak, bog, V-tec quarter (reconstituted)",
+   "url": "https://mbveneer.com/veneercatalogpage/oak-bog-vtec-quarter/"
+  },
+  {
+   "title": "GHZ Cham (Germany): Fumed oak, properties (German)",
+   "url": "https://www.ghz-cham.de/files/downloads/R%C3%A4uchereiche.pdf"
+  },
+  {
+   "title": "money.pl, about 2017: Furniture from Polish black oak (Polish)",
+   "url": "https://www.money.pl/gospodarka/wiadomosci/artykul/meble-czarny-dab-polski-heban,35,0,2367267.html"
+  },
+  {
+   "title": "CzechCrunch, 2025: The subfossil trees found instead of a biogas plant (Czech)",
+   "url": "https://cc.cz/chteli-bioplynku-misto-ni-narazili-na-cernocerne-subfosilni-stromy-jejich-hodnota-je-milionova/"
+  },
+  {
+   "title": "Newstream, August 2026: The Expo forest returns to Czechia (Czech)",
+   "url": "https://www.newstream.cz/enjoy/poklad-z-expa-miri-zpet-do-ceska-les-civilizaci-muze-mit-cenu-1-1-miliardy"
+  },
+  {
+   "title": "TradeIndia: offer of bog oak logs from Kyiv (undated)",
+   "url": "https://www.tradeindia.com/products/bog-oak-4504235.html"
+  },
+  {
+   "title": "University of Groningen, Centre for Isotope Research: prices and turnaround 2026",
+   "url": "https://www.rug.nl/research/centre-for-isotope-research/customers/turnaround-time-prices?lang=en"
+  },
+  {
+   "title": "University of Oxford, Radiocarbon Accelerator Unit: prices",
+   "url": "https://radiocarbon.arch.ox.ac.uk/node/684276"
+  },
+  {
+   "title": "University of Glasgow, SUERC radiocarbon laboratory: costs, 2026",
+   "url": "https://www.gla.ac.uk/research/az/suerc/c14/costs/"
+  },
+  {
+   "title": "Regulation (EU) 2026/1383, wildlife trade annexes (Spanish official text, BOE)",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2019/2072, consolidated text of 15 October 2026, Annex VII point 111",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2072-20261015"
+  },
+  {
+   "title": "European Commission: EUDR roles and responsibilities (December 2026)",
+   "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation/eudr-roles-and-responsibilities_en"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

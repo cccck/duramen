@@ -1,0 +1,276 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.38,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 70.8,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 9.12,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 40.4,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 8.3,
+   "s": [
+    2
+   ]
+  },
+  "janka_n": {
+   "v": 2670,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.1,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 6.2,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 10.2,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.19,
+   "s": [
+    3
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.25,
+   "s": [
+    3
+   ]
+  },
+  "fsp_pct": {
+   "v": 29,
+   "s": [
+    4
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   2,
+   2
+  ],
+  "termites": "M",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 2,
+  "useClass": 3,
+  "s": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D18",
+   "grade": "NF B 52-001-1",
+   "s": [
+    4
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "collapse",
+   "resin",
+   "end-splits",
+   "stain"
+  ],
+  "schedule": "CIRAD 4 (55 °C / 82 % → 65 °C / 24 %)",
+  "s": [
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "machining": {
+  "blunting": "moderate",
+  "silicaPct": null,
+  "bending": "moderate",
+  "gluing": "good",
+  "s": [
+   1,
+   3,
+   4,
+   6,
+   7,
+   11,
+   12
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Cedro de nombre, frondosa por código: no va con las coníferas.",
+   "en": "Cedar by name, hardwood by code: it does not go with the softwoods.",
+   "cs": "Jménem cedr, kódem listnáč: mezi jehličnany nepatří."
+  },
+  "s": [
+   27,
+   28,
+   29
+  ],
+  "euDuty": [
+   0,
+   2,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Spanish cedar",
+   "url": "https://www.wood-database.com/spanish-cedar/"
+  },
+  {
+   "title": "J. Gibson McIlvain: Spanish cedar",
+   "url": "https://www.mcilvain.com/spanish-cedar/"
+  },
+  {
+   "title": "Houtvademecum / houtdatabase.nl: Cedrela (in Dutch)",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/219"
+  },
+  {
+   "title": "Tropical Timber Atlas (CIRAD, ATIBT, ITTO; Quae 2017)",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "ATIBT technical sheet 4: Timber durability (June 2025)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "PROTA: Cedrela odorata",
+   "url": "https://plantuse.plantnet.org/en/Cedrela_odorata_(PROTA)"
+  },
+  {
+   "title": "PROSEA: Cedrela",
+   "url": "https://plantuse.plantnet.org/en/Cedrela_(PROSEA)"
+  },
+  {
+   "title": "Teknos UK: Moisture content and machining tolerances (joinery)",
+   "url": "https://www.teknos.com/globalassets/teknos.uk/industry/industrial-wood/technical-manual/application-guidelines/moisture-content--machining-tolerances.pdf"
+  },
+  {
+   "title": "ATIBT Pamphlet 4: Wood moisture content and drying levels (November 2023)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/Contrats-et-usages-Bois-tropicaux/PAMPHLET-4-WOOD-MOISTURE-CONTENT-AND-DRYING-LEVELS.pdf"
+  },
+  {
+   "title": "J. Gibson McIlvain: Sapele",
+   "url": "https://www.mcilvain.com/sapele/"
+  },
+  {
+   "title": "Fine Woodworking: Dealing with sappy Spanish cedar",
+   "url": "https://www.finewoodworking.com/2008/05/01/dealing-with-sappy-spanish-cedar"
+  },
+  {
+   "title": "Commercial timbers (Richter and Dallwitz): Cedrela odorata",
+   "url": "https://www.delta-intkey.com/wood/en/www/melceodo.htm"
+  },
+  {
+   "title": "NHLA rulebook 2019, as handed out by the US distributor HDI (now ADENTRA)",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "The Wood Database: Honduran mahogany",
+   "url": "https://www.wood-database.com/honduran-mahogany/"
+  },
+  {
+   "title": "The Wood Database: Sapele",
+   "url": "https://www.wood-database.com/sapele/"
+  },
+  {
+   "title": "The Wood Database: Okoume",
+   "url": "https://www.wood-database.com/okoume/"
+  },
+  {
+   "title": "Houtvademecum / houtdatabase.nl: Sapeli (in Dutch)",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/283"
+  },
+  {
+   "title": "Houtvademecum / houtdatabase.nl: Iroko (in Dutch)",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/115"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, EU wildlife trade annexes",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Species+: Cedrela odorata, listings and quotas",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/23525/legal"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:10, 16-31 May 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=202419&no=1"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report 30:1, 1-15 January 2026",
+   "url": "https://www.itto.int/direct/topics/topics_pdf_download/topics_id=8679&no=1"
+  },
+  {
+   "title": "ADENTRA Imports: stock list, May 2026",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1706719823/ADENTRA_Imports/Documents/Stock_Lists/ADENTRA_Imports_Current_Stock_List.pdf"
+  },
+  {
+   "title": "Ayarkwa, Owusu, Appiah: Steam bending qualities of eight timber species of Ghana (Ghana Journal of Forestry 27, 2011)",
+   "url": "https://www.fornis.net/sites/default/files/documents/bending_property.pdf"
+  },
+  {
+   "title": "UK Integrated Online Tariff: heading 4407, sawn wood",
+   "url": "https://www.trade-tariff.service.gov.uk/headings/4407"
+  },
+  {
+   "title": "The Wood Database: Western red cedar",
+   "url": "https://www.wood-database.com/western-red-cedar/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

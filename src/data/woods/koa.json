@@ -1,0 +1,90 @@
+{
+ "id": "koa",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Hawaiian koa",
+  "Koa hawaiana",
+  "Curly koa",
+  "Havajská koa"
+ ],
+ "countries": [
+  "US"
+ ],
+ "plantations": [],
+ "density": {
+  "min": null,
+  "max": null,
+  "typical": 610
+ },
+ "janka": 5180,
+ "durability": 5,
+ "stability": 4,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 5.5,
+  "tangential": 6.2
+ },
+ "uses": [
+  "musical-instruments",
+  "furniture",
+  "veneer",
+  "turning",
+  "small-objects",
+  "boatbuilding",
+  "interior-panelling",
+  "sports"
+ ],
+ "hex": [
+  "#b5773f",
+  "#8f5228",
+  "#d2a064"
+ ],
+ "related": [
+  "black-walnut",
+  "mahogany",
+  "hard-maple",
+  "ziricote"
+ ],
+ "price": {
+  "band": 4,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   42,
+   125
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2012,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: koa",
+   "url": "https://www.wood-database.com/koa/"
+  },
+  {
+   "title": "Hawaii Business: koa",
+   "url": "https://www.hawaiibusiness.com/koa/"
+  },
+  {
+   "title": "Forest Products Journal: koa lumber values",
+   "url": "https://fpj.kglmeridian.com/view/journals/fpro/67/7-8/article-p416.xml"
+  },
+  {
+   "title": "Taylor Guitars: Seeding Koa's Future",
+   "url": "https://woodandsteel.taylorguitars.com/issue/2022-issue-2/feature-story/seeding-koas-future/"
+  },
+  {
+   "title": "Honolulu Star-Bulletin: fine for illegal koa cutting",
+   "url": "https://archives.starbulletin.com/2004/01/10/news/story14.html"
+  },
+  {
+   "title": "Wikipedia: Acacia koa",
+   "url": "https://en.wikipedia.org/wiki/Acacia_koa"
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.6,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 102.3,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 12.15,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 50.8,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 5990,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 34,
+   "s": [
+    5
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 5.6,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 10.5,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 16.3,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.18,
+   "s": [
+    2
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.37,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   2,
+   3
+  ],
+  "termites": "M",
+  "borers": null,
+  "treatHeart": 4,
+  "treatSap": 2,
+  "useClass": 3,
+  "s": [
+   2,
+   4,
+   6,
+   7,
+   8,
+   11
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D50",
+   "grade": "BS 5756 TH1",
+   "s": [
+    4
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "honeycomb",
+   "stain",
+   "warp"
+  ],
+  "schedule": "US T3-C2 (4/4), T3-C1 (6/4–8/4)",
+  "s": [
+   3,
+   9,
+   11,
+   12,
+   13,
+   14,
+   29,
+   30
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": "very-good",
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   11
+  ]
+ },
+ "hs": {
+  "logs": "4403.91",
+  "sawn": "4407.91",
+  "veneer": "4408.90",
+  "note": {
+   "es": "Todos los Quercus comparten código: blanco, rojo y europeo.",
+   "en": "All Quercus share the code: white, red and European.",
+   "cs": "Všechny duby mají stejný kód: bílý, červený i evropský."
+  },
+  "s": [
+   35,
+   36,
+   37
+  ],
+  "euDuty": [
+   0,
+   0,
+   0
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: White oak (Quercus alba)",
+   "url": "https://www.wood-database.com/white-oak/"
+  },
+  {
+   "title": "WoodSolutions (Australia): Oak, American white",
+   "url": "https://www.woodsolutions.com.au/wood-species/hardwood/oak-american-white"
+  },
+  {
+   "title": "AHEC: American white oak",
+   "url": "https://americanhardwood.org/en/node/21"
+  },
+  {
+   "title": "AHEC: Structural design in American hardwoods (BRE test values)",
+   "url": "https://americanhardwood.org/sites/default/files/publications/download/2017-04/AHEC%20Structural%20Guide.pdf"
+  },
+  {
+   "title": "Teknos / Thünen Institute: Datasheet white oak (European and American white oaks together)",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_white-oak_03_en.pdf"
+  },
+  {
+   "title": "Teknos / Thünen Institute: White oak, earlier edition with recommended uses and EN 13556 codes",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/brochures/wood-brochures/wood-tds/white-oak_02_en.pdf"
+  },
+  {
+   "title": "Houtdatabase (Houtvademecum): Eiken, Amerikaans wit",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/228"
+  },
+  {
+   "title": "ATIBT 2025: Technical sheet 4, Timber durability (after EN 350)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/publications-bois-tropical/4-TIMBER-DURABILITY-2025_EN_2025.pdf"
+  },
+  {
+   "title": "NHLA: Rules for the measurement and inspection of hardwood lumber (2019 edition)",
+   "url": "https://res.cloudinary.com/hdi/image/upload/v1621251944/Suppliers/Guides/NHLA_Grading_Rulebook_2019.pdf"
+  },
+  {
+   "title": "AHEC: The illustrated guide to American hardwood lumber grades",
+   "url": "https://www.americanhardwood.org/sites/default/files/publications/download/2017-10/AHEC%20Grading%20Guide_AW_pages_0.pdf"
+  },
+  {
+   "title": "Purdue Extension FNR-292-W: White oak",
+   "url": "https://www.extension.purdue.edu/extmedia/FNR/FNR-292-W.pdf"
+  },
+  {
+   "title": "University of Wisconsin, Wengert 1996: Kiln schedules (FEM 80)",
+   "url": "https://forestry.extension.wisc.edu/files/2023/05/fem_080.pdf"
+  },
+  {
+   "title": "SARAL (Romanian mill), 2026: Kiln drying vs air drying of hardwood",
+   "url": "https://saral.ro/en/blog/kiln-drying-vs-air-drying-hardwood/"
+  },
+  {
+   "title": "Ohio State University Extension F-73: Drying lumber",
+   "url": "https://ohioline.osu.edu/factsheet/f-73"
+  },
+  {
+   "title": "Carmona Uzcategui et al. 2020: Physical and mechanical properties of clear wood from red oak and white oak",
+   "url": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2020/05/BioRes_15_3_4960_Carmona_SN_Phys_Mechan_Properties_Clear_Wood_Red_Oak_White_Oak_17125_.pdf"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2026/826: oak and chestnut wood, two-lined chestnut borer",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/826/oj/eng"
+  },
+  {
+   "title": "Implementing Regulation (EU) 2019/2072, consolidated text of 15 October 2026 (Annex VII, points 90, 111 and 116)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02019R2072-20261015"
+  },
+  {
+   "title": "GHY International: New EU phytosanitary requirements for oak and chestnut wood",
+   "url": "https://www.ghy.com/trade-compliance/new-eu-phytosanitary-requirements-oak-chestnut-wood-exports/"
+  },
+  {
+   "title": "Fordaq, 23 October 2026: US hardwood sawn timber exports June to August 2026",
+   "url": "https://www.fordaq.com/news/Market_Analysis_US_hardwood_sawn_128770.html"
+  },
+  {
+   "title": "Miller Wood Trade Publications, December 2026: Uncharted territory, report by the director of AHEC",
+   "url": "https://millerwoodtradepub.com/uncharted-territory-hardwood-exports-in-a-chaotic-world/"
+  },
+  {
+   "title": "AHEC Greater China and Southeast Asia report, August 2026",
+   "url": "https://appalachianhardwood.org/wp-content/uploads/2026/09/China-SEAsia-August-2026.pdf"
+  },
+  {
+   "title": "Illinois Department of Natural Resources: National and regional markets, second quarter 2026",
+   "url": "https://dnr.illinois.gov/conservation/forestry/wooden-dollars/national-and-regional-markets.html"
+  },
+  {
+   "title": "Resmî Gazete (Türkiye), 6 May 2026: plant-health rules for imported wood, oak among it (in Turkish)",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260506-2.htm"
+  },
+  {
+   "title": "European Commission, 15 December 2026: EU deforestation law to apply from end of year",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+  },
+  {
+   "title": "Hearne Hardwoods: Price list, 3 November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Fordaq, 9 October 2026: NHLA convention, 151 US sawmill and yard closures",
+   "url": "https://www.fordaq.com/news/NHLA_Hardwood_Review_tracks_151_127643.html"
+  },
+  {
+   "title": "GD Holz, Holz vom Fach: Eiche (note on mineral streaks in American white oak)",
+   "url": "https://holzvomfach.de/fachwissen-holz/holz-abc/eiche/"
+  },
+  {
+   "title": "The Wood Database: Distinguishing red and white oak",
+   "url": "https://www.wood-database.com/wood-articles/distinguishing-red-oak-from-white-oak/"
+  },
+  {
+   "title": "Forestry Commission: Making the Grade (moisture ranges of EN 942)",
+   "url": "https://cdn.forestresearch.gov.uk/2005/01/fcms110.pdf"
+  },
+  {
+   "title": "LOBA: Fugen im Parkett (delivery moisture of parquet)",
+   "url": "https://www.loba.de/fileadmin/user_upload/Dateien_Tipps_Tricks/Tipps_Tricks_de_de/TTT_DE_Fugen_im_Parkett.pdf"
+  },
+  {
+   "title": "Whitmore's Timber: Visual strength grading to BS 5756",
+   "url": "https://whitmores.co.uk/services/visual-strength-grading/"
+  },
+  {
+   "title": "The Wood Database: Red oak",
+   "url": "https://www.wood-database.com/red-oak/"
+  },
+  {
+   "title": "Jessome 1977 (Forintek SP-514E): Strength and related properties of woods grown in Canada",
+   "url": "https://library.fpinnovations.ca/media/WP/E740.pdf"
+  },
+  {
+   "title": "ITTO Tropical Timber Market Report, 1 to 15 December 2026 (UK hardwood section after Timber Trades Journal)",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_December_2026.pdf"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

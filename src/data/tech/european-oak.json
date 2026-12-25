@@ -1,0 +1,357 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.55,
+   "s": [
+    5
+   ]
+  },
+  "mor_mpa": {
+   "v": 97,
+   "s": [
+    2,
+    3
+   ]
+  },
+  "moe_gpa": {
+   "v": 13.0,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 52,
+   "s": [
+    1
+   ]
+  },
+  "janka_n": {
+   "v": 4980,
+   "s": [
+    2
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 32,
+   "s": [
+    3
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 4.5,
+   "s": [
+    4
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 9.7,
+   "s": [
+    4
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 14.2,
+   "s": [
+    4
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.16,
+   "s": [
+    1
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.36,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   2,
+   4
+  ],
+  "termites": "M",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": 1,
+  "useClass": 3,
+  "s": [
+   1,
+   3,
+   6,
+   7,
+   8
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "D30",
+   "grade": "NF B 52-001-1, 1",
+   "s": [
+    9,
+    10
+   ]
+  },
+  {
+   "class": "D24",
+   "grade": "NF B 52-001-1, 2",
+   "s": [
+    9,
+    10
+   ]
+  },
+  {
+   "class": "D18",
+   "grade": "NF B 52-001-1, 3",
+   "s": [
+    9,
+    10
+   ]
+  },
+  {
+   "class": "D40",
+   "grade": "BS 5756 THA",
+   "s": [
+    11
+   ]
+  },
+  {
+   "class": "D30",
+   "grade": "BS 5756 THB",
+   "s": [
+    11
+   ]
+  },
+  {
+   "class": "D24",
+   "grade": "BS 5756 TH2",
+   "s": [
+    11
+   ]
+  },
+  {
+   "class": "D30",
+   "grade": "DIN 4074-5 LS10",
+   "s": [
+    12
+   ]
+  },
+  {
+   "class": "C24",
+   "grade": "NEN 5493",
+   "s": [
+    8
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "honeycomb",
+   "collapse",
+   "stain",
+   "warp"
+  ],
+  "schedule": "Quercus alba: US T3-C2 (25 mm)",
+  "s": [
+   1,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": "good",
+  "gluing": "good",
+  "s": [
+   1,
+   2,
+   8,
+   14,
+   21,
+   22
+  ]
+ },
+ "hs": {
+  "logs": "4403.91",
+  "sawn": "4407.91",
+  "veneer": "4408.90",
+  "note": {
+   "es": "Todos los Quercus comparten código: europeo, blanco y rojo. Tablilla machihembrada: 4409.29.",
+   "en": "All Quercus share the code: European, white and red. Tongued and grooved strips: 4409.29.",
+   "cs": "Všechny duby mají stejný kód: evropský, bílý i červený. Vlysy na pero a drážku: 4409.29."
+  },
+  "s": [
+   34,
+   35,
+   36
+  ],
+  "euDuty": [
+   0,
+   0,
+   0
+  ]
+ },
+ "sources": [
+  {
+   "title": "LWF Wissen 75: Das Holz der Eiche (values after DIN 68364 and DIN 68100)",
+   "url": "https://lfl.bayern.de/mam/cms04/forsttechnik-holz/dateien/w75_das_holz_der_eiche-eigenschaften_und_verwendung_bf_gesch.pdf"
+  },
+  {
+   "title": "The Wood Database: English oak (Quercus robur)",
+   "url": "https://www.wood-database.com/english-oak/"
+  },
+  {
+   "title": "French Timber: Oak",
+   "url": "https://www.frenchtimber.com/en/french-species/oak/"
+  },
+  {
+   "title": "The Wood Database: Sessile oak (Quercus petraea)",
+   "url": "https://www.wood-database.com/sessile-oak/"
+  },
+  {
+   "title": "Ninane et al. 2021: Properties of heat-treated oak, ash and beech (untreated controls from Belgium)",
+   "url": "https://popups.uliege.be/1780-4507/index.php?id=19050"
+  },
+  {
+   "title": "France Bois Forêt / FNB 2018: natural durability after NF EN 350 (sheet C3)",
+   "url": "https://franceboisforet.fr/wp-content/uploads/2024/04/fiches-C3-LDDBNC_4-pages_2018.pdf"
+  },
+  {
+   "title": "Swedish Wood: Durability and resistance (SS-EN 350)",
+   "url": "https://www.swedishwood.com/wood-facts/about-wood/from-log-to-plank/durability-and-resistance/"
+  },
+  {
+   "title": "Houtdatabase (Houtvademecum): Eiken, Europees",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/24"
+  },
+  {
+   "title": "CEN/TC 124 list of visual grade assignments, 6 May 2024 (Edinburgh Napier University)",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2024/05/AGR-VISUAL-2024-05-06.pdf"
+  },
+  {
+   "title": "French Timber / APECF: Oak grading guide (EN 975-1, NF B 52-001)",
+   "url": "https://www.frenchtimber.com/wp-content/uploads/2025/05/Oak-Grading-UK-WEB.pdf"
+  },
+  {
+   "title": "Whitmore's Timber: Visual strength grading to BS 5756",
+   "url": "https://whitmores.co.uk/services/visual-strength-grading/"
+  },
+  {
+   "title": "LWF aktuell 77: Esche für tragende Verwendungen (table of hardwood strength classes after DIN 4074-5)",
+   "url": "https://lfl.bayern.de/mam/cms04/forsttechnik/dateien/a77-esche-fuer-tragende-verwendungen.pdf"
+  },
+  {
+   "title": "SARAL (Romanian mill), 2026: Kiln drying vs air drying of hardwood",
+   "url": "https://saral.ro/en/blog/kiln-drying-vs-air-drying-hardwood/"
+  },
+  {
+   "title": "BOISmag / France Bois Forêt: Le chêne",
+   "url": "https://biblio-bois.info/wp-content/uploads/2015/10/127_LE-CHENE_BD.pdf",
+   "lang": "fr"
+  },
+  {
+   "title": "University of Wisconsin, Wengert 1996: Kiln schedules (FEM 80)",
+   "url": "https://forestry.extension.wisc.edu/files/2023/05/fem_080.pdf"
+  },
+  {
+   "title": "Forestry Commission: Making the Grade, a guide to appearance grading of UK grown hardwood (EN 975-1, EN 1313-2, EN 942)",
+   "url": "https://cdn.forestresearch.gov.uk/2005/01/fcms110.pdf"
+  },
+  {
+   "title": "LOBA: Fugen im Parkett (joints in wood floors)",
+   "url": "https://www.loba.de/fileadmin/user_upload/Dateien_Tipps_Tricks/Tipps_Tricks_de_de/TTT_DE_Fugen_im_Parkett.pdf"
+  },
+  {
+   "title": "Holzforschung Austria 2018: Merkblatt Parkett auf Fußbodenheizung",
+   "url": "https://holzforschung.at/fileadmin/user_upload/Downloads/Broschueren/gratisdownloads/Merkblatt/HFA-Merkblatt-Fussbodenheizung-2018.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "BauNetz Wissen: Feuchtetechnische Eigenschaften von Holz (fibre saturation)",
+   "url": "https://www.baunetzwissen.de/holz/fachwissen/werkstoff-holz/feuchtetechnische-eigenschaften-von-holz-8620963",
+   "lang": "de"
+  },
+  {
+   "title": "Ohio State University Extension F-73: Drying lumber",
+   "url": "https://ohioline.osu.edu/factsheet/f-73"
+  },
+  {
+   "title": "Teknos / Thünen Institute: Datasheet oak",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_white-oak_03_en.pdf"
+  },
+  {
+   "title": "GD Holz, Holz vom Fach: Eiche",
+   "url": "https://holzvomfach.de/fachwissen-holz/holz-abc/eiche/",
+   "lang": "de"
+  },
+  {
+   "title": "French Timber 2016: Oak yield grading (QSR, QFR)",
+   "url": "https://www.frenchtimber.com/wp-content/uploads/2020/09/OAK-Yield-grading.pdf"
+  },
+  {
+   "title": "SARAL 2026: Hardwood lumber grades, EN 975 and NHLA",
+   "url": "https://saral.ro/en/blog/hardwood-lumber-grades-en-975-nhla-fas/"
+  },
+  {
+   "title": "French Timber: Beech",
+   "url": "https://www.frenchtimber.com/en/french-species/beech/"
+  },
+  {
+   "title": "Codifab / France Bois Forêt, February 2026: Oak and its natural features",
+   "url": "https://www.codifab.fr/uploads/media/6994231fcfb5e/bat-dsb-4-pages-chene-anglais-pdf-interactif-bd-120226.pdf"
+  },
+  {
+   "title": "Fordaq, 9 October 2026: EU hardwood log exports May to July 2026",
+   "url": "https://www.fordaq.com/news/Market_Analysis_EU_hardwood_log_127704.html"
+  },
+  {
+   "title": "Wood Central, 12 October 2026: China buys more of Europe's hardwood logs",
+   "url": "https://woodcentral.com.au/european-oak-log-exports-china/"
+  },
+  {
+   "title": "SARAL, 24 October 2026: Hardwood market and prices, oak and beech (Destatis, FAOSTAT)",
+   "url": "https://saral.ro/en/blog/hardwood-market-prices-oak-beech-2026/"
+  },
+  {
+   "title": "Lignum: Propriétés mécaniques du bois (ranges after Sell and Kropf 1990)",
+   "url": "https://www.lignum.ch/files/_migrated/content_uploads/Propri%c3%a9t%c3%a9s_m%c3%a9caniques_du_bois_01.pdf",
+   "lang": "fr"
+  },
+  {
+   "title": "Houtdatabase (Houtvademecum): Eiken, Europees, heavy sort",
+   "url": "https://www.houtdatabase.nl/?q=hout/bouw/25"
+  },
+  {
+   "title": "European Commission, 15 December 2026: EU deforestation law to apply from end of year",
+   "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+  },
+  {
+   "title": "GD Holz, Holz vom Fach: Edelkastanie (sweet chestnut)",
+   "url": "https://holzvomfach.de/fachwissen-holz/holz-abc/edelkastanie/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "black-cherry",
+ "family": "Rosaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Cerezo negro",
+  "American cherry",
+  "Cherry",
+  "Střemcha pozdní",
+  "Amerikanischer Kirschbaum",
+  "Merisier d'Amérique"
+ ],
+ "countries": [
+  "US",
+  "CA",
+  "MX",
+  "GT"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 520,
+  "max": 700,
+  "typical": 560
+ },
+ "janka": 4230,
+ "durability": 3,
+ "stability": 4,
+ "workability": 5,
+ "shrinkage": {
+  "radial": 3.7,
+  "tangential": 7.1
+ },
+ "uses": [
+  "furniture",
+  "joinery",
+  "veneer",
+  "interior-panelling",
+  "turning",
+  "musical-instruments",
+  "flooring",
+  "small-objects"
+ ],
+ "hex": [
+  "#d9a982",
+  "#b87850",
+  "#8c4a2f"
+ ],
+ "related": [
+  "black-walnut",
+  "hard-maple",
+  "mahogany",
+  "padauk"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   5.9,
+   14.75
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": null,
+  "iucn": "LC",
+  "iucnYear": 2018,
+  "risk": 1
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: black cherry",
+   "url": "https://www.wood-database.com/black-cherry/"
+  },
+  {
+   "title": "Penn State Extension: factors that influence timber prices",
+   "url": "https://extension.psu.edu/factors-that-influence-timber-prices"
+  },
+  {
+   "title": "Penn State Extension: timber market report, Q1 2026",
+   "url": "https://extension.psu.edu/pennsylvania-timber-market-report-first-quarter-2026"
+  },
+  {
+   "title": "Illinois DNR: international markets",
+   "url": "https://dnr.illinois.gov/conservation/forestry/wooden-dollars/international-markets.html"
+  },
+  {
+   "title": "WoodSolutions: American cherry",
+   "url": "https://www.woodsolutions.com.au/wood-species/hardwood/cherry-american"
+  },
+  {
+   "title": "Wikipedia (de): Kirschbaumholz (Prunus avium and P. serotina)",
+   "url": "https://de.wikipedia.org/wiki/Kirschbaumholz"
+  },
+  {
+   "title": "Fijnhout Drenthe: price list, 10 April 2026 (Dutch)",
+   "url": "https://fijnhoutdrenthe.nl/wp-content/uploads/2026/04/Prijslijst-10-april-2026-NL.pdf"
+  },
+  {
+   "title": "The Wood Yard (USA): price list, December 2026",
+   "url": "https://www.thewoodyard.com/current-pricing-list/"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Rare Woods USA: American cherry, prices",
+   "url": "https://www.rarewoodsusa.com/species/cherry-american/"
+  }
+ ]
+}

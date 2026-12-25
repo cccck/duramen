@@ -1,0 +1,12 @@
+---
+import Page from '../layouts/Page.astro';
+import LongPage from '../components/LongPage.astro';
+import type { Lang } from '../lib/i18n.ts';
+import { pathsFor } from '../lib/routes.ts';
+import { getPage } from '../lib/data.ts';
+
+export const getStaticPaths = () => pathsFor('sell', 'sell');
+const { lang } = Astro.props as { lang: Lang };
+const page = getPage('sell', lang);
+---
+<Page lang={lang} view="sell" title={page.title} description={page.deck}><LongPage lang={lang} page={page} /></Page>

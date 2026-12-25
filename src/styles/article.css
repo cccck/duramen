@@ -1,0 +1,34 @@
+/* Long text. Side notes sit in the right margin when there is room, inline when there is not. */
+.prose { font: 400 1.1875rem/1.62 var(--serif); max-width: 42rem; }
+.prose > * + *, .chapter > * + * { margin-top: 1.15em; }
+.prose h2 { font-size: clamp(1.625rem, 2.6vw, 2.125rem); margin-top: 1.9em; }
+.chapter { position: relative; }
+.chapter:first-child > h2:first-child { margin-top: 0; }
+.prose h2 + * { margin-top: 0.6em; }
+.prose h3 { font-size: 1.3125rem; margin-top: 1.5em; }
+.prose p { text-wrap: pretty; hyphens: auto; }
+.prose ul, .prose ol { padding-left: 1.3em; }
+.prose li + li { margin-top: 0.45em; }
+.prose li::marker { color: var(--ink-3); }
+.prose strong { font-weight: 700; }
+.prose blockquote { font-size: 1.5rem; line-height: 1.3; font-weight: 600; padding-left: 1.5rem; border-left: 0.5rem solid var(--tier, var(--ink)); }
+.prose .table { overflow-x: auto; }
+.prose table { width: 100%; border-collapse: collapse; font: 400 0.9375rem/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+.prose th { text-align: left; }
+.prose th, .prose td { padding: 0.55rem 0.9rem 0.55rem 0; vertical-align: top; border-bottom: 1px solid var(--line); }
+.prose tbody th { font-weight: 400; }
+.prose thead :is(th, td) { font-weight: 700; border-bottom: 2px solid var(--ink); }
+.prose .note { font: 400 0.9375rem/1.5 var(--sans); background: var(--sheet); padding: 1rem 1.1rem 1.15rem; border-top: 0.45rem solid var(--tier, var(--ink)); }
+.prose .note p + p, .prose .note p + ul { margin-top: 0.5em; }
+.prose .note ul { padding-left: 1.1em; }
+.prose .note-title { font-weight: 700; font-size: 1rem; line-height: 1.25; }
+.prose .photo { margin-block: 2em; }
+.photo img { width: 100%; background: var(--line); }
+.photo figcaption { font: 400 0.875rem/1.45 var(--sans); color: var(--ink-2); margin-top: 0.6rem; }
+.credit { font-size: 0.75rem; color: var(--ink-3); }
+@media (min-width: 88rem) {
+  /* margin.ts decides where a note stands: beside its paragraph, at the foot of its chapter, or in the text. The last one needs no room for a follower. */
+  .prose .note.side { float: right; clear: right; width: 17rem; margin: -12rem -20.5rem 13rem 0; }
+  .prose:last-child > .chapter:last-child > .note.side { margin-bottom: 1rem; }
+  .prose .note.foot { position: absolute; left: calc(100% + 3.5rem); bottom: 0; width: 17rem; margin: 0; }
+}

@@ -1,0 +1,355 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.38,
+   "s": [
+    28
+   ]
+  },
+  "mor_mpa": {
+   "v": 80,
+   "s": [
+    2
+   ]
+  },
+  "moe_gpa": {
+   "v": 11.0,
+   "s": [
+    2
+   ]
+  },
+  "crushing_mpa": {
+   "v": 45,
+   "s": [
+    2
+   ]
+  },
+  "shear_mpa": {
+   "v": 9,
+   "s": [
+    3
+   ]
+  },
+  "janka_n": {
+   "v": 1680,
+   "s": [
+    1
+   ]
+  },
+  "brinell_nmm2": {
+   "v": 12,
+   "s": [
+    2,
+    3
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 3.9,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 8.2,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 12.9,
+   "s": [
+    1
+   ]
+  },
+  "move_r_pct": {
+   "v": 0.19,
+   "s": [
+    2
+   ]
+  },
+  "move_t_pct": {
+   "v": 0.39,
+   "s": [
+    2
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   4,
+   4
+  ],
+  "termites": "S",
+  "borers": "S",
+  "treatHeart": 3,
+  "treatSap": 3,
+  "useClass": 2,
+  "s": [
+   2,
+   4,
+   5
+  ]
+ },
+ "strengthClass": [
+  {
+   "class": "C35",
+   "grade": "EN 14081",
+   "s": [
+    6
+   ]
+  },
+  {
+   "class": "C30",
+   "grade": "INSTA 142 T3",
+   "s": [
+    6
+   ]
+  },
+  {
+   "class": "C24",
+   "grade": "INSTA 142 T2",
+   "s": [
+    6
+   ]
+  },
+  {
+   "class": "C18",
+   "grade": "INSTA 142 T1",
+   "s": [
+    6
+   ]
+  },
+  {
+   "class": "C14",
+   "grade": "INSTA 142 T0",
+   "s": [
+    6
+   ]
+  },
+  {
+   "class": "C30",
+   "grade": "DIN 4074-1 S13",
+   "s": [
+    2,
+    7
+   ]
+  },
+  {
+   "class": "C24",
+   "grade": "DIN 4074-1 S10",
+   "s": [
+    2,
+    7,
+    8
+   ]
+  },
+  {
+   "class": "C18",
+   "grade": "DIN 4074-1 S7",
+   "s": [
+    32
+   ]
+  },
+  {
+   "class": "C30",
+   "grade": "UNI 11035-1",
+   "s": [
+    9
+   ]
+  },
+  {
+   "class": "C24",
+   "grade": "UNI 11035-1",
+   "s": [
+    9
+   ]
+  }
+ ],
+ "drying": {
+  "speed": "fast",
+  "risks": [
+   "warp",
+   "checks"
+  ],
+  "schedule": null,
+  "s": [
+   2,
+   5,
+   8,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ "machining": {
+  "blunting": "low",
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "good",
+  "s": [
+   2,
+   5,
+   8,
+   10,
+   14
+  ]
+ },
+ "hs": {
+  "logs": "4403.23 (≥ 15 cm) / 4403.24",
+  "sawn": "4407.12",
+  "veneer": "4408.10",
+  "note": {
+   "es": "Hojas de madera de resonancia de hasta 6 mm para violines y guitarras: 4408.10.",
+   "en": "Tonewood sheets up to 6 mm for violins and guitars: 4408.10.",
+   "cs": "Rezonanční přířezy do 6 mm na housle a kytary: 4408.10."
+  },
+  "s": [
+   29,
+   30,
+   31
+  ],
+  "euDuty": [
+   0,
+   0,
+   0
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: Norway Spruce",
+   "url": "https://www.wood-database.com/norway-spruce/"
+  },
+  {
+   "title": "K. Richter, M. Ehmcke, Das Holz der Fichte: Eigenschaften und Verwendung (LWF Wissen 80)",
+   "url": "https://lfl.bayern.de/mam/cms04/forsttechnik-holz/dateien/w80_richter_holz_der_fichte.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "Swedish Wood: Products factsheets, technical data for redwood and whitewood (2012)",
+   "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/swedish-wood-products-factsheets.pdf"
+  },
+  {
+   "title": "Codifab / FCBA: Comprendre et maîtriser la durabilité du bois dans la construction (extracts of EN 350:2016 and FD P20-651)",
+   "url": "https://www.codifab.fr/uploads/media/61af7e6b41d04/comprendre-et-maitriser-la-durabilite-du-bois-dans-la-construction-web-v2.pdf",
+   "lang": "fr"
+  },
+  {
+   "title": "Teknos / Thünen-Institut: data sheet spruce, Norway spruce (EN 350:2016)",
+   "url": "https://www.teknos.com/globalassets/teknos.com/industrial-coatings/downloads/ds_spruce-norway-spruce_03_en.pdf"
+  },
+  {
+   "title": "Swedish Wood: Wood grades (strength and appearance grading, sizes, tolerances)",
+   "url": "https://www.swedishwood.com/wood-facts/about-wood/wood-grades"
+  },
+  {
+   "title": "D. Grosser, Das Holz der Kiefer (LWF Wissen 57), table of DIN 4074-1 grades and strength classes for softwoods",
+   "url": "https://lwf.bayern.de/mam/cms04/waldschutz/dateien/lwf-wissen_57-12.pdf"
+  },
+  {
+   "title": "Holzbau Deutschland / Überwachungsgemeinschaft KVH: Vereinbarung über KVH, March 2026",
+   "url": "https://www.holzbau-deutschland.de/fileadmin/user_upload/eingebundene_Downloads/2026-04-02_KVH-Vereinbarung.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "CEN TC124 WG2 TG1: Approved Grading Report, visual grading (6 May 2024), supplement to EN 1912",
+   "url": "https://blogs.napier.ac.uk/cwst/wp-content/uploads/sites/23/2024/05/AGR-VISUAL-2024-05-06.pdf"
+  },
+  {
+   "title": "Holzbau Deutschland: Ausschreibung Bauschnittholz, KVH, Balkenschichtholz und Brettschichtholz (November 2017)",
+   "url": "https://www.holzbau-deutschland.de/fileadmin/user_upload/eingebundene_Downloads/2017-11_Information_Ausschreibung_Holzsortimente.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "Swedish Wood: Moisture content (target moisture and EN 14298 limits)",
+   "url": "https://www.swedishwood.com/wood-facts/about-wood/wood-and-moisture/"
+  },
+  {
+   "title": "Woodproducts.fi / Puuinfo: A buyer's guide to wood products (2018)",
+   "url": "https://puuinfo.fi/wp-content/uploads/2020/06/A-BUYER%E2%80%99S-GUIDE-TO-WOOD-PRODUCTS_2018.pdf"
+  },
+  {
+   "title": "Swedish Wood: Handling wood correctly",
+   "url": "https://www.swedishwood.com/siteassets/5-publikationer/pdfer/handling-wood-correctly.pdf"
+  },
+  {
+   "title": "GD Holz, Holz-ABC: Fichte",
+   "url": "https://holzvomfach.de/fachwissen-holz/holz-abc/fichte/",
+   "lang": "de"
+  },
+  {
+   "title": "Gebräuche im Handel mit Holz und Holzprodukten in Deutschland ('Tegernseer Gebräuche'), 2023 edition",
+   "url": "https://www.habisreutinger.de/media/import/CSimages/1175/117556/Tegernseer%20Gebr%C3%A4uche.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "Premier Guitar: Acoustic Soundboard, Grading Tonewoods: Tops",
+   "url": "https://www.premierguitar.com/acoustic-soundboard-grading-tonewoods-tops"
+  },
+  {
+   "title": "EdCo Fine Woods Canada: Grading",
+   "url": "https://www.edcofinewoods.ca/pages/grading"
+  },
+  {
+   "title": "Fastmarkets: European sawn timber market trends and outlook, October 2026",
+   "url": "https://www.fastmarkets.com/insights/european-sawn-timber-market-trends-and-outlook-october-2026/"
+  },
+  {
+   "title": "top agrar Österreich: Holzmarkt gespalten, Sägerundholz schwach, Faserholz gefragt (29 October 2026)",
+   "url": "https://www.topagrar.com/oesterreich/holzmarkt-gespalten-sagerundholz-schwach-faserholz-gefragt-20030654.html"
+  },
+  {
+   "title": "Timber-Online: Sawlog price index reaches new all-time high (January 2026)",
+   "url": "https://www.timber-online.net/log_wood/2026/01/sawlog-price-index-reaches-new-all-time-high.html"
+  },
+  {
+   "title": "Luke, Natural Resources Institute Finland: Volumes and prices in roundwood trade, November 2026",
+   "url": "https://www.luke.fi/en/statistics/volumes-and-prices-in-industrial-roundwood-trade/volumes-and-prices-in-roundwood-trade-112026"
+  },
+  {
+   "title": "HPE: Holzpreisindex für Schnittholz und Holzwerkstoffe, 15 December 2026",
+   "url": "https://irp.cdn-website.com/cbae87b0/files/uploaded/20261215_Veroeffentlichung_HPI.pdf",
+   "lang": "de"
+  },
+  {
+   "title": "Fastmarkets: Margin squeeze hits Nordic timber (14 April 2026)",
+   "url": "https://www.fastmarkets.com/insights/margin-squeeze-hits-nordic-timber-after-fracture-in-raw-materials-export-markets/"
+  },
+  {
+   "title": "L'Info Durable: prices of standing timber in French private forests in 2025 (26 May 2026)",
+   "url": "https://www.linfodurable.fr/en-france-les-prix-du-bois-en-foret-privee-en-baisse-de-4-en-2025-56614"
+  },
+  {
+   "title": "Holzkurier: Monatspreisbilder November 2025",
+   "url": "https://www.holzkurier.com/content/dam/holz/holzkurier/de/web/2025/49/Holzkurier-Preisbilder_11-2025.pdf"
+  },
+  {
+   "title": "Fastmarkets: Can C16 timber be used in structural design in the UK (14 December 2026)",
+   "url": "https://www.fastmarkets.com/insights/can-c16-timber-be-used-in-structural-design-in-the-uk-and-what-needs-to-change/"
+  },
+  {
+   "title": "WSL: Microscopic Wood Anatomy, Picea abies and Abies alba",
+   "url": "https://static.wsl.ch/land/products/dendro/species.html?code=PCAB"
+  },
+  {
+   "title": "Swedish Wood: Properties of softwood, table 6 (basic density and density at 12% for pine and spruce)",
+   "url": "https://www.swedishwood.com/wood-facts/about-wood/from-log-to-plank/properties-of-softwood/"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  },
+  {
+   "title": "Holzbau Deutschland: Information Bauschnittholz, Kennzeichnung (table 1, after DIN EN 1912)",
+   "url": "https://www.holzbau-deutschland.de/fileadmin/user_upload/eingebundene_Downloads/Information-Bauschnittholz-Kennzeichnung.pdf"
+  }
+ ]
+}

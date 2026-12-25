@@ -1,0 +1,130 @@
+{
+ "id": "khaya",
+ "family": "Meliaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "Khaya",
+  "Samanguila",
+  "Acajou d'Afrique",
+  "Acajou bassam",
+  "Acajou blanc",
+  "N'gollon",
+  "Mangona",
+  "Zaminguila",
+  "Krala",
+  "Khaya-Mahagoni",
+  "Lagos mahogany",
+  "Takoradi mahogany"
+ ],
+ "countries": [
+  "GH",
+  "CI",
+  "CM",
+  "GA",
+  "CG",
+  "CD",
+  "NG",
+  "GQ",
+  "CF",
+  "UG",
+  "LR",
+  "AO"
+ ],
+ "plantations": [
+  "AU"
+ ],
+ "density": {
+  "min": 420,
+  "max": 660,
+  "typical": 545
+ },
+ "janka": 3800,
+ "durability": 3,
+ "stability": 4,
+ "workability": 4,
+ "shrinkage": {
+  "radial": 3.4,
+  "tangential": 5.7
+ },
+ "uses": [
+  "furniture",
+  "joinery",
+  "veneer",
+  "interior-panelling",
+  "boatbuilding",
+  "doors-windows",
+  "musical-instruments",
+  "turning"
+ ],
+ "hex": [
+  "#a5654a",
+  "#8b4d36",
+  "#c08a6c"
+ ],
+ "related": [
+  "sapele",
+  "mahogany",
+  "okoume",
+  "iroko"
+ ],
+ "price": {
+  "band": 2,
+  "tradeEurM3": [
+   420,
+   927
+  ],
+  "retailUsdBf": [
+   7,
+   13
+  ],
+  "usdKg": null
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "VU",
+  "iucnYear": 1998,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database",
+   "url": "https://www.wood-database.com/african-mahogany/"
+  },
+  {
+   "title": "CIRAD Tropix 2026 technical sheet",
+   "url": "https://tropix.cirad.fr/FichiersComplementaires/EN/Africa/KHAYA___AFRICAN_MAHOGANY%202026_EN.PDF"
+  },
+  {
+   "title": "PROTA (Plant Resources of Tropical Africa): Khaya ivorensis",
+   "url": "https://plantuse.plantnet.org/en/Khaya_ivorensis_(PROTA)"
+  },
+  {
+   "title": "PROTA (Plant Resources of Tropical Africa): Khaya anthotheca",
+   "url": "https://plantuse.plantnet.org/en/Khaya_anthotheca_(PROTA)"
+  },
+  {
+   "title": "ITTO Market Information Service, 1-15 February 2026",
+   "url": "https://www.itto.int/files/user/mis/MIS_1-15_February_2026.pdf"
+  },
+  {
+   "title": "Unwin, West African Forests and Forestry (1920)",
+   "url": "https://www.gutenberg.org/ebooks/78844.html.images"
+  },
+  {
+   "title": "Forest Trends brief on the CoP19 African listings",
+   "url": "https://www.forest-trends.org/wp-content/uploads/2023/02/AfricanListingsCOP19Brief_formatted-PDF-FINAL-1.pdf"
+  },
+  {
+   "title": "Hearne Hardwoods: lumber price list, November 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "Timberline: timber catalogue, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Rare Woods USA: African mahogany, prices",
+   "url": "https://www.rarewoodsusa.com/species/mahogany-african/"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "figures": {
+  "sg_basic": {
+   "v": 0.73,
+   "s": [
+    1
+   ]
+  },
+  "mor_mpa": {
+   "v": 115.0,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 12.3,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 61.3,
+   "s": [
+    1
+   ]
+  },
+  "shear_mpa": {
+   "v": 9,
+   "s": [
+    26
+   ]
+  },
+  "janka_n": {
+   "v": 10440,
+   "s": [
+    1
+   ]
+  },
+  "shrink_r_pct": {
+   "v": 2.6,
+   "s": [
+    1
+   ]
+  },
+  "shrink_t_pct": {
+   "v": 5.9,
+   "s": [
+    1
+   ]
+  },
+  "shrink_v_pct": {
+   "v": 8.6,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": [
+   1,
+   1
+  ],
+  "termites": "D",
+  "borers": "D",
+  "treatHeart": 4,
+  "treatSap": null,
+  "useClass": 4,
+  "s": [
+   2
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "end-splits",
+   "checks"
+  ],
+  "schedule": "CIRAD 6 (53 °C / 85 % → 65 °C / 28 %)",
+  "s": [
+   2,
+   3,
+   4,
+   5,
+   16,
+   17
+  ]
+ },
+ "machining": {
+  "blunting": "high",
+  "silicaPct": 0.6,
+  "bending": "very-good",
+  "gluing": "care",
+  "s": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9,
+   10,
+   16
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": null,
+  "s": [
+   27,
+   28,
+   29
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: East Indian Rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "CIRAD/ITTO Tropical Timber Atlas, 2017: Rosewood, Sonokeling (Dalbergia latifolia) and drying schedules",
+   "url": "https://www.itto.int/files/itto_project_db_input/3028/Technical/E-TMT-SDP-010-12-R1-M-Tropical%20Timber%20Atlas.pdf"
+  },
+  {
+   "title": "PROSEA Timbers: Dalbergia (tests on Javanese D. latifolia)",
+   "url": "https://plantuse.plantnet.org/en/Dalbergia_(PROSEA_Timbers)"
+  },
+  {
+   "title": "IS 1141:1993 Seasoning of timber, code of practice (India)",
+   "url": "https://law.resource.org/pub/in/bis/S03/is.1141.1993.pdf"
+  },
+  {
+   "title": "Kepma Guitars: the wood process",
+   "url": "https://kepmaguitarco.squarespace.com/the-kepma-wood-process"
+  },
+  {
+   "title": "PROTA: Dalbergia latifolia",
+   "url": "https://plantuse.plantnet.org/en/Dalbergia_latifolia_(PROTA)"
+  },
+  {
+   "title": "The Wood Database: Gluing Oily Tropical Hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "Timberline (UK): catalogue and price list, October 2025",
+   "url": "https://exotichardwoods.co.uk/docs/Timberline-2025-CATALOGUE-.pdf"
+  },
+  {
+   "title": "Fine Woodworking 203 (J. Jewitt): Finishing oily woods",
+   "url": "https://www.finewoodworking.com/project-guides/finishing/finishing-oily-woods"
+  },
+  {
+   "title": "Rare Woods USA: East Indian Rosewood",
+   "url": "https://www.rarewoodsusa.com/species/rosewood-east-indian/"
+  },
+  {
+   "title": "Botanical Survey of India: Non-detriment findings for Dalbergia latifolia, 2018",
+   "url": "https://bsi.gov.in/uploads/documents/Non-Detriment%20Findings%20(NDFs)/NDF%20report%20-%20Dalbergia%20latifolia-low-final%20(1).pdf"
+  },
+  {
+   "title": "Timberline: grading rules and sizes for Indian rosewood sets",
+   "url": "https://shop.exotichardwoods.co.uk/indian-rosewood-guitar-back-sides-waaa-no-152.html"
+  },
+  {
+   "title": "StewMac: Indian Rosewood Back and Side Set for Dreadnought Guitar",
+   "url": "https://www.stewmac.com/shop-by-brand/stewmac/indian-rosewood-back-side-set-for-dreadnought-guitar"
+  },
+  {
+   "title": "RVO, Netherlands CITES authority: Dalbergia (Dutch)",
+   "url": "https://www.rvo.nl/onderwerpen/cites/cites-soort/hout/dalbergia"
+  },
+  {
+   "title": "Hearne Hardwoods price list, December 2026",
+   "url": "https://www.hearnehardwoods.com/price-list/"
+  },
+  {
+   "title": "ATIBT: technical guide for the trade in tropical veneers (French)",
+   "url": "https://www.atibt.org/files/upload/technical-publications/ATIBT-GUIDE-TECHNIQUE-COMMERCIALISATION-PLACAGES-TROPICAUX-FR.pdf"
+  },
+  {
+   "title": "Titebond: use of water-based wood glues",
+   "url": "https://titebond.com/resources/use"
+  },
+  {
+   "title": "StewMac: Brazilian Rosewood Back and Side Set 010",
+   "url": "https://www.stewmac.com/tonewoods/woodstax---shop-tonewood-by-the-piece/brazilian-rosewood-back--side-set---010"
+  },
+  {
+   "title": "CITESwoodID (Richter, Gembruch, Koch): Dalbergia latifolia",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdala.htm"
+  },
+  {
+   "title": "Regierungspräsidium Darmstadt: species protection in the timber trade, April 2020 (German)",
+   "url": "https://rp-darmstadt.hessen.de/sites/rp-darmstadt.hessen.de/files/2022-03/Merkblatt%20Artenschutz%20im%20Holzhandel%202020.pdf"
+  },
+  {
+   "title": "TRGS 907, annex 2: woods that sensitise the skin (German)",
+   "url": "https://vorschriften.bgn-branchenwissen.de/daten/tr/trgs907/anl2.htm"
+  },
+  {
+   "title": "Deccan Herald, 1 March 2021: Karnataka's timber e-auctions",
+   "url": "https://www.deccanherald.com/india/karnataka/karnataka-forest-dept-loses-its-timber-game-after-e-auction-hurdles-956568.html"
+  },
+  {
+   "title": "TRAFFIC: China's Rosewood Market Survey, 2022 (fieldwork 2018-2019)",
+   "url": "https://www.traffic.org/site/assets/files/19229/rosewood_market_full_report_final.pdf"
+  },
+  {
+   "title": "Yamaha: rosewood from India",
+   "url": "https://www.yamaha.com/en/stories/environment/otonomori/india/"
+  },
+  {
+   "title": "Species+: Dalbergia latifolia, export restrictions of India",
+   "url": "https://www.speciesplus.net/species#/taxon_concepts/68317/legal"
+  },
+  {
+   "title": "J. H. C. Kann 1922: Mechanical tests of some Mysore timbers, Journal of the Indian Institute of Science 5, 209-228",
+   "url": "https://journal.iisc.ac.in/index.php/iisc/article/view/1695"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

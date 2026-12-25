@@ -1,0 +1,104 @@
+{
+ "id": "african-blackwood",
+ "family": "Fabaceae",
+ "kind": "hardwood",
+ "tradeNames": [
+  "grenadilla",
+  "Grenadill",
+  "Senegal ebony",
+  "ébano de Mozambique",
+  "granadilla"
+ ],
+ "countries": [
+  "TZ",
+  "MZ",
+  "SN",
+  "ET",
+  "KE",
+  "MW",
+  "ZM",
+  "ZW",
+  "SD",
+  "UG",
+  "NG",
+  "AO"
+ ],
+ "plantations": [],
+ "density": {
+  "min": 1100,
+  "max": 1330,
+  "typical": 1270
+ },
+ "janka": 16320,
+ "durability": 1,
+ "stability": 5,
+ "workability": 2,
+ "shrinkage": {
+  "radial": 2.9,
+  "tangential": 4.8
+ },
+ "uses": [
+  "musical-instruments",
+  "turning",
+  "carving",
+  "knife-handles",
+  "inlay",
+  "small-objects",
+  "medicinal"
+ ],
+ "hex": [
+  "#1d1716",
+  "#33211f",
+  "#4a2f33"
+ ],
+ "related": [
+  "gaboon-ebony",
+  "cocobolo",
+  "lignum-vitae",
+  "pink-ivory"
+ ],
+ "price": {
+  "band": 4,
+  "tradeEurM3": null,
+  "retailUsdBf": [
+   70,
+   95
+  ],
+  "usdKg": [
+   13,
+   20
+  ]
+ },
+ "legal": {
+  "cites": "II",
+  "iucn": "NT",
+  "iucnYear": 2020,
+  "risk": 3
+ },
+ "sources": [
+  {
+   "title": "The Wood Database: African blackwood",
+   "url": "https://www.wood-database.com/african-blackwood/"
+  },
+  {
+   "title": "Richter & Dallwitz: Dalbergia melanoxylon",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/b-online/wood/english/papdamel.htm"
+  },
+  {
+   "title": "Jenkins, Oldfield & Aylett: International Trade in African Blackwood",
+   "url": "https://biblioteca.biofund.org.mz/wp-content/uploads/2018/11/F1280.International-Trade-Inafrican-Blackwoodmartin-Jenkins-Sara-Oldfield-Tiffany-Ayle-Inttradeafbwood.pdf"
+  },
+  {
+   "title": "FSC: The little African tree with a big impact",
+   "url": "https://fsc.org/en/newscentre/stories/the-little-african-tree-with-a-big-impact-on-peoples-lives"
+  },
+  {
+   "title": "African Blackwood Conservation Project",
+   "url": "https://www.blackwoodconservation.org/the-project/"
+  },
+  {
+   "title": "Recorder allergy study (PMC6881855)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6881855/"
+  }
+ ]
+}

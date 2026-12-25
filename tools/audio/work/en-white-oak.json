@@ -1,0 +1,51 @@
+{
+ "key": "3ba3c5c14b042e37",
+ "seconds": 118.2,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.8,
+   "gap": 0.62,
+   "text": "Let me describe a board of American white oak. There's a hole in it you could push a tennis ball through. There's a hand's length of pith, the ends are split, and bark has taken a bite out of the edges. That board can leave the mill with the top stamp in the rule book, and nobody has cheated. All the stamp promises is that you can cut five sixths of it into clear pieces. If you make chair legs, wonderful. If your customer had one long perfect counter in mind, have that talk before you send the bill.",
+   "heard": "Let me describe a board of American white oak. There's a hole in it you could push a tennis ball through. There's a hand's length of pith, the ends are split, and bark has taken a bite out of the edges. That board can leave the mill with the top stamp in the rulebook, and nobody has cheated. All the stamp promises is that you can cut five-sixths of it into clear pieces. If you make chair legs, wonderful. If your customer had one long perfect counter in mind, have that talk before you send the bill."
+  },
+  {
+   "part": 1,
+   "score": 0.023,
+   "seed": 11,
+   "pace": 14.2,
+   "gap": 0.88,
+   "text": "Next, a question to ask this afternoon. Was the pack measured before the kiln or after it? If it was measured green, about seven per cent less wood will turn up, and nobody will have lied to you. You just had to ask.",
+   "heard": "Next, a question to ask this afternoon. Was the pack measured before the kiln or after it? If it was measured green, about 7% less wood will tut up. And nobody will have lied to you. You just had to ask."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.7,
+   "gap": 0.58,
+   "text": "The price, odd as it sounds, follows bourbon. Every barrel gets filled once, and then somebody has to make another, so while the whiskey was selling, the barrel makers swallowed the best logs. Then the distillers slammed on the brakes. Today the short boards go at a discount and for the long ones you have to beg. Get more than one quote, because there can be a fifth between one supplier and the next.",
+   "heard": "The price, odd as it sounds, follows bourbon. Every barrel gets filled once, and then somebody has to make another. So while the whiskey was selling, the barrel makers swallowed the best logs. Then the distillers slammed on the brakes. Today the shortboards go at a discount, and for the long ones you have to beg. Get more than one quote, because there can be a fifth between one supplier and the next."
+  },
+  {
+   "part": 3,
+   "score": 0.072,
+   "seed": 11,
+   "pace": 16.9,
+   "gap": 0.68,
+   "text": "There's a new piece of paper as well, and you can blame a beetle for it. Since October twenty twenty-six, Europe wants it in writing that the wood has been made safe, for instance with half an hour at fifty-six degrees, right through to the middle. Read that paper before they shut the container, because the old kiln stamp won't get you in any more.",
+   "heard": "There's a new piece of paper as well, and you can blame a beetle for it. Since October 2026, Europe wants it in writing that the wood has been made safe, for instance with half an hour at 56 degrees right through to the middle. Read that paper before they shut the container, because the old kiln stamp won't get you in anymore."
+  },
+  {
+   "part": 4,
+   "score": 0.015,
+   "seed": 11,
+   "pace": 15.1,
+   "gap": 0.56,
+   "text": "And if you think some red oak has crept into the pack, there's a liquid you brush on. White oak goes dark and red oak barely blushes. It was tried on thousands of logs and it works. On a freezing morning, mind you, it takes an hour, so bring a flask of coffee. And label the two bottles properly, because one of them is poison.",
+   "heard": "And if you think some red oak has crept into the pack, there's a liquid you brush on. White oak goes dark, and red oak barely blushes. It was trot on thousands of logs, and it works. On a freezing morning, mind you, it takes an hour. So bring a flask of coffee, and label the two bottles properly, because one of them is poison."
+  }
+ ]
+}

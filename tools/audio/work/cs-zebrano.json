@@ -1,0 +1,60 @@
+{
+ "key": "788da51124cfeb68",
+ "seconds": 115.9,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.039,
+   "seed": 11,
+   "pace": 13.8,
+   "gap": 0.8,
+   "text": "V Brně stojí slavná vila, kde děti usínaly mezi pruhy. Rodiče měli palisandr, do jídelny přišel eben a na děti zbylo zebrano. Že by si stěžovaly, se nikde nepíše.",
+   "heard": "V Brně stojí slavná vila, kde děti usínali mezi pruhy. Rodiče měli palisandr do jídelny, přišel Eben a na děti zbylo zebrano. Že by si stěžovali, se nikde nepíše."
+  },
+  {
+   "part": 1,
+   "score": 0.007,
+   "seed": 11,
+   "pace": 13.7,
+   "gap": 0.98,
+   "text": "Vám si stěžovat budou. Přijde zákazník se vzorkem velkým jako pohlednice a chce k němu čtyřicet dveří. Nic neslibujte. Každá kláda má pruhy jinak široké a jinak tmavé a ta, do které se zakoukal, může být od jara prodaná. Řekněte si v dýhárně o fotku celých listů i s číslem svazku a prodejte mu tu. Dva listy z jednoho stromu jsou si podobné jako sestry. Když jsou stejné jako z kopírky, udělala ty pruhy nejspíš barva. Žádná ostuda to není, jen to musí stát na faktuře.",
+   "heard": "Vám si stěžovat budou. Přijde zákazník se vzorkem velkým jako pohlednice a chce k němu 40 dveří. Nic neslibujte. Každá kláda má pruhy jinak široké a jinak tmavé a ta, do které se zakoukal, může být od jara prodaná. Řekněte si v dýhárně o fotku celých listů i s číslem svazku a prodejte mu tu. Dva listy z jednoho stromu jsou si podobné jako sestry. Když jsou stejné jako z kopírky, udělala ty pruhy nejspíš barva. Žádná ostura to není, jen to musí stát na faktuře."
+  },
+  {
+   "part": 2,
+   "score": 0.052,
+   "seed": 23,
+   "pace": 13.1,
+   "gap": 0.74,
+   "text": "Splést se může každý. Člověk, který píše známou internetovou databázi dřev, si jednou nechal ukázat pět prken, a to jen zepředu. U jednoho hádal zebrano. Bylo to beli, levnější dřevo s mdlejším pruhem. Netrefil ani ty ostatní, a to ho to živí.",
+   "heard": "Splést se může každý. Člověk, který píše známou internetovou databázi dřev, si jednou nechal ukázat pět prken, a to jen ze předu. U jednoho hádal ze brano. Bylo to byly levnější dřevo s mlejším pruhem. Netrafil ani ty ostatní, a tohoto živí."
+  },
+  {
+   "part": 3,
+   "score": 0.02,
+   "seed": 11,
+   "pace": 14.8,
+   "gap": 0.9,
+   "text": "Pozor i na cenu. V prosinci ho v Americe prodávali dva obchodníci pod stejným jménem a jeden chtěl skoro o čtvrtinu míň. Dobrotou to nebylo. Mezi jeho prkny se totiž můžou objevit i taková, která jsou řezaná naplocho a místo rovných čar mají něco jako mapu počasí. Ptejte se proto nejdřív na řez a potom na slevu.",
+   "heard": "Pozory na cenu. V prosinci ho v Americe prodávali dva obchodníci pod stejným jménem a jeden chtěl skoro o čtvrtinu míň. Dobrotou to nebylo. Mezi jeho prkny se totiž můžou objevit i taková, která jsou řezaná na plocho a místo rovních čar mají něco jako mapu počasí. Ptejte se proto nejdřív na řez a potom na slevu."
+  },
+  {
+   "part": 4,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 12.4,
+   "gap": 0.56,
+   "text": "A když vám někdo zavolá, že mu nové obložení smrdí, věřte mu. Mokré zebrano páchne, suché není cítit vůbec. Pokud je prkno cítit, i když jenom leží, má uvnitř vodu, takže vlhkoměr do něj patří ještě ve skladu, ne až u zákazníka.",
+   "heard": "A když vám někdo zavolá, že mu nové obložení smrdí, věřte mu. Mokré zebrano páchne, suché není cítit vůbec. Pokud je prkno cítit, i když jenom leží, má uvnitř vodu, takže vlhkoměr do něj patří ještě ve skladu, ne až u zákazníka."
+  },
+  {
+   "part": 5,
+   "score": 0.055,
+   "seed": 11,
+   "pace": 14.3,
+   "gap": 0.54,
+   "text": "Kdysi se z něj dělaly i lyže. V knihách to stojí, jenom už se v nich nedočtete, jestli měly obě v páru stejnou kresbu.",
+   "heard": "Kdysi se z něj dělali i lyže. V knihách to stojí, jenom už se v nich nedočtete, jestli měli obě v páru stejnou kresbu."
+  }
+ ]
+}

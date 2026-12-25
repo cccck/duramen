@@ -1,0 +1,201 @@
+{
+ "figures": {
+  "mor_mpa": {
+   "v": 106.5,
+   "s": [
+    1
+   ]
+  },
+  "moe_gpa": {
+   "v": 10.39,
+   "s": [
+    1
+   ]
+  },
+  "crushing_mpa": {
+   "v": 65.0,
+   "s": [
+    1
+   ]
+  }
+ },
+ "durability": {
+  "fungi": null,
+  "termites": null,
+  "borers": null,
+  "treatHeart": null,
+  "treatSap": null,
+  "useClass": null,
+  "s": [
+   8
+  ]
+ },
+ "strengthClass": [],
+ "drying": {
+  "speed": "slow",
+  "risks": [
+   "checks",
+   "warp"
+  ],
+  "schedule": null,
+  "s": [
+   2,
+   3,
+   6
+  ]
+ },
+ "machining": {
+  "blunting": null,
+  "silicaPct": null,
+  "bending": null,
+  "gluing": "care",
+  "s": [
+   1,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "hs": {
+  "logs": "4403.49",
+  "sawn": "4407.29",
+  "veneer": "4408.39",
+  "note": {
+   "es": "Dalbergia odorifera no figura en la lista de maderas tropicales del SA: estos códigos son los probables. Pida una información arancelaria vinculante.",
+   "en": "Dalbergia odorifera is not on the HS list of tropical woods: these are the likely codes. Ask for a binding ruling.",
+   "cs": "Dalbergia odorifera není na seznamu tropických dřevin HS, uvádíme pravděpodobné kódy. Vyžádejte si závaznou informaci o sazebním zařazení."
+  },
+  "s": [
+   27,
+   28,
+   29
+  ],
+  "euDuty": [
+   0,
+   0,
+   2.5
+  ]
+ },
+ "sources": [
+  {
+   "title": "Li et al. 2023: Heartwood percentage and wood properties of 40-year-old Dalbergia odorifera in Wenzhou (Chinese)",
+   "url": "https://sinoconf.napstic.cn/file/achievement/kexie/2023/544-1-262.pdf"
+  },
+  {
+   "title": "Liu et al. 2026: Drying Characteristics of Juvenile Wood of Dalbergia odorifera, Materials 19(11) 2234",
+   "url": "https://www.mdpi.com/1996-1944/19/11/2234"
+  },
+  {
+   "title": "BioResources 2015: Effects of drying treatments on organic compounds in Dalbergia bariensis wood",
+   "url": "https://bioresources.cnr.ncsu.edu/resources/effects-of-different-drying-treatments-on-preservation-of-organic-compounds-in-dalbergia-bariensis-wood/"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia odorifera (Richter, Gembruch, Koch)",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabfaodo.htm"
+  },
+  {
+   "title": "The Wood Database: Gluing Oily Tropical Hardwoods",
+   "url": "https://www.wood-database.com/gluing-oily-tropical-hardwoods/"
+  },
+  {
+   "title": "GB/T 28010-2011 Hongmu furniture, general technical requirements (English preview)",
+   "url": "https://www.chinesestandard.net/PDF.aspx/GB28010-2011"
+  },
+  {
+   "title": "GB/T 18107-2017 Hongmu (English preview)",
+   "url": "https://www.chinesestandard.net/PDF.aspx/GBT18107-2017"
+  },
+  {
+   "title": "Bonhams: Collecting 101, Huanghuali Chinese furniture",
+   "url": "https://bonhams.shorthandstories.com/collecting-101-huanghuali-chinese-furniture/"
+  },
+  {
+   "title": "Classical Chinese Furniture newsletter 2:2 (Curtis Evarts): jumu, clear lacquer, wax",
+   "url": "https://chinese-furniture.com/newsletter_archive/newsletter_6.html"
+  },
+  {
+   "title": "Minnick Associates: conservation of a Ming huanghuali armchair, Honolulu Museum of Art",
+   "url": "https://minnickassociates.com/projects/haa/Ming_armchair.html"
+  },
+  {
+   "title": "The Wood Database: Finishing Exotic and Tropical Hardwoods",
+   "url": "https://www.wood-database.com/finishing-exotic-tropical-hardwoods/"
+  },
+  {
+   "title": "The Wood Database: China's Hongmu Species (classes and minimum densities of GB/T 18107-2017)",
+   "url": "https://www.wood-database.com/chinas-hongmu-species/"
+  },
+  {
+   "title": "SB/T 10759-2012 Classification of hongmu products (English preview)",
+   "url": "https://www.chinesestandard.net/PDF.aspx/SBT10759-2012"
+  },
+  {
+   "title": "TRAFFIC: China's Rosewood Market Survey, 2022 (fieldwork 2018-2019)",
+   "url": "https://www.traffic.org/site/assets/files/19229/rosewood_market_full_report_final.pdf"
+  },
+  {
+   "title": "Northern Pharmacy 2024 (8): quality of jiang xiang in an Inner Mongolia sampling (Chinese abstract)",
+   "url": "https://search.napstic.cn/literature/periodical/010bfyx202408002"
+  },
+  {
+   "title": "Sotheby's: late Ming folding armchair sets world auction record, October 2022",
+   "url": "https://www.sothebys.com/en/articles/a-chairsmatic-late-ming-dynasty-chair-sets-new-world-auction-record"
+  },
+  {
+   "title": "Asia Week New York: auction results March 2026",
+   "url": "https://asiaweekny.com/asia-week-new-york-march-2026-auciton-results/"
+  },
+  {
+   "title": "Study of commercial grades of Dalbergia odorifera heartwood (60 batches), PMC10674628",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10674628"
+  },
+  {
+   "title": "The Wood Database: East Indian Rosewood",
+   "url": "https://www.wood-database.com/east-indian-rosewood/"
+  },
+  {
+   "title": "Qin et al. 2022: plastid barcodes for the wood of D. odorifera and D. tonkinensis, Journal of Systematics and Evolution 60(1)",
+   "url": "https://www.jse.ac.cn/CN/Y2022/V60/I1/73"
+  },
+  {
+   "title": "Frontiers in Plant Science 2020: chemical induction of heartwood in Dalbergia odorifera",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpls.2020.01161/full"
+  },
+  {
+   "title": "Tropical Forestry 2024, 52(2): plantation resources of Dalbergia odorifera in Hainan (Chinese abstract)",
+   "url": "https://search.napstic.cn/literature/periodical/010rdly202402010"
+  },
+  {
+   "title": "Sotheby's New York, 25 March 2026: Huanghuali for the Scholar's Studio",
+   "url": "https://www.sothebys.com/en/buy/auction/2026/huanghuali-for-the-scholars-studio-an-important-private-collection-of-classical-chinese-furniture"
+  },
+  {
+   "title": "Commission Regulation (EU) 2026/1383, annotation #15",
+   "url": "https://www.boe.es/doue/2026/1383/L00001-00118.pdf"
+  },
+  {
+   "title": "Classical Chinese furniture materials: huanghuali, jumu, zitan (reference text)",
+   "url": "https://terebess.hu/english/lexikon/materials.html"
+  },
+  {
+   "title": "CITESwoodID: Dalbergia oliveri (Richter, Gembruch, Koch)",
+   "url": "https://www.delta-intkey.com/citeswood/en/www/fabdaoli.htm"
+  },
+  {
+   "title": "World Customs Organization, Explanatory Notes to chapter 44 (HS 2022) with the annex of tropical pilot names, copy published by ATIBT",
+   "url": "https://www.atibt.org/files/upload/CITES/Section_IX_Chapitre_44_Bois_-_Eng.pdf"
+  },
+  {
+   "title": "Swiss Federal Office for Customs, Explanatory Notes to chapter 44, edition of 1 October 2026 (in German)",
+   "url": "https://www.bazg.admin.ch/dam/de/sd-web/Unmuc2Wo3oVM/Kap_44_d.pdf"
+  },
+  {
+   "title": "EU tariff as published by HMRC for Northern Ireland: heading 4407, sawn wood (read 24 December 2026)",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/headings/4407"
+  }
+ ]
+}

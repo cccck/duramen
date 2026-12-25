@@ -1,0 +1,60 @@
+{
+ "key": "6b3ee2e96cea261c",
+ "seconds": 124.6,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 16.2,
+   "gap": 0.58,
+   "text": "En un pueblo de Noruega hay una torre de abeto de dieciocho plantas que nació con un defecto raro. Pesaba poco. Con viento fuerte, una torre de madera se mueve más de lo que a sus vecinos les gustaría, así que lleva suelos de hormigón arriba para sujetarla. Cuénteselo al próximo que le pregunte si el abeto aguanta.",
+   "heard": "En un pueblo de Noruega hay una torre de abeto de 18 plantas que nació con un defecto raro. Pesaba poco. Con viento fuerte, una torre de madera se mueve más de lo que a sus vecinos les gustaría, así que lleva suelos de hormigón arriba para sujetarla. Cuénteselo al próximo que le pregunte si el abeto aguanta."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.9,
+   "gap": 0.66,
+   "text": "La mayoría de los abetos lleva una vida más tranquila, en tejados, en palés y en los moldes del hormigón. También su reglamento era tranquilo, hasta marzo de dos mil veintiséis. Los aserraderos alemanes y austriacos vendían sus vigas secas y empalmadas en dos versiones, la de enseñar y la de esconder, y el sector suprimió la guapa.",
+   "heard": "La mayoría de los abetos lleva una vida más tranquila, en tejados, en palés y en los moldes del hormigón. También su reglamento era tranquilo, hasta marzo de 2026. Los aserraderos alemanes y austriacos vendían sus vigas secas y empalmadas en dos versiones, la de enseñar y la de esconder, y el sector suprimió la guapa."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.9,
+   "gap": 0.82,
+   "text": "La que usted compra hoy puede traer manchas azules y alguna esquina de menos, y está en regla. Si su cliente va a mirar ese techo desde la cama, apunte antes del pedido qué quiere ver. Y revise el camión en cuanto llegue, que son tres días hábiles.",
+   "heard": "La que usted compra hoy puede traer manchas azules y alguna esquina de menos, y está en regla. Si su cliente va a mirar ese techo desde la cama, apunte antes del pedido qué quiere ver. Y revise el camión en cuanto llegue, que son tres días hábiles."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.1,
+   "gap": 0.76,
+   "text": "El otro disgusto viene con los postes. Siempre hay alguien con abeto tratado a buen precio. Pero el abeto se cierra por dentro al secarse, y donde no entra la lluvia tampoco entra el protector. El color se queda en la piel. A ras de suelo el poste se pudre sin molestar a nadie, y una noche de viento la cerca se tumba. El pino sí bebe. Venda pino.",
+   "heard": "El otro disgusto viene con los postes. Siempre hay alguien con abeto tratado a buen precio. Pero el abeto se cierra por dentro al secarse, y donde no entra la lluvia tampoco entra el protector. El color se queda en la piel. A ras de suelo, el poste se pudre sin molestar a nadie. Y una noche de viento la cerca se tumba. El pino sí bebe. Venda pino."
+  },
+  {
+   "part": 4,
+   "score": 0.009,
+   "seed": 11,
+   "pace": 15.8,
+   "gap": 0.68,
+   "text": "También le tocará explicar el precio. En Chequia, en dos mil dieciocho, había tanto abeto con escarabajo que un metro cúbico en pie costaba unos quince euros, lo que un menú del día. Aquella madera se acabó. A finales de dos mil veinticinco la troza austriaca estaba más cara que nunca, y al aserradero que la pagó no se le puede apretar mucho.",
+   "heard": "También le tocará explicar el precio. En Chequia, en 2018, había tanto abeto con escarabajo que un metro cúbico en pie costaba unos 15 euros, lo que un menú del día. Aquella madera se acabó. A finales de 2025, la troza austríaca estaba más cara que nunca y al aserradero que la pagó no se le puede apretar mucho."
+  },
+  {
+   "part": 5,
+   "score": 0.028,
+   "seed": 11,
+   "pace": 14.7,
+   "gap": 1.24,
+   "text": "Y si entra en su almacén un constructor de violines, trátelo bien. A unos violinistas profesionales les dieron violines italianos antiguos y otros nuevos sin decirles cuál era cuál. La mayoría no reconoció el Stradivarius. Casi dos de cada tres querían llevarse a casa uno nuevo.",
+   "heard": "Y si entra en su almacén un constructor de violines, trátelo bien. A unos violinistas profesionales les dieron violines italianos antiguos y otros nuevos sin decirles cuál era cuál. La mayoría no reconoció el Stradivarius. Casi dos de cada tres querían llevarse a casa uno nuevo."
+  }
+ ]
+}

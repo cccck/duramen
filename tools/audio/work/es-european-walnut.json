@@ -1,0 +1,51 @@
+{
+ "key": "27c7364486da9caf",
+ "seconds": 123.1,
+ "parts": [
+  {
+   "part": 0,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.8,
+   "gap": 0.78,
+   "text": "Enero de dos mil veintiséis, una subasta de madera en Austria. Sale un tronco de nogal europeo y alguien paga más de dos mil doscientos euros por metro cúbico. Sale otro, también nogal, y se lo llevan por sesenta. La misma especie y la misma subasta. Cambia lo que cada árbol tiene dentro, y el que ha vivido en una huerta suele tener de todo, hasta clavos.",
+   "heard": "Enero de 2026, una subasta de madera en Austria. Sale un tronco de nogal europeo y alguien paga más de 2.200 euros por metro cúbico. Sale otro, también nogal, y se lo llevan por 60. La misma especie y la misma subasta. Cambia lo que cada árbol tiene dentro, y el que ha vivido en una huerta suele tener de todo, hasta clavos."
+  },
+  {
+   "part": 1,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 15.4,
+   "gap": 0.58,
+   "text": "Por eso aquí se compra el tronco y se desconfía de la etiqueta. Le hablarán de nogal francés, de nogal turco, de nogal circasiano. Es la misma especie, y el apellido avisa del color. El turco avisa de algo más. Turquía tiene prohibido desde hace medio siglo exportarlo en troncos o en tablas, y Ucrania hizo después lo mismo, así que, si le ofrecen tabla de allí, pida que le cuenten el viaje.",
+   "heard": "Por eso aquí se compra el tronco y se desconfía de la etiqueta. Le hablarán de nogal francés, de nogal turco, de nogal circasiano. Es la misma especie y el apellido avisa del color. El turco avisa de algo más. Turquía tiene prohibido desde hace medio siglo exportarlo en troncos o en tablas. Y Ucrania hizo después lo mismo. Así que, si le ofrecen tabla de allí, pida que le cuenten el viaje."
+  },
+  {
+   "part": 2,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.9,
+   "gap": 0.96,
+   "text": "Otra pregunta que ahorra dinero es la humedad. En el albarán pondrá que está seco en cámara, y será verdad con un catorce por ciento. Esa tabla, de doce centímetros de ancho, encoge dos milímetros cuando se acostumbra a una casa con radiadores. Junte seis en una mesa y ya tiene la llamada de enero.",
+   "heard": "Otra pregunta que ahorra dinero es la humedad. En el albarán pondrá que está seco en cámara, y será verdad con un 14%. Esa tabla, de 12 centímetros de ancho, encoge 2 milímetros cuando se acostumbra a una casa con radiadores. Junte 6 en una mesa y ya tiene la llamada de enero."
+  },
+  {
+   "part": 3,
+   "score": 0.0,
+   "seed": 11,
+   "pace": 14.8,
+   "gap": 0.96,
+   "text": "Lo más caro del árbol, mientras tanto, ni se ve. Esas nubes que adornan los coches ingleses de lujo, lo que todos llaman raíz de nogal, crecen en la cepa, a veces de un árbol medio americano. Hay que desenterrarla entera, tenerla días en remojo y pelarla como una patata. Una de esas marcas dice que hay veces que rechaza siete hojas de cada diez. Acuérdese el día que un cliente le devuelva una.",
+   "heard": "lo más caro del árbol, mientras tanto, ni se ve. Esas nubes que adornan los coches ingleses de lujo, lo que todos llaman raíz de nogal, crecen en la cepa, a veces de un árbol medioamericano. Hay que desenterrarla entera, tenerla días en remojo y pelarla como una patata. Una de esas marcas dice que hay veces que rechaza siete hojas de cada diez. Acuérdese el día que un cliente le devuelva una."
+  },
+  {
+   "part": 4,
+   "score": 0.019,
+   "seed": 11,
+   "pace": 14.4,
+   "gap": 0.84,
+   "text": "Y para los kilómetros que le queden, una historia sin papeles. En un pueblo de Kirguistán, rodeado de nogales, aseguran que Churchill le dio armas a Stalin a cambio de esa madera, para vestir por dentro los Rolls-Royce. El documento no ha aparecido. Visto lo que cuesta hoy reunir los de un contenedor, a uno le entran ganas de creérselo.",
+   "heard": "Y para los kilómetros que le queden, una historia sin papeles. En un pueblo de Kirguistán, rodeado de nogales, aseguran que Churchill le dio armas a Stalin a cambio de esa madera, para vestir por dentro los Rolls Royce. El documento no ha aparecido. Visto lo que cuesta hoy reunirlos de un contenedor, aún no le entran ganas de creérselo."
+  }
+ ]
+}
